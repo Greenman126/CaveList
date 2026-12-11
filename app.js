@@ -74,8 +74,11 @@
   const store = { caves: null, pits: null, chambers: null, meta: null };
   let view = 'world/longest';
   let S = {};               // per-view state from the URL
-  let units = localStorage.getItem('cl-units') || 'metric';
-  let shownCols = JSON.parse(localStorage.getItem('cl-cols') || 'null') || {};
+  // localStorage can throw (private mode, blocked cookies) or hold junk; never let that kill the page
+  const lsGet = k => { try { return localStorage.getItem(k); } catch { return null; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch { /* ignore */ } };
+  let units = lsGet('cl-units') === 'imperial' ? 'imperial' : 'metric';
+  let shownCols = (() => { try { const o = JSON.parse(lsGet('cl-cols')); return o && typeof o === 'object' && !Array.isArray(o) ? o : {}; } catch { return {}; } })();
 
   // ---------- helpers ----------
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -86,7 +89,7 @@
   function cell(col, rec) {
     const v = rec[col.id];
     switch (col.kind) {
-      case 'len': { const n = toNum(v); return n == null ? '<span class="na">–</span>' : units === 'metric' ? `${fmt(n, 1)} m` : `${fmt(n * MI)} mi`; }
+      case 'len': { const n = toNum(v); return n == null ? '<span class="na">–</span>' : units === 'metric' ? (n >= 10000 ? `${fmt(n / 1000, 2)} km` : `${fmt(n, 1)} m`) : `${fmt(n * MI, n * MI >= 10 ? 1 : 2)} mi`; }
       case 'dep': { const n = toNum(v); return n == null ? '<span class="na">–</span>' : units === 'metric' ? `${fmt(n, 1)} m` : `${fmt(Math.round(n * FT), 0)} ft`; }
       case 'area': { const n = toNum(v); return n == null ? '<span class="na">–</span>' : units === 'metric' ? `${fmt(n, 0)} m²` : `${fmt(Math.round(n * FT2), 0)} ft²`; }
       case 'vol': { const n = toNum(v); return n == null ? '<span class="na">–</span>' : units === 'metric' ? `${fmt(n, 2)} M m³` : `${fmt(n * FT3, 1)} M ft³`; }
@@ -111,12 +114,22 @@
     const [path, qs] = h.split('?');
     const v = VIEWS[path] ? path : 'world/longest';
     const p = new URLSearchParams(qs || '');
+    const set = VIEWS[v].set;
+    const type = p.get('type') || 'all';
+    const sort = p.get('sort') || '';
+    const per = p.get('per') || '100';
+    const min = parseFloat(p.get('min'));
     return {
       view: v,
       s: {
-        q: p.get('q') || '', type: p.get('type') || 'all', country: p.get('country') || '', state: p.get('state') || '',
-        min: p.get('min') || '', sort: p.get('sort') || '', dir: p.get('dir') || '', page: parseInt(p.get('page') || '1', 10) || 1,
-        per: p.get('per') || '100'
+        q: p.get('q') || '',
+        type: TYPES.some(([k]) => k === type) ? type : 'all',
+        country: p.get('country') || '', state: p.get('state') || '',
+        min: Number.isFinite(min) && min > 0 ? String(min) : '',
+        sort: COLS[set].some(c => c.sort === sort) ? sort : '',
+        dir: p.get('dir') === 'asc' || p.get('dir') === 'desc' ? p.get('dir') : '',
+        page: Math.max(1, parseInt(p.get('page') || '1', 10) || 1),
+        per: ['50', '100', '250', '500', 'all'].includes(per) ? per : '100'
       }
     };
   }
@@ -300,6 +313,9 @@
   // ---------- events ----------
   function bind() {
     window.addEventListener('hashchange', route);
+    const cp = $('.colpicker');
+    document.addEventListener('click', e => { if (cp.open && !cp.contains(e.target)) cp.open = false; });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && cp.open) { cp.open = false; cp.querySelector('summary').focus(); } });
     let t;
     $('#q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { S.q = e.target.value; S.page = 1; render(); }, 120); });
     $('#min').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { S.min = e.target.value; S.page = 1; render(); }, 200); });
@@ -315,9 +331,17 @@
       if (k === 'rank' && S.dir === 'asc') { S.sort = ''; S.dir = ''; }
       S.page = 1; render();
     });
-    $('#unitbtn').addEventListener('click', () => { units = units === 'metric' ? 'imperial' : 'metric'; localStorage.setItem('cl-units', units); S.min = ''; buildControls(); render(); });
+    $('#unitbtn').addEventListener('click', () => {
+      const m = parseFloat(S.min), d = VIEWS[view], isLen = d.set === 'caves' && d.rank === 'length';
+      const to = units === 'metric' ? 'imperial' : 'metric';
+      if (Number.isFinite(m) && d.set !== 'chambers') {   // keep the user's threshold, convert it (km<->mi, m<->ft)
+        const f = isLen ? (to === 'imperial' ? 0.621371 : 1 / 0.621371) : (to === 'imperial' ? FT : 1 / FT);
+        S.min = String(Math.round(m * f * 100) / 100);
+      }
+      units = to; lsSet('cl-units', units); buildControls(); render();
+    });
     $('#reset').addEventListener('click', () => { S = { q: '', type: 'all', country: '', state: '', min: '', sort: '', dir: '', page: 1, per: '100' }; buildControls(); render(); });
-    $('#colmenu').addEventListener('change', e => { const c = e.target.closest('[data-col]'); if (!c) return; shownCols[c.dataset.col] = c.checked; localStorage.setItem('cl-cols', JSON.stringify(shownCols)); render(); });
+    $('#colmenu').addEventListener('change', e => { const c = e.target.closest('[data-col]'); if (!c) return; shownCols[c.dataset.col] = c.checked; lsSet('cl-cols', JSON.stringify(shownCols)); render(); });
     $('#csv').addEventListener('click', () => {
       const rows = compute(), cols = visibleCols();
       const q = v => { v = String(v ?? ''); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
