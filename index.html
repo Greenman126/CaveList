@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="apple-touch-icon" href="img/icon-192.png">
   <link rel="preload" href="fonts/Sora-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261211c">
+  <link rel="stylesheet" href="style.css?v=20261211e">
 </head>
 <body>
   <a class="skip" href="#results">Skip to results</a>
@@ -42,28 +42,21 @@
     </div>
   </header>
 
-  <section class="band">
-    <div class="wrap">
-      <h1>Caves by the numbers</h1>
-      <p>Rankings of the longest and deepest caves, deepest pits and largest chambers, worldwide and in the USA. Filter by country, state or cave type, sort any column, and share a link to exactly what you see.</p>
-      <span id="meta" class="badge-date" hidden></span>
-    </div>
-  </section>
 
   <main class="container">
     <div class="view-head">
       <h2 id="viewtitle">Worldwide · Longest Caves</h2>
       <p id="viewnote" class="muted"></p>
+      <span id="meta" class="badge-date" hidden></span>
     </div>
 
     <section class="filters" aria-label="Filters">
-      <div id="typewrap" class="filter-row" hidden>
-        <span class="flabel">Cave type</span>
-        <div class="chips"></div>
-      </div>
       <div class="filter-row controls">
         <label class="field grow">Search
           <input type="search" id="q" placeholder="Name, country, state, county, source…" autocomplete="off">
+        </label>
+        <label class="field" id="typewrap" hidden>Cave type
+          <select id="type"></select>
         </label>
         <label class="field">Country
           <select id="country"></select>
@@ -87,6 +80,7 @@
         </details>
         <button type="button" id="copylink" class="btn">Copy link</button>
         <button type="button" id="reset" class="btn ghost">Reset filters</button>
+        <a href="caverbob.html" class="btn" id="bobbtn">Caverbob style</a>
       </div>
     </section>
 
@@ -110,6 +104,6 @@
     </div>
   </footer>
   <noscript><p class="wrap" style="padding:20px">CaveList needs JavaScript to show the rankings.</p></noscript>
-  <script src="app.js?v=20261211c"></script>
+  <script src="app.js?v=20261211d"></script>
 </body>
 </html>

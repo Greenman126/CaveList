@@ -261,14 +261,14 @@
       a.href = `#/${v}`; a.classList.toggle('on', a.dataset.scope === scope);
     });
 
-    // type chips
+    // cave type dropdown
     const tw = $('#typewrap');
     tw.hidden = !def.types;
     if (def.types) {
       const base = store.caves.filter(r => def.scope !== 'usa' || isUSA(r.country));
       const have = new Set(base.map(r => r.type || 'limestone'));
-      tw.querySelector('.chips').innerHTML = TYPES.filter(([k]) => k === 'all' || have.has(k)).map(([k, l]) =>
-        `<button type="button" class="chip${S.type === k ? ' on' : ''}" data-type="${k}" aria-pressed="${S.type === k}">${l}</button>`).join('');
+      $('#type').innerHTML = TYPES.filter(([k]) => k === 'all' || have.has(k)).map(([k, l]) =>
+        `<option value="${k}"${S.type === k ? ' selected' : ''}>${l === 'All' ? 'All types' : l}</option>`).join('');
     }
 
     // country / state selects
@@ -322,7 +322,7 @@
     $('#country').addEventListener('change', e => { S.country = e.target.value; S.state = ''; S.page = 1; buildControls(); render(); });
     $('#state').addEventListener('change', e => { S.state = e.target.value; S.page = 1; render(); });
     $('#per').addEventListener('change', e => { S.per = e.target.value; S.page = 1; render(); });
-    $('#typewrap').addEventListener('click', e => { const b = e.target.closest('[data-type]'); if (!b) return; S.type = b.dataset.type; S.page = 1; buildControls(); render(); });
+    $('#type').addEventListener('change', e => { S.type = e.target.value; S.page = 1; render(); });
     $('#thead').addEventListener('click', e => {
       const b = e.target.closest('[data-sort]'); if (!b) return;
       const k = b.dataset.sort; const col = COLS[VIEWS[view].set].find(c => c.sort === k);

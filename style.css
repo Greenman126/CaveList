@@ -165,3 +165,28 @@ td.name { font-weight: 600; color: var(--black); }
   .utility, .nav, .filters, .pagination-controls, .skip, .site-footer { display: none; }
   .table-container { max-height: none; overflow: visible; }
 }
+
+
+/* ---------- compact top: less chrome above the list ---------- */
+.utility .wrap { padding-top: 4px; padding-bottom: 4px; font-size: 12px; }
+.mainbar .wrap { padding-top: 8px; padding-bottom: 8px; gap: 8px 28px; }
+.brand img { width: 120px; }                 /* 120px is the brand-guideline minimum */
+.brandtext { font-size: 30px; }
+.brandtext small { margin-top: 1px; }
+.container { padding-top: 14px; }
+.view-head { margin-bottom: 10px; padding-bottom: 6px; align-items: center; }
+.view-head h2 { font-size: 30px; }
+.badge-date { margin: 0 0 0 auto; font-size: 12px; }
+.filters { padding: 12px 14px; gap: 10px; }
+.count { margin: 10px 2px 6px; }
+.table-container { max-height: 80vh; }
+a.btn { display: inline-block; }
+@media (max-width: 767px) { .brand img { width: 100px; } .brandtext { font-size: 24px; } .badge-date { margin-left: 0; } }
+@media (max-width: 767px) {
+  .filter-row.controls { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .filter-row.controls .field.grow { grid-column: 1 / -1; }
+  .filter-row.controls .field[hidden] { display: none; }
+  .filter-row.actions { gap: 8px; }
+  .btn { padding: 9px 12px; font-size: 13px; }
+  .nav { gap: 6px 16px; }
+}
