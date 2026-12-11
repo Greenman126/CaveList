@@ -365,7 +365,7 @@ def inject_index():
     block = (f'<!--B--><nav class="wrap" aria-label="All lists as plain pages"><h2 style="font-family:var(--serif);font-size:24px">Browse every list as a plain page</h2>'
              f'<ul>{links}<li><a href="caverbob/index.html">Caverbob-style lists</a></li><li><a href="lists/index.html">Every state</a></li></ul>'
              f'<details><summary>Caves by US state</summary><ul>{stl}</ul></details></nav><!--/B-->')
-    h = re.sub(r'<!--B-->.*?<!--/B-->', '', h, flags=re.S)
+    h = re.sub(r'[ \t]*<!--B-->.*?<!--/B-->\n', '', h, flags=re.S)          # drop the previous block, including its own line
     h = h.replace('  <footer class="site-footer">', f'  {block}\n  <footer class="site-footer">', 1)
     open(path, 'w', encoding='utf-8').write(h)
 
