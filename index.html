@@ -5,35 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CaveList · Longest and Deepest Caves of the World</title>
   <meta name="description" content="Sortable, filterable rankings of the world's longest and deepest caves, deep pits and largest chambers, with a USA view.">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#924444">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="preload" href="fonts/Sora-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=20261211b">
 </head>
 <body>
   <a class="skip" href="#results">Skip to results</a>
-  <header class="site-header">
-    <div class="head-row">
-      <img src="NSSGeo_draft4-2-2026.svg" alt="NSS Geography and Geology Section logo" class="header-logo">
-      <div class="head-text">
-        <h1 class="page-title">CaveList</h1>
-        <p class="tagline">Longest and deepest caves of the world</p>
-      </div>
+
+  <div class="utility">
+    <div class="wrap">
+      <span>Explore, Study, &amp; Protect Caves.</span>
+      <a href="https://caves.org/" rel="noopener">caves.org</a>
     </div>
-    <nav class="site-navigation" aria-label="Rankings">
-      <div class="nav-group">
-        <span class="group-label">Worldwide</span>
-        <a href="#/world/longest" class="nav-link">Longest</a>
-        <a href="#/world/deepest" class="nav-link">Deepest</a>
-        <a href="#/world/pits" class="nav-link">Pits</a>
-        <a href="#/world/chambers" class="nav-link">Chambers</a>
-      </div>
-      <div class="nav-separator" aria-hidden="true"></div>
-      <div class="nav-group">
-        <span class="group-label">USA</span>
-        <a href="#/usa/longest" class="nav-link">Longest</a>
-        <a href="#/usa/deepest" class="nav-link">Deepest</a>
-        <a href="#/usa/pits" class="nav-link">Pits</a>
-      </div>
-    </nav>
+  </div>
+
+  <header class="mainbar">
+    <div class="wrap">
+      <a class="brand" href="#/world/longest">
+        <img src="img/nss-logo.png" width="150" height="78" alt="National Speleological Society logo">
+        <span class="brandtext">CaveList<small>Longest and deepest caves of the world</small></span>
+      </a>
+      <nav class="nav" aria-label="Rankings">
+        <div class="scope" role="group" aria-label="Region">
+          <a href="#/world/longest" data-scope="world">Worldwide</a>
+          <a href="#/usa/longest" data-scope="usa">USA</a>
+        </div>
+        <div class="cats">
+          <a href="#/world/longest" class="nav-link" data-cat="longest">Longest</a>
+          <a href="#/world/deepest" class="nav-link" data-cat="deepest">Deepest</a>
+          <a href="#/world/pits" class="nav-link" data-cat="pits">Pits</a>
+          <a href="#/world/chambers" class="nav-link" data-cat="chambers">Chambers</a>
+        </div>
+      </nav>
+    </div>
   </header>
+
+  <section class="band">
+    <div class="wrap">
+      <h1>Caves by the numbers</h1>
+      <p>Rankings of the longest and deepest caves, deepest pits and largest chambers, worldwide and in the USA. Filter by country, state or cave type, sort any column, and share a link to exactly what you see.</p>
+      <span id="meta" class="badge-date" hidden></span>
+    </div>
+  </section>
 
   <main class="container">
     <div class="view-head">
@@ -61,6 +76,7 @@
         </label>
       </div>
       <div class="filter-row actions">
+        <button type="button" id="csv" class="btn primary">Download CSV</button>
         <button type="button" id="unitbtn" class="btn">Show imperial (mi / ft)</button>
         <label class="field inline">Per page
           <select id="per"><option>50</option><option selected>100</option><option>250</option><option>500</option><option value="all">All</option></select>
@@ -69,7 +85,6 @@
           <summary class="btn">Columns</summary>
           <div id="colmenu" class="colmenu"></div>
         </details>
-        <button type="button" id="csv" class="btn">Download CSV</button>
         <button type="button" id="copylink" class="btn">Copy link</button>
         <button type="button" id="reset" class="btn ghost">Reset filters</button>
       </div>
@@ -87,11 +102,13 @@
   </main>
 
   <footer class="site-footer">
-    <p id="meta" class="muted"></p>
-    <p>Data: <a href="https://cave-exploring.com/index.php/long-and-deep-caves-of-the-world/" rel="noopener">Long and Deep Caves of the World</a>,
-      compiled by Bob Gulden for the Geology and Geography Section of the National Speleological Society and now maintained at cave-exploring.com.
-      This page is an unofficial, interactive view of those lists; corrections belong with the list maintainers. Cave locations are not published.</p>
+    <div class="wrap">
+      <p>Data: <a href="https://cave-exploring.com/index.php/long-and-deep-caves-of-the-world/" rel="noopener">Long and Deep Caves of the World</a>,
+        compiled by Bob Gulden for the Geology and Geography Section of the National Speleological Society and now maintained at cave-exploring.com.
+        Corrections belong with the list maintainers. Cave locations are not published.</p>
+      <p class="muted">CaveList is an independent, interactive view of those lists. The NSS name and logo are registered trademarks of the National Speleological Society.</p>
+    </div>
   </footer>
-  <script src="app.js"></script>
+  <script src="app.js?v=20261211b"></script>
 </body>
 </html>

@@ -236,7 +236,17 @@
     $('#viewtitle').textContent = `${def.scope === 'usa' ? 'USA' : 'Worldwide'} · ${def.title}`;
     document.title = `${def.scope === 'usa' ? 'USA' : 'World'} ${def.title} · CaveList`;
     $('#viewnote').textContent = def.note || '';
-    document.querySelectorAll('.nav-link').forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#/${view}`));
+    const scope = def.scope, cat = view.split('/')[1];
+    document.querySelectorAll('[data-cat]').forEach(a => {
+      const v = `${scope}/${a.dataset.cat}`;
+      a.hidden = !VIEWS[v]; a.href = `#/${v}`;
+      a.classList.toggle('active', a.dataset.cat === cat);
+      if (a.dataset.cat === cat) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    document.querySelectorAll('[data-scope]').forEach(a => {
+      const v = VIEWS[`${a.dataset.scope}/${cat}`] ? `${a.dataset.scope}/${cat}` : `${a.dataset.scope}/longest`;
+      a.href = `#/${v}`; a.classList.toggle('on', a.dataset.scope === scope);
+    });
 
     // type chips
     const tw = $('#typewrap');
@@ -331,7 +341,7 @@
       $('#tbody').innerHTML = '<tr><td class="empty">Could not load the data files. If you opened this page straight from disk, serve it over http instead.</td></tr>';
       return;
     }
-    if (store.meta) $('#meta').innerHTML = `${store.caves.length.toLocaleString()} caves · ${store.pits.length.toLocaleString()} pits &amp; climbs · data refreshed ${esc(store.meta.updated)}`;
+    if (store.meta) { const m = $('#meta'); m.hidden = false; m.textContent = `Data refreshed ${store.meta.updated} · ${store.caves.length.toLocaleString()} caves · ${store.pits.length.toLocaleString()} pits and climbs`; }
     route();
   }
   document.addEventListener('DOMContentLoaded', init);
