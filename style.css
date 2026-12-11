@@ -190,3 +190,4 @@ a.btn { display: inline-block; }
   .btn { padding: 9px 12px; font-size: 13px; }
   .nav { gap: 6px 16px; }
 }
+[hidden] { display: none !important; }
