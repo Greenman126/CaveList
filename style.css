@@ -191,3 +191,6 @@ a.btn { display: inline-block; }
   .nav { gap: 6px 16px; }
 }
 [hidden] { display: none !important; }
+
+/* keep the nav the same width on every view: a link that doesn't exist for this scope is invisible, not removed */
+.cats .nav-link[hidden] { display: inline-block !important; visibility: hidden; pointer-events: none; }

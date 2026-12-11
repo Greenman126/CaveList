@@ -252,7 +252,7 @@
     const scope = def.scope, cat = view.split('/')[1];
     document.querySelectorAll('[data-cat]').forEach(a => {
       const v = `${scope}/${a.dataset.cat}`;
-      a.hidden = !VIEWS[v]; a.href = `#/${v}`;
+      a.hidden = !VIEWS[v]; a.href = `#/${v}`; a.tabIndex = VIEWS[v] ? 0 : -1; a.setAttribute('aria-hidden', VIEWS[v] ? 'false' : 'true');
       a.classList.toggle('active', a.dataset.cat === cat);
       if (a.dataset.cat === cat) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
