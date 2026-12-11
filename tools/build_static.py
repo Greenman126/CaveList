@@ -9,10 +9,22 @@ Writes:
   sitemap.xml, robots.txt
 Nothing here needs JavaScript. The interactive app (index.html) is untouched.
 """
-import json, os, re, html, datetime, shutil, sys
+import json, os, re, html, datetime, shutil, sys, hashlib
+from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.environ.get('SITE_BASE', 'https://greenman126.github.io/CaveList/')
+if not BASE.endswith('/'):
+    BASE += '/'
+PATH = urlparse(BASE).path or '/'
+
+
+def asset_v(name):
+    """Cache-busting version for an asset = hash of its content, so browsers never keep a stale style.css/app.js."""
+    return hashlib.md5(open(os.path.join(ROOT, name), 'rb').read()).hexdigest()[:8]
+
+
+CSS_V = asset_v('style.css')      # '/CaveList/' on GitHub Pages, '/' on a custom domain
 MI, FT = 0.000621371, 3.28084
 MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 TYPE = {'lava': 'Lava', 'underwater': 'Underwater', 'gypsum': 'Gypsum', 'sea': 'Sea', 'salt': 'Salt', 'ice': 'Ice', 'piping': 'Piping',
@@ -34,6 +46,7 @@ def load(name):
 
 
 caves, pits, chambers = load('caves_data.json'), load('pits_data.json'), load('chambers_data.json')
+caves = [r for r in caves if r.get('status') != 'superseded']   # renamed/stale rows stay in the file but are never ranked
 meta = {}
 try:
     meta = json.load(open(os.path.join(ROOT, 'meta.json')))
@@ -189,8 +202,9 @@ def page(L, p=1, pages=1):
 <link rel="canonical" href="{url}">{prevnext}
 <meta property="og:type" content="website"><meta property="og:title" content="{e(L['title'])}{ptitle} · long.caves"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}img/icon-192.png"><meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
-<link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{ld}</script></head>
+<link rel="stylesheet" href="../style.css?v={CSS_V}">
+<script type="application/ld+json">{ld}</script>
+<style>thead th{{padding:11px 12px;font:600 12px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.05em}}td[data-label="Type"],td[data-label="Date"],td[data-label="Updated"]{{white-space:nowrap}}td{{max-width:none;overflow-wrap:break-word}}.nav .cats{{gap:4px 18px}}.nav-link{{font-size:14px}}</style></head>
 <body>
 <div class="utility"><div class="wrap"><span>Explore, Study, &amp; Protect Caves.</span><a href="https://caves.org/">caves.org</a></div></div>
 <header class="mainbar"><div class="wrap">
@@ -219,7 +233,7 @@ def index_page():
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>All cave rankings · long.caves</title>
 <meta name="description" content="Index of longest and deepest cave rankings for the world and for every US state, plus deep pits and largest chambers.">
-<link rel="canonical" href="{BASE}lists/index.html"><link rel="stylesheet" href="../style.css"></head>
+<link rel="canonical" href="{BASE}lists/index.html"><link rel="stylesheet" href="../style.css?v={CSS_V}"></head>
 <body><div class="utility"><div class="wrap"><span>Explore, Study, &amp; Protect Caves.</span><a href="https://caves.org/">caves.org</a></div></div>
 <main class="container"><h1 style="font-family:var(--serif);font-size:34px">All cave rankings</h1>
 <p><a href="../index.html">Interactive version</a> · <a href="../caverbob/index.html">Caverbob style</a></p>
@@ -339,6 +353,13 @@ def inject_index():
         for i, r in enumerate(L['rows'][:100], 1))
     h = re.sub(r'(<thead id="thead">)(<!--S-->.*?<!--/S-->)?', lambda m: f'{m.group(1)}<!--S--><tr>{hdr}</tr><!--/S-->', h, count=1, flags=re.S)
     h = re.sub(r'(<tbody id="tbody">)(<!--S-->.*?<!--/S-->|<tr><td class="empty">Loading…</td></tr>)', lambda m: f'{m.group(1)}<!--S-->{body}<!--/S-->', h, count=1, flags=re.S)
+    # every absolute URL in the head follows SITE_BASE
+    h = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: f'{m.group(1)}{BASE}{m.group(2)}', h, count=1)
+    h = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: f'{m.group(1)}{BASE}{m.group(2)}', h, count=1)
+    h = re.sub(r'(<meta property="og:image" content=")[^"]*(")', lambda m: f'{m.group(1)}{BASE}img/icon-192.png{m.group(2)}', h, count=1)
+    h = re.sub(r'("@type":"WebSite","name":"long.caves","url":")[^"]*(")', lambda m: f'{m.group(1)}{BASE}{m.group(2)}', h, count=1)
+    h = re.sub(r'style\.css(\?v=[^"]*)?"', f'style.css?v={CSS_V}"', h, count=1)
+    h = re.sub(r'app\.js(\?v=[^"]*)?"', f'app.js?v={asset_v("app.js")}"', h, count=1)
     links = ''.join(f'<li><a href="lists/{s}.html">{e(t)}</a></li>' for s, t in NAV)
     stl = ''.join(f'<li><a href="lists/{sl}.html">{e(k.title())} caves in {e(st)}</a></li>' for st, k, sl in STATE_PAGES)
     block = (f'<!--B--><nav class="wrap" aria-label="All lists as plain pages"><h2 style="font-family:var(--serif);font-size:24px">Browse every list as a plain page</h2>'
@@ -350,5 +371,15 @@ def inject_index():
 
 
 inject_index()
-write('404.html', '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found · long.caves</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/CaveList/style.css"></head><body><main class="container"><h1 style="font-family:var(--serif)">Page not found</h1><p><a href="/CaveList/">Go to long.caves</a> · <a href="/CaveList/lists/index.html">All lists</a></p></main></body></html>')
+write('404.html', f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found · long.caves</title><meta name="robots" content="noindex"><link rel="stylesheet" href="{PATH}style.css"></head><body><main class="container"><h1 style="font-family:var(--serif)">Page not found</h1><p><a href="{PATH}">Go to long.caves</a> · <a href="{PATH}lists/index.html">All lists</a></p></main></body></html>')
+# old page URLs: redirect to the interactive view, canonical to the matching static list
+for old, (sl, hashv) in {'deepest': ('world-deepest', 'world/deepest'), 'pits': ('world-pits', 'world/pits'), 'chambers': ('world-chambers-area', 'world/chambers'),
+                         'usa_longest': ('usa-longest', 'usa/longest'), 'usa_deepest': ('usa-deepest', 'usa/deepest'), 'usa_pits': ('usa-pits', 'usa/pits')}.items():
+    write(f'{old}.html', f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>long.caves</title>\n<meta http-equiv="refresh" content="0; url=index.html#/{hashv}">\n'
+          f'<link rel="canonical" href="{BASE}lists/{sl}.html">\n<script>location.replace("index.html#/{hashv}");</script></head>\n'
+          f'<body><p>This page moved: <a href="index.html#/{hashv}">long.caves</a>.</p></body></html>\n')
+cb = open(os.path.join(ROOT, 'caverbob.html'), encoding='utf-8').read()
+cb = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: f'{m.group(1)}{BASE}caverbob/index.html{m.group(2)}', cb, count=1)
+cb = re.sub(r'caverbob\.js(\?v=[^"]*)?"', f'caverbob.js?v={asset_v("caverbob.js")}"', cb, count=1)
+open(os.path.join(ROOT, 'caverbob.html'), 'w', encoding='utf-8').write(cb)
 print(f"wrote {len(LISTS)} list pages ({len(STATE_PAGES)} state pages), {len(BOB)} caverbob pages, sitemap with {len(urls)} URLs")

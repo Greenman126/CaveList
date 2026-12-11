@@ -371,7 +371,8 @@
     const get = f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
     try {
       const [c, p, ch, meta] = await Promise.all([get('caves_data.json'), get('pits_data.json'), get('chambers_data.json'), get('meta.json').catch(() => null)]);
-      store.caves = c.data; store.pits = p.data; store.chambers = ch.data; store.meta = meta;
+      // superseded = renamed/stale rows kept in the data file but never ranked
+      store.caves = c.data.filter(r => r.status !== 'superseded'); store.pits = p.data; store.chambers = ch.data; store.meta = meta;
     } catch (e) {
       $('#tbody').innerHTML = '<tr><td class="empty">Could not load the data files. If you opened this page straight from disk, serve it over http instead.</td></tr>';
       return;

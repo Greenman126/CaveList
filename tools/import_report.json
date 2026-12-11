@@ -1,0 +1,663 @@
+{
+ "parsed": 412,
+ "skipped": [],
+ "repaired": [
+  {
+   "cave": "Abisso Pozzo della Neve",
+   "notes": [
+    "depth ft 3438.3 vs m 1109.0: kept meters"
+   ]
+  },
+  {
+   "cave": "Caverne du Brule De Citron Galet",
+   "notes": [
+    "depth mismatch ft=308.0 m=1010.5"
+   ]
+  },
+  {
+   "cave": "Reseau Ded",
+   "notes": [
+    "depth ft 2559.0 vs m 740.0: kept meters"
+   ]
+  }
+ ],
+ "kept_existing": [],
+ "duplicates": [
+  {
+   "kept": "#157 Suiyang Shuanghe Dongqun",
+   "dropped": "#159 Suiyang Shuanghe Dongqun",
+   "why": "same name and depth"
+  },
+  {
+   "possible": [
+    "#154 Trnulj?ica (Slovenia)",
+    "#155 Trnuljcica (Slovenia)"
+   ],
+   "action": "both kept: review"
+  },
+  {
+   "possible": [
+    "#245 Sistema del Col Lopic (Italy)",
+    "#246 Complesso Faraonc-Fanaccia (Italy)"
+   ],
+   "action": "both kept: review"
+  },
+  {
+   "possible": [
+    "#331 Sistema de la Punta de las Olas-Cueva Escarchada (Spain)",
+    "#332 Sima de la Calabaza (Spain)"
+   ],
+   "action": "both kept: review"
+  },
+  {
+   "possible": [
+    "#335 Paka Sala (Slovenia)",
+    "#336 Pala Skala (Montenegro)"
+   ],
+   "action": "both kept: review"
+  },
+  {
+   "skipped_new": "Trnuljcica",
+   "looks_like_copy_of": "Trnulj?ica",
+   "why": "identical length, depth and date as another record: likely a pasted-over row; not added"
+  },
+  {
+   "skipped_new": "Sima de la Calabaza",
+   "looks_like_copy_of": "Sistema de la Punta de las Olas-Cueva Escarchada",
+   "why": "identical length, depth and date as another record: likely a pasted-over row; not added"
+  },
+  {
+   "skipped_new": "Paka Sala",
+   "looks_like_copy_of": "Pala Skala",
+   "why": "identical length, depth and date as another record: likely a pasted-over row; not added"
+  }
+ ],
+ "new": [
+  {
+   "notes": [
+    "length cells were feet/meters"
+   ],
+   "rank": 150,
+   "cave": "Biokovka",
+   "country": "Croatia",
+   "depth_m": "930",
+   "len_m": 545.0
+  },
+  {
+   "notes": [],
+   "rank": 234,
+   "cave": "Palomora-Agua Pajarito",
+   "country": "Mexico",
+   "depth_m": "794",
+   "len_m": 2046.5
+  }
+ ],
+ "changed": [
+  {
+   "cave": "Schwer-Höhlensystem",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Jubiläumsschacht",
+   "state": "Hoher Göll",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Feichtner-Schachthöhle",
+   "state": "Glocknergruppe",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Steinbockschacht",
+   "state": "Hochschwab",
+   "notes": [],
+   "diffs": {
+    "length_meters": [
+     2851.0,
+     3012.0
+    ],
+    "depth_meters": [
+     "1127",
+     "1128"
+    ],
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Herbsthöhle (Mäanderhöhle)",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Bleikogelhöhle (Hedwigshöhle)",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Schartenschacht",
+   "state": "Hoher Göll",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Mittehöhle P-D27",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Schnee-Maria-Höhle",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Hochlecken-Großhöhle",
+   "state": "Höllengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Trunkenboldschacht",
+   "state": "Totes Gebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Höhle in Roten Steinen",
+   "state": "Hagengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Gipfelloch",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Grutred-Höhlensystem",
+   "state": "Hoher Göll",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Thorhöhle",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Cabrihöhle",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Tropik-Höhlensystem",
+   "state": "Leoganger Steinberge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Kreuzhöhle",
+   "state": "Loferer Steinberge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Orkanhöhle",
+   "state": "Dachstein",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Schauriger Schacht C13",
+   "state": "Loferer Steinberge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Ariadnahöhle",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Schacht der Verlorenen",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Pigpen 2",
+   "state": "Dachstein",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Wieserloch",
+   "state": "Leoganger Steinberge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Voodoo-Canyon",
+   "state": "Dachstein",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "HH Cave",
+   "state": "South Island",
+   "notes": [],
+   "diffs": {
+    "length_meters": [
+     13712.0,
+     1310.0
+    ]
+   }
+  },
+  {
+   "cave": "Bretterschacht",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Furtowischacht",
+   "state": "Hochschwab",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Klondike-Kloce-Höhlensystem",
+   "state": "Karnische Alpen",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Bärengasse-Windschacht",
+   "state": "Dachstein",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Herbsthöhle",
+   "state": "Loferer Steinberge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Koboldschacht",
+   "state": "Hoher Göll",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Sistema de la Punta de las Olas-Cueva Escarchada",
+   "state": "Huesca",
+   "notes": [],
+   "diffs": {
+    "depth_meters": [
+     "618",
+     "671"
+    ],
+    "date": [
+     "2024-06",
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "cave": "Stadelalm-Eiskluft",
+   "state": "Ennstaler Alpen",
+   "notes": [],
+   "diffs": {
+    "length_meters": [
+     4381.0,
+     4553.0
+    ],
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Ogrschacht",
+   "state": "Hoher Göll",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Eisturnerhöhle",
+   "state": "Dachstein",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "cave": "Kuchelberg-Windhöhle",
+   "state": "Tennengebirge",
+   "notes": [],
+   "diffs": {
+    "date": [
+     "2024-06",
+     "2026-09"
+    ]
+   }
+  }
+ ],
+ "unmatched_wildcards": [
+  "Biokovka"
+ ],
+ "renamed": [
+  {
+   "old": "Bleikogelhöhle (Hedwigshöhle P351)",
+   "new": "Bleikogelhöhle (Hedwigshöhle)",
+   "country": "Austria"
+  },
+  {
+   "old": "HH Cave (Honeycomb Hill)",
+   "new": "HH Cave",
+   "country": "New Zealand"
+  }
+ ],
+ "older_than_existing_skipped": [
+  "Tanne de la Canicule ou SD 27",
+  "Tune des Renards",
+  "Rèseau des Zorzières",
+  "Antre des Damnes",
+  "Reseau Paloume",
+  "Gouffre de",
+  "Couey Lotge",
+  "Rèseau Trois Dents - Quèbe de Coiche",
+  "Rèseau de Bovinant",
+  "Gouffre Georges",
+  "Gouffre de la Consolation",
+  "Gouffre des Moris vivants",
+  "Gouffre Romy",
+  "Gouffre de la Rasse",
+  "Scialet des Pullis",
+  "Gouffre de Gournier",
+  "Aven du CaladIre",
+  "Rèseau de Balacha",
+  "Rèseau de la Pointe de Sans Bet",
+  "Les cinq Scialets - Hachoir à Viande",
+  "Scialet Zakapouët",
+  "Gouffre du Mail",
+  "Rèseau de la Pique",
+  "Tanne ê Chaw alies la Grand Trou",
+  "Rèseau Belle - Cassagnous",
+  "Gouffre du Rocher de Louctores",
+  "Gouffre du Papilion"
+ ],
+ "marked_superseded": [
+  {
+   "cave": "Gruberhornhöhle",
+   "country": "Austria",
+   "depth_m": "854",
+   "date": "2024-06"
+  },
+  {
+   "cave": "Gamssteighöhle",
+   "country": "Austria",
+   "depth_m": "1025",
+   "date": "2024-06"
+  },
+  {
+   "cave": "Gamslöcher-Kolowrat-Höhlensystem",
+   "country": "Austria",
+   "depth_m": "1147",
+   "date": "2024-06"
+  },
+  {
+   "cave": "Torca de la Llana de la Len",
+   "country": "Spain",
+   "depth_m": "624",
+   "date": "2023-04"
+  },
+  {
+   "cave": "Sistema Cembavieya-Parodia",
+   "country": "Spain",
+   "depth_m": "957",
+   "date": "2023-04"
+  },
+  {
+   "cave": "Sima del Aire",
+   "country": "Spain",
+   "depth_m": "753",
+   "date": "2023-04"
+  },
+  {
+   "cave": "Tropik-Höhlensystem (Viertel-Tropik-Höhle)",
+   "country": "Austria",
+   "depth_m": "783",
+   "date": "2023-03"
+  },
+  {
+   "cave": "Sistema sima GESM - sima de la Luna",
+   "country": "Spain",
+   "depth_m": "1098",
+   "date": "2022-03"
+  },
+  {
+   "cave": "Sima del Nevero",
+   "country": "Spain",
+   "depth_m": "790",
+   "date": "2022-03"
+  },
+  {
+   "cave": "Grallera de Pico Fenez (T.38)",
+   "country": "Spain",
+   "depth_m": "640",
+   "date": "2021-05"
+  },
+  {
+   "cave": "Sistema del Jou la Canal Parda - Canaiòn de los Desvios",
+   "country": "Spain",
+   "depth_m": "956",
+   "date": "2020-08"
+  },
+  {
+   "cave": "Bulmer Caverns ( Castle Keep - Gormenghast)",
+   "country": "New Zealand",
+   "depth_m": "755",
+   "date": "2016-09"
+  },
+  {
+   "cave": "Torca Tejera",
+   "country": "Spain",
+   "depth_m": "738",
+   "date": "2016-09"
+  },
+  {
+   "cave": "Illyuzia-Mezhonnogo-Snezhnaya",
+   "country": "Georgia",
+   "depth_m": "1760",
+   "date": "2016-08"
+  },
+  {
+   "cave": "Vishevsky - Boylok (Boybuloq)",
+   "country": "Uzbekistan",
+   "depth_m": "2033",
+   "date": "2016-07"
+  },
+  {
+   "cave": "Çukurpinar",
+   "country": "Turkey",
+   "depth_m": "1196",
+   "date": "2010-12"
+  }
+ ],
+ "depth_range_min": 600.0
+}

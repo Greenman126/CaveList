@@ -124,7 +124,7 @@
     try {
       const get = u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); });
       const [c, p, ch] = await Promise.all([get('caves_data.json'), get('pits_data.json'), get('chambers_data.json')]);
-      store.caves = c.data; store.pits = p.data; store.chambers = ch.data;
+      store.caves = c.data.filter(r => r.status !== 'superseded'); store.pits = p.data; store.chambers = ch.data;
     } catch { $('#top').textContent = 'Could not load the data files.'; return; }
     route();
   }

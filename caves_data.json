@@ -3614,7 +3614,7 @@
     },
     {
       "type": "",
-      "cave_name": "Trnulj?ica",
+      "cave_name": "Trnuljcica",
       "country": "Slovenia",
       "state": "Kanin",
       "county": "Skala nad Glavo",
@@ -3933,7 +3933,7 @@
       "length_meters": 4354.0,
       "depth_meters": "723",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4017,7 +4017,7 @@
       "length_meters": 8504.0,
       "depth_meters": "804",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4029,7 +4029,7 @@
       "length_meters": 5381.0,
       "depth_meters": "783",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4041,7 +4041,7 @@
       "length_meters": 1056.0,
       "depth_meters": "801",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4161,7 +4161,7 @@
       "length_meters": 4303.0,
       "depth_meters": "748",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4185,7 +4185,7 @@
       "length_meters": 2166.0,
       "depth_meters": "742",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4197,7 +4197,7 @@
       "length_meters": 5567.0,
       "depth_meters": "752",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4209,7 +4209,7 @@
       "length_meters": 1035.0,
       "depth_meters": "753",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4221,7 +4221,7 @@
       "length_meters": 1572.0,
       "depth_meters": "754",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4281,7 +4281,7 @@
       "length_meters": 4025.0,
       "depth_meters": "782",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4293,7 +4293,7 @@
       "length_meters": 3000.0,
       "depth_meters": "730",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4342,7 +4342,8 @@
       "depth_meters": "854",
       "source": "Lukas Plan email",
       "date": "2024-06",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -4353,7 +4354,7 @@
       "length_meters": 7015.0,
       "depth_meters": "821",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4365,7 +4366,7 @@
       "length_meters": 2956.0,
       "depth_meters": "935",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4389,7 +4390,7 @@
       "length_meters": 3055.0,
       "depth_meters": "947",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4425,7 +4426,7 @@
       "length_meters": 2542.0,
       "depth_meters": "972",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4466,14 +4467,14 @@
     },
     {
       "type": "",
-      "cave_name": "Bleikogelhöhle (Hedwigshöhle P351)",
+      "cave_name": "Bleikogelhöhle (Hedwigshöhle)",
       "country": "Austria",
       "state": "Tennengebirge",
       "county": "Salzburg",
       "length_meters": 2000.0,
       "depth_meters": "1023",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4486,7 +4487,8 @@
       "depth_meters": "1025",
       "source": "Lukas Plan email",
       "date": "2024-06",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -4497,7 +4499,7 @@
       "length_meters": 1588.0,
       "depth_meters": "1029",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4533,7 +4535,7 @@
       "length_meters": 6273.0,
       "depth_meters": "1219",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4581,7 +4583,7 @@
       "length_meters": 2378.0,
       "depth_meters": "1173",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4593,7 +4595,7 @@
       "length_meters": 2570.0,
       "depth_meters": "840",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4641,7 +4643,7 @@
       "length_meters": 1717.0,
       "depth_meters": "855",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4654,7 +4656,8 @@
       "depth_meters": "1147",
       "source": "Lukas Plan email",
       "date": "2024-06",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -4665,7 +4668,7 @@
       "length_meters": 1700.0,
       "depth_meters": "859",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4677,7 +4680,7 @@
       "length_meters": 7706.0,
       "depth_meters": "1145",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4701,7 +4704,7 @@
       "length_meters": 6571.0,
       "depth_meters": "884",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4710,10 +4713,10 @@
       "country": "Austria",
       "state": "Hochschwab",
       "county": "Steiermark",
-      "length_meters": 2851.0,
-      "depth_meters": "1127",
+      "length_meters": 3012.0,
+      "depth_meters": "1128",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4737,7 +4740,7 @@
       "length_meters": 4494.0,
       "depth_meters": "715",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4785,7 +4788,7 @@
       "length_meters": 2100.0,
       "depth_meters": "677",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4797,7 +4800,7 @@
       "length_meters": 1015.0,
       "depth_meters": "684",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4809,7 +4812,7 @@
       "length_meters": 900.0,
       "depth_meters": "687",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4821,7 +4824,7 @@
       "length_meters": 1600.0,
       "depth_meters": "610",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4833,7 +4836,7 @@
       "length_meters": 1740.0,
       "depth_meters": "615",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4843,9 +4846,9 @@
       "state": "Huesca",
       "county": "Pirineos",
       "length_meters": 7251.0,
-      "depth_meters": "618",
+      "depth_meters": "671",
       "source": "Jose Luis Membrados email",
-      "date": "2024-06",
+      "date": "2026-11",
       "comment": ""
     },
     {
@@ -4857,7 +4860,7 @@
       "length_meters": 950.0,
       "depth_meters": "605",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4866,10 +4869,10 @@
       "country": "Austria",
       "state": "Ennstaler Alpen",
       "county": "Steiermark",
-      "length_meters": 4381.0,
+      "length_meters": 4553.0,
       "depth_meters": "627",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4881,7 +4884,7 @@
       "length_meters": 1650.0,
       "depth_meters": "713",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -4893,7 +4896,7 @@
       "length_meters": 5500.0,
       "depth_meters": "690",
       "source": "Lukas Plan email",
-      "date": "2024-06",
+      "date": "2026-09",
       "comment": ""
     },
     {
@@ -5398,7 +5401,8 @@
       "depth_meters": "624",
       "source": "Jose Luis Membrado e-mail",
       "date": "2023-04",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -5518,7 +5522,8 @@
       "depth_meters": "957",
       "source": "Jose Luis Membrado e-mail",
       "date": "2023-04",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -5530,7 +5535,8 @@
       "depth_meters": "753",
       "source": "Jose Luis Membrado e-mail",
       "date": "2023-04",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -5686,7 +5692,8 @@
       "depth_meters": "783",
       "source": "Austrian Speleological Association (hoehle.org/laengste-tiefste)",
       "date": "2023-03",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -9370,7 +9377,8 @@
       "depth_meters": "1098",
       "source": "Jose Luis Membrado e-mail",
       "date": "2022-03",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -9502,7 +9510,8 @@
       "depth_meters": "790",
       "source": "Jose Luis Membrado e-mail",
       "date": "2022-03",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "underwater",
@@ -10690,7 +10699,8 @@
       "depth_meters": "640",
       "source": "Jose Luis Membrado e-mail",
       "date": "2021-05",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -14806,7 +14816,8 @@
       "depth_meters": "956",
       "source": "Jose Luis Membrado e-mail",
       "date": "2020-08",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -24490,7 +24501,8 @@
       "depth_meters": "755",
       "source": "Lindsay Main NZ Speleological Soc. Info Officer",
       "date": "2016-09",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -24778,7 +24790,8 @@
       "depth_meters": "738",
       "source": "Jose Luis Membrado e-mail",
       "date": "2016-09",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "lava",
@@ -24922,7 +24935,8 @@
       "depth_meters": "1760",
       "source": "Web",
       "date": "2016-08",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -26086,7 +26100,8 @@
       "depth_meters": "2033",
       "source": "Vladimir Dolgly",
       "date": "2016-07",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "lava",
@@ -30314,11 +30329,11 @@
     },
     {
       "type": "",
-      "cave_name": "HH Cave (Honeycomb Hill)",
+      "cave_name": "HH Cave",
       "country": "New Zealand",
       "state": "South Island",
       "county": "Mt Arthur",
-      "length_meters": 13712.0,
+      "length_meters": 1310.0,
       "depth_meters": "721",
       "source": "Lindsay Main NZ Speleological Soc. Info Officer",
       "date": "2016-01",
@@ -34078,7 +34093,8 @@
       "depth_meters": "1196",
       "source": "https://tumaf.org/turkiyenin-en-uzun-ve-en-derin-magaralari/",
       "date": "2010-12",
-      "comment": ""
+      "comment": " [Not in the current world deepest list as of import 2026-12-11; hidden from rankings, kept in the data file.]",
+      "status": "superseded"
     },
     {
       "type": "",
@@ -49019,6 +49035,32 @@
       "source": "Benjamin Palladino email",
       "date": "2026-10",
       "comment": ""
+    },
+    {
+      "type": "",
+      "cave_name": "Biokovka",
+      "country": "Croatia",
+      "state": "",
+      "county": "Dalmatia",
+      "length_meters": 545.0,
+      "depth_meters": "930",
+      "source": "Aida Bariši? email",
+      "date": "2026-09",
+      "comment": "",
+      "status": ""
+    },
+    {
+      "type": "",
+      "cave_name": "Palomora-Agua Pajarito",
+      "country": "Mexico",
+      "state": "Oaxaca",
+      "county": "",
+      "length_meters": 2046.5,
+      "depth_meters": "794",
+      "source": "Matt Covington email",
+      "date": "2026-07",
+      "comment": "",
+      "status": ""
     }
   ]
 }
