@@ -247,7 +247,7 @@
   function buildControls() {
     const def = VIEWS[view], set = def.set;
     $('#viewtitle').textContent = `${def.scope === 'usa' ? 'USA' : 'Worldwide'} · ${def.title}`;
-    document.title = `${def.scope === 'usa' ? 'USA' : 'World'} ${def.title} · CaveList`;
+    document.title = `${def.scope === 'usa' ? 'USA' : 'World'} ${def.title} · long.caves`;
     $('#viewnote').textContent = def.note || '';
     const scope = def.scope, cat = view.split('/')[1];
     document.querySelectorAll('[data-cat]').forEach(a => {

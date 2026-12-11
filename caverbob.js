@@ -66,10 +66,10 @@
 
   function render() {
     const L = LISTS[cur];
-    $('#top').innerHTML = '<b>CaveList · Caverbob style</b>' +
+    $('#top').innerHTML = '<b>long.caves · Caverbob style</b>' +
       Object.entries(LISTS).map(([k, v]) => k === cur ? `<b>[${esc(v.label)}]</b>` : `<a href="#${k}">${esc(v.label)}</a>`).join(' ') +
-      ' &nbsp;|&nbsp; <a href="index.html">Back to the modern CaveList</a>';
-    document.title = `${L.label} · Caverbob style · CaveList`;
+      ' &nbsp;|&nbsp; <a href="index.html">Back to the modern long.caves</a>';
+    document.title = `${L.label} · Caverbob style · long.caves`;
     const key = sortKey || L.key;
     const dir = sortKey ? sortDir : -1;
     let rows = store[L.set].filter(L.filter);
