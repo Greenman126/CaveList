@@ -1,0 +1,11 @@
+{
+  "_comment": "Decisions about the source lists that the merge scripts must remember. Edit with care; every entry was reviewed by a person or by Hermes on 2026-12-11.",
+  "skip": [
+    ["Paka Sala", "Slovenia"],
+    ["Sima de la Calabaza", "Spain"],
+    ["Trnuljcica", "Slovenia"]
+  ],
+  "alias": {
+    "Trnulj?ica": "Trnuljcica"
+  }
+}

@@ -7,7 +7,7 @@ Reads cached HTML pages in src_dir (see fetch_lists.py), merges into
 reports records that are no longer found in any fetched list.
 Without --write it only prints/writes the report.
 """
-import json, sys, os, re, collections, datetime
+import json, sys, os, re, collections, datetime, difflib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from parse_lists import parse, norm
 
@@ -29,6 +29,19 @@ def num(x):
     except Exception:
         return None
 
+CUR = {}
+_cp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curation.json')
+if os.path.exists(_cp):
+    CUR = json.load(open(_cp, encoding='utf-8'))
+SKIP = {(norm(n), norm(c)) for n, c in CUR.get('skip', [])}          # rows known to be copy-paste errors in the source
+ALIAS = {norm(a): b for a, b in CUR.get('alias', {}).items()}        # damaged source name -> clean name we store
+LOOSE_PAGES = {'world-longest-sea-caves', 'world-piping-caves'}      # pages whose columns do not carry state/county the way our records do
+
+
+def blank(x):
+    return '' if (x or '').strip() in ('-', '?', '.') else (x or '').strip()
+
+
 def key(r):
     return (norm(r['cave_name']), norm(r['country']), norm(r['state']), norm(r['county']))
 
@@ -36,7 +49,14 @@ def key3(r):
     return key(r)[:3]
 
 def row_to_rec(r, page):
+    if page == 'world-longest-sea-caves':
+        r = {'CAVE NAME': r.get('Cave Name'), 'COUNTRY': r.get('Country'), 'Length (m)': r.get('Length (m)'), 'Length (ft)': r.get('Length (ft)')}
+    elif page == 'world-piping-caves':
+        cs = (r.get('Country/State') or '').split('/')
+        r = {'CAVE NAME': r.get('Cave Name'), 'COUNTRY': cs[0].strip(), 'Length (m)': r.get('Length (m)'), 'Length (mi)': r.get('Length (mi)'),
+             'Depth (m)': r.get('Depth (m)'), 'Depth (ft)': r.get('Depth (ft)'), 'SOURCE': r.get('Reference'), 'COMMENT': r.get('comment')}
     name = r.get('CAVE NAME') or r.get('CAVE') or r.get('Cave Name') or ''
+    name = ALIAS.get(norm(name), name)
     code = (r.get('TYPE') or '').strip().upper().rstrip('.')
     typ = TYPE.get(code)
     if typ is None:
@@ -51,18 +71,22 @@ def row_to_rec(r, page):
         D = str(round(num(r.get('Depth (ft)')) / 3.28084, 2))
     if num(D) is not None and num(D) == 0:
         D = ''
-    return {'type': typ, 'cave_name': name, 'country': r.get('COUNTRY', ''), 'state': r.get('STATE', ''),
-            'county': r.get('COUNTY', ''), 'length_meters': L, 'depth_meters': D,
-            'source': r.get('SOURCE', ''), 'date': r.get('DATE', ''), 'comment': r.get('COMMENT', r.get('Comment', ''))}
+    return {'type': typ, 'cave_name': name, 'country': blank(r.get('COUNTRY', '')), 'state': blank(r.get('STATE', '')),
+            'county': blank(r.get('COUNTY', '')), 'length_meters': L, 'depth_meters': D,
+            'source': blank(r.get('SOURCE', '')), 'date': r.get('DATE', r.get('Date', '')) or '', 'comment': r.get('COMMENT', r.get('Comment', ''))}
 
 cur_path = os.path.join(repo, 'caves_data.json')
 cur_doc = json.load(open(cur_path))
 cur = cur_doc['data']
 by4 = collections.defaultdict(list)
 by3 = collections.defaultdict(list)
+by_nc = collections.defaultdict(list)
 for c in cur:
+    if c.get('status') == 'superseded':
+        continue                                   # hidden rows are never revived or updated
     by4[key(c)].append(c)
     by3[key3(c)].append(c)
+    by_nc[(norm(c['cave_name']), norm(c['country']), c.get('type', ''))].append(c)
 
 report = {'pages': {}, 'new': [], 'changed': [], 'orphans': [], 'ambiguous': [], 'unknown_types': []}
 seen_ids = set()
@@ -76,18 +100,42 @@ for page in LONG_PAGES:
     report['pages'][page] = len(rows)
     for r in rows:
         rec = row_to_rec(r, page)
-        if not rec['cave_name']:
+        if not rec['cave_name'] or (norm(rec['cave_name']), norm(rec['country'])) in SKIP:
+            if rec['cave_name']:
+                report.setdefault('skipped_by_curation', []).append(rec['cave_name'])
             continue
+        rec['_loose'] = page in LOOSE_PAGES
+        rec['_page_type'] = PAGE_TYPE.get(page)
         k = key(rec)
         old = incoming.get(k)
         if old is None or (rec['date'] or '') > (old['date'] or ''):
             incoming[k] = rec
 
+def c_type(rec):
+    return rec.get('type', '')
+
+
 def pick_existing(rec):
+    if rec.get('_loose'):                         # match on name + country only, then on a very similar name in the same country
+        m = by_nc.get((norm(rec['cave_name']), norm(rec['country']), rec['_page_type']))   # same name AND same cave type, or it is a different cave
+        if not m:
+            same = [c for c in cur if c.get('status') != 'superseded' and norm(c['country']) == norm(rec['country']) and c.get('type') == rec['_page_type']]
+            best = max(((difflib.SequenceMatcher(None, norm(c['cave_name']), norm(rec['cave_name'])).ratio(), c) for c in same), key=lambda t: t[0], default=(0, None))
+            m = [best[1]] if best[0] >= 0.88 else None
+        if m:
+            return m[0] if len(m) == 1 else min(m, key=lambda c: abs((c['length_meters'] or 0) - (rec['length_meters'] or 0)))
+        return None
     m = by4.get(key(rec))
     if m:
         return m[0] if len(m) == 1 else min(m, key=lambda c: abs((c['length_meters'] or 0) - (rec['length_meters'] or 0)))
     m = by3.get(key3(rec))
+    if m:
+        # an existing record whose own exact entry is also in the incoming lists is a different cave (e.g. two King Caves in
+        # different Tennessee counties); do not let a near-match overwrite it
+        def other_cave(c):
+            a, b = c.get('length_meters'), rec.get('length_meters')
+            return key(c) in incoming and key(c) != key(rec) and a and b and abs(a - b) / max(a, b) > 0.3
+        m = [c for c in m if not other_cave(c)]
     if m:
         if len(m) == 1:
             return m[0]
@@ -97,6 +145,9 @@ def pick_existing(rec):
             return mm[0]
         report['ambiguous'].append((rec['cave_name'], rec['state'], rec['county'], len(m)))
         return 'AMBIG'
+    same = [c for c in by_nc.get((norm(rec['cave_name']), norm(rec['country']), c_type(rec)), []) if rec['length_meters'] and c['length_meters'] and abs(c['length_meters'] - rec['length_meters']) <= 1]
+    if len(same) == 1:                            # same name, country and length: the state is just spelled differently
+        return same[0]
     return None
 
 FIELDS = ['type', 'county', 'length_meters', 'depth_meters', 'source', 'date', 'comment']
@@ -109,18 +160,24 @@ for k, rec in incoming.items():
         report['new'].append({k2: rec[k2] for k2 in ('cave_name', 'country', 'state', 'length_meters', 'depth_meters', 'date', 'type')})
         continue
     seen_ids.add(id(ex))
+    if rec['date'] and ex.get('date') and rec['date'] < ex['date']:
+        report.setdefault('older_than_existing_skipped', []).append(ex['cave_name'])
+        continue
     diffs = {}
     for f in FIELDS:
         a, b = ex.get(f), rec.get(f)
         if f in ('length_meters',):
-            if a is None or b is None or abs(float(a) - float(b)) > 0.5:
-                if not (a is None and b is None):
-                    diffs[f] = (a, b)
+            if b in (None, '', 0, 0.0):
+                continue                              # an empty or zero length in the source never overwrites a known one
+            if a is None or abs(float(a) - float(b)) > 0.5:
+                diffs[f] = (a, b)
         elif f == 'depth_meters':
             if (num(a) is None or num(a) == 0) and (num(b) is None or num(b) == 0):
                 continue
             if num(a) is None or num(b) is None or abs(num(a) - num(b)) > 0.05:
                 diffs[f] = (a, b)
+        elif rec.get('_loose') and f in ('county', 'date', 'type', 'comment'):
+            continue
         elif f in ('comment', 'source', 'date', 'type', 'county'):
             if (a or '') != (b or '') and (b or '') != '':
                 diffs[f] = (a, b)

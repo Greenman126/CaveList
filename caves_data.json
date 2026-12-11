@@ -381,7 +381,7 @@
       "length_meters": 12400.0,
       "depth_meters": "150",
       "source": "Liste des cavites naturelles les plus longues de France",
-      "date": "2022-06",
+      "date": "6-22",
       "comment": ""
     },
     {
@@ -405,7 +405,7 @@
       "length_meters": 12000.0,
       "depth_meters": "237",
       "source": "Liste des cavites naturelles les plus longues de France",
-      "date": "2022-06",
+      "date": "6-22",
       "comment": ""
     },
     {
@@ -429,7 +429,7 @@
       "length_meters": 12000.0,
       "depth_meters": "60",
       "source": "Liste des cavites naturelles les plus longues de France",
-      "date": "2022-06",
+      "date": "6-22",
       "comment": ""
     },
     {
@@ -657,7 +657,7 @@
       "length_meters": 10800.0,
       "depth_meters": "104",
       "source": "Liste des cavites naturelles les plus longues de France",
-      "date": "2022-06",
+      "date": "6-22",
       "comment": ""
     },
     {
@@ -681,7 +681,7 @@
       "length_meters": 15600.0,
       "depth_meters": "173",
       "source": "Liste des cavites naturelles les plus longues de France",
-      "date": "2022-06",
+      "date": "6-22",
       "comment": ""
     },
     {
@@ -705,7 +705,7 @@
       "length_meters": 16051.0,
       "depth_meters": "406",
       "source": "Liste des cavites naturelles les plus longues de France",
-      "date": "2022-06",
+      "date": "6-22",
       "comment": ""
     },
     {
@@ -1125,7 +1125,7 @@
       "length_meters": 1262.0,
       "depth_meters": "",
       "source": "Michal Filippi e-mail",
-      "date": "2026-05",
+      "date": "8-2018",
       "comment": ""
     },
     {
@@ -5240,7 +5240,7 @@
       "cave_name": "Skinmites",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 1689.8,
       "depth_meters": "11.35",
       "source": "Garry Petrie e-mail",
@@ -6624,7 +6624,7 @@
       "cave_name": "Scotts",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 3600.2,
       "depth_meters": "64.5",
       "source": "Garry Petrie e-mail",
@@ -6972,7 +6972,7 @@
       "cave_name": "Little Red River",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 1200.0,
       "depth_meters": "125.26",
       "source": "Garry Petrie e-mail",
@@ -7044,7 +7044,7 @@
       "cave_name": "Ape Cave",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 4141.5,
       "depth_meters": "184.8",
       "source": "Garry Petrie e-mail",
@@ -7056,7 +7056,7 @@
       "cave_name": "Deadhorse",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 4401.6,
       "depth_meters": "74.3",
       "source": "Garry Petrie e-mail",
@@ -7296,7 +7296,7 @@
       "cave_name": "Poachers",
       "country": "USA",
       "state": "Washington",
-      "county": "Kickatat",
+      "county": "Kickatat County",
       "length_meters": 3103.9,
       "depth_meters": "36.77",
       "source": "Garry Petrie e-mail",
@@ -7320,7 +7320,7 @@
       "cave_name": "Falls Creek",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 3149.3,
       "depth_meters": "97.23",
       "source": "Garry Petrie e-mail",
@@ -7392,7 +7392,7 @@
       "cave_name": "Pickings",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 2158.0,
       "depth_meters": "45.49",
       "source": "Garry Petrie e-mail",
@@ -7404,7 +7404,7 @@
       "cave_name": "Chubby Bunny",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 2205.2,
       "depth_meters": "49.74",
       "source": "Garry Petrie e-mail",
@@ -7416,7 +7416,7 @@
       "cave_name": "Oles",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 1932.8,
       "depth_meters": "98.41",
       "source": "Garry Petrie e-mail",
@@ -7428,7 +7428,7 @@
       "cave_name": "New",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 2304.8,
       "depth_meters": "49.34",
       "source": "Garry Petrie e-mail",
@@ -7452,7 +7452,7 @@
       "cave_name": "Dynamited",
       "country": "USA",
       "state": "Washington",
-      "county": "Skamania",
+      "county": "Skamania County",
       "length_meters": 3762.8,
       "depth_meters": "99.2",
       "source": "Garry Petrie e-mail",
@@ -8356,7 +8356,7 @@
       "length_meters": 110.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 2 P193",
-      "date": "2022-08",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -8821,9 +8821,9 @@
       "country": "Argentina",
       "state": "Rodeo san Juan",
       "county": "",
-      "length_meters": 318.4,
+      "length_meters": 563.64,
       "depth_meters": "74",
-      "source": "EspeleoAr - UAE",
+      "source": "Dino Mendy email",
       "date": "2022-08",
       "comment": ""
     },
@@ -8859,7 +8859,7 @@
       "county": "",
       "length_meters": 488.7,
       "depth_meters": "",
-      "source": "EspeleoAr - UAE",
+      "source": "Dino Mendy",
       "date": "2022-08",
       "comment": ""
     },
@@ -8869,9 +8869,9 @@
       "country": "Argentina",
       "state": "Rodeo san Juan",
       "county": "",
-      "length_meters": 556.0,
-      "depth_meters": "",
-      "source": "EspeleoAr - UAE",
+      "length_meters": 832.2,
+      "depth_meters": "31.3",
+      "source": "Dino Mendy email",
       "date": "2022-08",
       "comment": ""
     },
@@ -8905,9 +8905,9 @@
       "country": "Argentina",
       "state": "Prevot",
       "county": "Carubelli",
-      "length_meters": 1225.0,
-      "depth_meters": "61",
-      "source": "EspeleoAr - UAE",
+      "length_meters": 2051.0,
+      "depth_meters": "112",
+      "source": "Dino Mendy email",
       "date": "2022-08",
       "comment": ""
     },
@@ -10590,7 +10590,7 @@
       "length_meters": 9100.0,
       "depth_meters": "",
       "source": "cavemlynky@gmail.com",
-      "date": "2021-05",
+      "date": "5-2021",
       "comment": ""
     },
     {
@@ -10747,7 +10747,7 @@
       "length_meters": 249.0,
       "depth_meters": "",
       "source": "Annika Anderssohn master Thesis",
-      "date": "2021-04",
+      "date": "4-2021",
       "comment": ""
     },
     {
@@ -15464,7 +15464,7 @@
       "length_meters": 380.0,
       "depth_meters": "223",
       "source": "Tim Truluck",
-      "date": "2020-01",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -15860,7 +15860,7 @@
       "length_meters": 1392.0,
       "depth_meters": "37.5",
       "source": "Boaz Langford e-mail",
-      "date": "2019-09",
+      "date": "3-2020",
       "comment": ""
     },
     {
@@ -16304,7 +16304,7 @@
       "length_meters": 10200.0,
       "depth_meters": "135",
       "source": "Yual Sobolyev FB",
-      "date": "2019-07",
+      "date": "3-2019",
       "comment": ""
     },
     {
@@ -16556,7 +16556,7 @@
       "length_meters": 1909.0,
       "depth_meters": "",
       "source": "Jordi Lloret-Prieto e-mail",
-      "date": "2019-07",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -19616,7 +19616,7 @@
       "length_meters": 2120.0,
       "depth_meters": "",
       "source": "cavemlynky@gmail.com",
-      "date": "2017-09",
+      "date": "9-2017",
       "comment": ""
     },
     {
@@ -19628,7 +19628,7 @@
       "length_meters": 1623.0,
       "depth_meters": "",
       "source": "cavemlynky@gmail.com",
-      "date": "2017-09",
+      "date": "9-2017",
       "comment": ""
     },
     {
@@ -19640,7 +19640,7 @@
       "length_meters": 8550.0,
       "depth_meters": "",
       "source": "cavemlynky@gmail.com",
-      "date": "2017-09",
+      "date": "9-2017",
       "comment": ""
     },
     {
@@ -19652,7 +19652,7 @@
       "length_meters": 2525.0,
       "depth_meters": "",
       "source": "cavemlynky@gmail.com",
-      "date": "2017-09",
+      "date": "9-2017",
       "comment": ""
     },
     {
@@ -19676,7 +19676,7 @@
       "length_meters": 22610.0,
       "depth_meters": "20",
       "source": "cavemlynky@gmail.com",
-      "date": "2017-09",
+      "date": "9-2017",
       "comment": ""
     },
     {
@@ -19688,7 +19688,7 @@
       "length_meters": 140490.0,
       "depth_meters": "35",
       "source": "Vyacheslav Apostolyuk",
-      "date": "2017-09",
+      "date": "9-2017",
       "comment": ""
     },
     {
@@ -19808,7 +19808,7 @@
       "length_meters": 732.0,
       "depth_meters": "",
       "source": "Boaz Langford e-mail",
-      "date": "2017-07",
+      "date": "4-2019",
       "comment": ""
     },
     {
@@ -19940,7 +19940,7 @@
       "length_meters": 10800.0,
       "depth_meters": "134",
       "source": "Atlas Great Caves of the World",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -19964,7 +19964,7 @@
       "length_meters": 1873.0,
       "depth_meters": "",
       "source": "Ok. Underground",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -20120,7 +20120,7 @@
       "length_meters": 1765.0,
       "depth_meters": "",
       "source": "Ok. Underground V9P6",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -20324,7 +20324,7 @@
       "length_meters": 631.0,
       "depth_meters": "",
       "source": "Atlas - Great Caves of the World",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -20348,7 +20348,7 @@
       "length_meters": 2500.0,
       "depth_meters": "",
       "source": "Alexander Klimchouk Longest Gypsum caves of the world",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -20384,7 +20384,7 @@
       "length_meters": 16248.0,
       "depth_meters": "18",
       "source": "Karst and cave Pinega's - Victor Malkov, Evgeny Gurkalo",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -20612,7 +20612,7 @@
       "length_meters": 18200.0,
       "depth_meters": "",
       "source": "Franco Urbani",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -20816,7 +20816,7 @@
       "length_meters": 500.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 1 P134",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -20840,7 +20840,7 @@
       "length_meters": 250.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 1 P134",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -20924,7 +20924,7 @@
       "length_meters": 9110.0,
       "depth_meters": "32",
       "source": "Karst and cave Pinega's - Victor Malkov, Evgeni Gurkalo",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -21032,7 +21032,7 @@
       "length_meters": 4617.0,
       "depth_meters": "25",
       "source": "Vlad Eremeev, Evgeny Gurkalo,",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -21080,7 +21080,7 @@
       "length_meters": 850.0,
       "depth_meters": "160",
       "source": "Atlas Great Caves of the World",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -21140,7 +21140,7 @@
       "length_meters": 5700.0,
       "depth_meters": "32",
       "source": "Igor Lavrov Peshchtry - Interuniversity collection of Scienceific Trans.",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -21176,7 +21176,7 @@
       "length_meters": 2110.0,
       "depth_meters": "",
       "source": "Alexander Klimchouk Longest Gypsum caves of the world",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -21452,7 +21452,7 @@
       "length_meters": 622.0,
       "depth_meters": "305",
       "source": "Tim Truluck",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -21464,7 +21464,7 @@
       "length_meters": 115.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 1 P64",
-      "date": "2017-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -21524,7 +21524,7 @@
       "length_meters": 2398.0,
       "depth_meters": "",
       "source": "R. Breisch",
-      "date": "2017-05",
+      "date": "5-2017",
       "comment": ""
     },
     {
@@ -21548,7 +21548,7 @@
       "length_meters": 1922.0,
       "depth_meters": "",
       "source": "Speleo Digest",
-      "date": "2017-05",
+      "date": "5-2017",
       "comment": ""
     },
     {
@@ -21667,7 +21667,7 @@
       "county": "Kaninski podi",
       "length_meters": 1702.0,
       "depth_meters": "869",
-      "source": "",
+      "source": "???\"",
       "date": "2017-04",
       "comment": ""
     },
@@ -22076,7 +22076,7 @@
       "length_meters": 4000.0,
       "depth_meters": "60",
       "source": "Jose Luis Membrado e-mail",
-      "date": "2017-04",
+      "date": "4-2017",
       "comment": ""
     },
     {
@@ -22172,7 +22172,7 @@
       "length_meters": 700.0,
       "depth_meters": "",
       "source": "Atlas Great Caves of the World",
-      "date": "2017-04",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -24717,7 +24717,7 @@
       "length_meters": 1100.0,
       "depth_meters": "70",
       "source": "http://de.wikipegia.org/wiki/Barbarossah%C3%B6hle",
-      "date": "2016-09",
+      "date": "9-2016",
       "comment": ""
     },
     {
@@ -25007,7 +25007,7 @@
       "length_meters": 610.0,
       "depth_meters": "",
       "source": "Jonathan Beard",
-      "date": "2016-08",
+      "date": "8-2016",
       "comment": ""
     },
     {
@@ -25679,7 +25679,7 @@
       "length_meters": 4794.0,
       "depth_meters": "",
       "source": "NSS News V60N7P204",
-      "date": "2016-07",
+      "date": "7-2016",
       "comment": ""
     },
     {
@@ -26039,7 +26039,7 @@
       "length_meters": 8000.0,
       "depth_meters": "160",
       "source": "NSS News V68N7P17",
-      "date": "2016-07",
+      "date": "7-2016",
       "comment": ""
     },
     {
@@ -26124,7 +26124,7 @@
       "length_meters": 1069.0,
       "depth_meters": "10",
       "source": "Evgeny Gurkalo",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26160,7 +26160,7 @@
       "length_meters": 1084.0,
       "depth_meters": "8",
       "source": "Vlad Eremeev, Evgeny Gurkalo",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26219,8 +26219,8 @@
       "county": "Pinega",
       "length_meters": 945.0,
       "depth_meters": "5",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26255,8 +26255,8 @@
       "county": "Holmogory",
       "length_meters": 911.0,
       "depth_meters": "5",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26279,8 +26279,8 @@
       "county": "Pinega",
       "length_meters": 953.0,
       "depth_meters": "14",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26291,8 +26291,8 @@
       "county": "Holmogory",
       "length_meters": 902.0,
       "depth_meters": "9",
-      "source": " Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26447,8 +26447,8 @@
       "county": "Pinega",
       "length_meters": 880.0,
       "depth_meters": "11",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26496,7 +26496,7 @@
       "length_meters": 359.0,
       "depth_meters": "17.1",
       "source": "Marc Ohms e-mail",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26520,7 +26520,7 @@
       "length_meters": 10400.0,
       "depth_meters": "110",
       "source": "Alexander Klimchouk Longest Gypsum caves of the world",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26723,8 +26723,8 @@
       "county": "Pinega",
       "length_meters": 2599.0,
       "depth_meters": "12",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26735,8 +26735,8 @@
       "county": "Pinega",
       "length_meters": 2970.0,
       "depth_meters": "27",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26747,8 +26747,8 @@
       "county": "Pinega",
       "length_meters": 3205.0,
       "depth_meters": "18",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26760,7 +26760,7 @@
       "length_meters": 3240.0,
       "depth_meters": "10",
       "source": "Karst and cave Pinega's - Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26783,8 +26783,8 @@
       "county": "Pinega",
       "length_meters": 4380.0,
       "depth_meters": "10",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26927,8 +26927,8 @@
       "county": "Pinega",
       "length_meters": 815.0,
       "depth_meters": "20",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -26951,8 +26951,8 @@
       "county": "Pinega",
       "length_meters": 820.0,
       "depth_meters": "15",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27011,8 +27011,8 @@
       "county": "Pinega",
       "length_meters": 830.0,
       "depth_meters": "10",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27024,7 +27024,7 @@
       "length_meters": 3978.0,
       "depth_meters": "",
       "source": "Atlas - Great Caves of the World",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27144,7 +27144,7 @@
       "length_meters": 1104.0,
       "depth_meters": "8",
       "source": "Vlad Eremeev, Evgeny Gurkalo",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27155,8 +27155,8 @@
       "county": "Pinega",
       "length_meters": 2555.0,
       "depth_meters": "30",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27179,8 +27179,8 @@
       "county": "Pinega",
       "length_meters": 1830.0,
       "depth_meters": "4",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27228,7 +27228,7 @@
       "length_meters": 1910.0,
       "depth_meters": "10",
       "source": "Evgeny Gurkalo",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27335,8 +27335,8 @@
       "county": "Pinega",
       "length_meters": 2262.0,
       "depth_meters": "22",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27347,8 +27347,8 @@
       "county": "Pinega",
       "length_meters": 2598.0,
       "depth_meters": "8",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27432,7 +27432,7 @@
       "length_meters": 1695.0,
       "depth_meters": "",
       "source": "Atlas - Great Caves of the World",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27492,7 +27492,7 @@
       "length_meters": 1616.0,
       "depth_meters": "",
       "source": "Atlas - Great Caves of the World",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27779,8 +27779,8 @@
       "county": "Pinega",
       "length_meters": 2035.0,
       "depth_meters": "10",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27924,7 +27924,7 @@
       "length_meters": 1600.0,
       "depth_meters": "18",
       "source": "Evgeny Gurkalo",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27935,8 +27935,8 @@
       "county": "Pinega",
       "length_meters": 1480.0,
       "depth_meters": "10",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -27947,8 +27947,8 @@
       "county": "Pinega",
       "length_meters": 1380.0,
       "depth_meters": "10",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -28079,8 +28079,8 @@
       "county": "Holmogory",
       "length_meters": 1233.0,
       "depth_meters": "11",
-      "source": " Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "source": "Victor Malkov, Evgeny Gurkalo",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -28164,7 +28164,7 @@
       "length_meters": 1622.0,
       "depth_meters": "17",
       "source": "Karst and cave Pinega's - Victor Malkov, Evgeny Gurkalo",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -28224,7 +28224,7 @@
       "length_meters": 896.0,
       "depth_meters": "671",
       "source": "Anais do XXIX Congresso Brasileiro de Espeleologia",
-      "date": "2016-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -28451,7 +28451,7 @@
       "county": "",
       "length_meters": 4463.0,
       "depth_meters": "32.9",
-      "source": " Jim Coke (QRSS)",
+      "source": "Jim Coke (QRSS)",
       "date": "2016-05",
       "comment": ""
     },
@@ -28860,7 +28860,7 @@
       "length_meters": 1754.0,
       "depth_meters": "47.5",
       "source": "Bruce Rogers e-mail",
-      "date": "2016-05",
+      "date": "5-2016",
       "comment": ""
     },
     {
@@ -29136,7 +29136,7 @@
       "length_meters": 4600.0,
       "depth_meters": "50",
       "source": "Ulyana Zhakova e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29160,7 +29160,7 @@
       "length_meters": 3790.0,
       "depth_meters": "100.9",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29184,7 +29184,7 @@
       "length_meters": 6595.0,
       "depth_meters": "30.5",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29196,7 +29196,7 @@
       "length_meters": 3009.0,
       "depth_meters": "10.4",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29304,7 +29304,7 @@
       "length_meters": 1720.0,
       "depth_meters": "14.3",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29316,7 +29316,7 @@
       "length_meters": 2485.0,
       "depth_meters": "134.7",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29388,7 +29388,7 @@
       "length_meters": 2557.0,
       "depth_meters": "13.7",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29520,7 +29520,7 @@
       "length_meters": 2562.0,
       "depth_meters": "71",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29532,7 +29532,7 @@
       "length_meters": 2321.0,
       "depth_meters": "3.4",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29568,7 +29568,7 @@
       "length_meters": 6500.0,
       "depth_meters": "",
       "source": "John e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29580,7 +29580,7 @@
       "length_meters": 3724.0,
       "depth_meters": "87.5",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29592,7 +29592,7 @@
       "length_meters": 2037.0,
       "depth_meters": "21",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29628,7 +29628,7 @@
       "length_meters": 3164.0,
       "depth_meters": "101.5",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -29640,7 +29640,7 @@
       "length_meters": 370.0,
       "depth_meters": "",
       "source": "Rabbe Sjoberg e-mail",
-      "date": "2016-03",
+      "date": "8-2016",
       "comment": ""
     },
     {
@@ -29652,7 +29652,7 @@
       "length_meters": 450.0,
       "depth_meters": "",
       "source": "Rabbe Sjoberg e-mail",
-      "date": "2016-03",
+      "date": "8-2016",
       "comment": ""
     },
     {
@@ -29664,7 +29664,7 @@
       "length_meters": 510.0,
       "depth_meters": "",
       "source": "Rabbe Sjoberg e-mail",
-      "date": "2016-03",
+      "date": "8-2016",
       "comment": ""
     },
     {
@@ -29676,7 +29676,7 @@
       "length_meters": 520.0,
       "depth_meters": "",
       "source": "Rabbe Sjoberg e-mail",
-      "date": "2016-03",
+      "date": "8-2016",
       "comment": ""
     },
     {
@@ -29688,7 +29688,7 @@
       "length_meters": 3492.0,
       "depth_meters": "14",
       "source": "Dave Belski e-mail",
-      "date": "2016-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -33672,7 +33672,7 @@
       "length_meters": 2633.0,
       "depth_meters": "",
       "source": "Rabbe Sjoberg e-mail",
-      "date": "2013-07",
+      "date": "8-2016",
       "comment": ""
     },
     {
@@ -33828,7 +33828,7 @@
       "length_meters": 200.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 2 P285-286",
-      "date": "2012-07",
+      "date": "7-2012",
       "comment": ""
     },
     {
@@ -33852,7 +33852,7 @@
       "length_meters": 1455.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 2 P285-286",
-      "date": "2012-07",
+      "date": "7-2012",
       "comment": ""
     },
     {
@@ -33876,7 +33876,7 @@
       "length_meters": 5250.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 2 P285-286",
-      "date": "2012-07",
+      "date": "7-2012",
       "comment": ""
     },
     {
@@ -33888,7 +33888,7 @@
       "length_meters": 1475.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 2 P285-286",
-      "date": "2012-07",
+      "date": "7-2012",
       "comment": ""
     },
     {
@@ -33900,7 +33900,7 @@
       "length_meters": 2310.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 2 P285-286",
-      "date": "2012-07",
+      "date": "7-2012",
       "comment": ""
     },
     {
@@ -34417,7 +34417,7 @@
       "length_meters": 32657.0,
       "depth_meters": "227",
       "source": "List of Swiss Long k& Deep Caves",
-      "date": "2009-07",
+      "date": "7-2009",
       "comment": ""
     },
     {
@@ -35377,7 +35377,7 @@
       "length_meters": 3295.0,
       "depth_meters": "",
       "source": "Top Caves in Sandstone India 2018",
-      "date": "2009-07",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -35533,7 +35533,7 @@
       "length_meters": 870.0,
       "depth_meters": "",
       "source": "Jordi Lloret-Prieto e-mail",
-      "date": "2009-07",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -35545,7 +35545,7 @@
       "length_meters": 1150.0,
       "depth_meters": "",
       "source": "Jordi Lloret-Prieto e-mail",
-      "date": "2009-07",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -35557,7 +35557,7 @@
       "length_meters": 1850.0,
       "depth_meters": "",
       "source": "Jordi Lloret-Prieto e-mail",
-      "date": "2009-07",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -35809,7 +35809,7 @@
       "length_meters": 2500.0,
       "depth_meters": "90",
       "source": "NSS News V68N7P17",
-      "date": "2008-07",
+      "date": "7-2016",
       "comment": ""
     },
     {
@@ -36133,7 +36133,7 @@
       "length_meters": 435.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 1 P153-155",
-      "date": "2006-07",
+      "date": "7-2006",
       "comment": ""
     },
     {
@@ -36361,7 +36361,7 @@
       "length_meters": 250.0,
       "depth_meters": "740",
       "source": "Liste des cavites naturelles les plus longues de France",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36373,7 +36373,7 @@
       "length_meters": 2950.0,
       "depth_meters": "",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36397,7 +36397,7 @@
       "length_meters": 300.0,
       "depth_meters": "",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36409,7 +36409,7 @@
       "length_meters": 325.0,
       "depth_meters": "",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36433,7 +36433,7 @@
       "length_meters": 405.0,
       "depth_meters": "",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36457,7 +36457,7 @@
       "length_meters": 500.0,
       "depth_meters": "",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36469,7 +36469,7 @@
       "length_meters": 525.0,
       "depth_meters": "",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36481,7 +36481,7 @@
       "length_meters": 250.0,
       "depth_meters": "",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36493,7 +36493,7 @@
       "length_meters": 42000.0,
       "depth_meters": "1066",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36505,7 +36505,7 @@
       "length_meters": 210.0,
       "depth_meters": "",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36517,7 +36517,7 @@
       "length_meters": 200.0,
       "depth_meters": "",
       "source": "Le Karst Du Gypse, Jean Yves Bigot Page 86-87",
-      "date": "2002-07",
+      "date": "7-2002",
       "comment": ""
     },
     {
@@ -36565,7 +36565,7 @@
       "length_meters": 1014.0,
       "depth_meters": "67",
       "source": "Jose Luis Membrado e-mail",
-      "date": "2001-04",
+      "date": "4-2001",
       "comment": ""
     },
     {
@@ -37525,7 +37525,7 @@
       "length_meters": 2379.0,
       "depth_meters": "",
       "source": "Keith Harris e-mail (Ok.UG V9 1979)",
-      "date": "1998-07",
+      "date": "7-1998",
       "comment": ""
     },
     {
@@ -38257,7 +38257,7 @@
       "length_meters": 2760.0,
       "depth_meters": "",
       "source": "NSS News",
-      "date": "1995-08",
+      "date": "8-1995",
       "comment": ""
     },
     {
@@ -39445,7 +39445,7 @@
       "length_meters": 10065.0,
       "depth_meters": "10.7",
       "source": "Sue Bozeman",
-      "date": "1988-03",
+      "date": "3-1988",
       "comment": ""
     },
     {
@@ -41953,7 +41953,7 @@
       "length_meters": 350.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 2 P255",
-      "date": "",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -42061,7 +42061,7 @@
       "length_meters": 150.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 2 P255",
-      "date": "",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -42721,7 +42721,7 @@
       "length_meters": 2500.0,
       "depth_meters": "",
       "source": "Jordi Lloret-Prieto e-mail",
-      "date": "",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -42745,7 +42745,7 @@
       "length_meters": 321.0,
       "depth_meters": "",
       "source": "Rabbe Sjoberg e-mail",
-      "date": "",
+      "date": "1-2016",
       "comment": ""
     },
     {
@@ -42757,7 +42757,7 @@
       "length_meters": 362.0,
       "depth_meters": "",
       "source": "Rabbe Sjoberg e-mail",
-      "date": "",
+      "date": "1-2016",
       "comment": ""
     },
     {
@@ -42769,7 +42769,7 @@
       "length_meters": 610.0,
       "depth_meters": "",
       "source": "Rabbe Sjoberg e-mail",
-      "date": "",
+      "date": "8-2016",
       "comment": ""
     },
     {
@@ -42781,7 +42781,7 @@
       "length_meters": 1340.0,
       "depth_meters": "",
       "source": "Rabbe Sjoberg e-mail",
-      "date": "",
+      "date": "8-2016",
       "comment": ""
     },
     {
@@ -42961,7 +42961,7 @@
       "length_meters": 16140.0,
       "depth_meters": "73",
       "source": "Venezuelan tepuis-their caves and biota",
-      "date": "",
+      "date": "2-2018",
       "comment": ""
     },
     {
@@ -43225,7 +43225,7 @@
       "length_meters": 671.0,
       "depth_meters": "",
       "source": "Boaz Langford e-mail",
-      "date": "",
+      "date": "4-2019",
       "comment": ""
     },
     {
@@ -43237,7 +43237,7 @@
       "length_meters": 524.0,
       "depth_meters": "",
       "source": "Atlas Great Caves of the World",
-      "date": "",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -43308,7 +43308,7 @@
       "county": "Pinega",
       "length_meters": 6130.0,
       "depth_meters": "32",
-      "source": " Victor Malkov, Evgeny Gurkalo",
+      "source": "Victor Malkov, Evgeny Gurkalo",
       "date": "",
       "comment": ""
     },
@@ -43417,7 +43417,7 @@
       "length_meters": 745.0,
       "depth_meters": "",
       "source": "Boaz Langford e-mail",
-      "date": "",
+      "date": "4-2019",
       "comment": ""
     },
     {
@@ -43441,7 +43441,7 @@
       "length_meters": 1135.0,
       "depth_meters": "99",
       "source": "Atlas Great Caves of the World",
-      "date": "",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -43513,7 +43513,7 @@
       "length_meters": 1615.0,
       "depth_meters": "84",
       "source": "NSS NEWS V69N1P9",
-      "date": "",
+      "date": "1-2016",
       "comment": ""
     },
     {
@@ -43561,7 +43561,7 @@
       "length_meters": 25317.0,
       "depth_meters": "30",
       "source": "Descent N275P15",
-      "date": "",
+      "date": "8-2020",
       "comment": ""
     },
     {
@@ -43597,7 +43597,7 @@
       "length_meters": 3140.0,
       "depth_meters": "",
       "source": "Descent 275 P15",
-      "date": "",
+      "date": "8-2020",
       "comment": ""
     },
     {
@@ -43607,9 +43607,9 @@
       "state": "Meghalaya",
       "county": "Khasi Hills",
       "length_meters": 2848.0,
-      "depth_meters": "17.41",
+      "depth_meters": "",
       "source": "Top Caves in Sandstone India 2018",
-      "date": "",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -43633,7 +43633,7 @@
       "length_meters": 6580.0,
       "depth_meters": "",
       "source": "ICN Proceedings",
-      "date": "",
+      "date": "7-205",
       "comment": ""
     },
     {
@@ -43657,7 +43657,7 @@
       "length_meters": 1799.0,
       "depth_meters": "85",
       "source": "Atlas Great Caves of the World",
-      "date": "",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -43669,7 +43669,7 @@
       "length_meters": 1448.0,
       "depth_meters": "127",
       "source": "Atlas Great Caves of the World",
-      "date": "",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -43738,7 +43738,7 @@
       "country": "New Zealand",
       "state": "South Island",
       "county": "",
-      "length_meters": 563.0,
+      "length_meters": 645.0,
       "depth_meters": "",
       "source": "",
       "date": "",
@@ -43762,7 +43762,7 @@
       "country": "New Zealand",
       "state": "Auckland",
       "county": "",
-      "length_meters": 470.0,
+      "length_meters": 488.0,
       "depth_meters": "",
       "source": "",
       "date": "",
@@ -43798,7 +43798,7 @@
       "country": "New Zealand",
       "state": "South Island",
       "county": "",
-      "length_meters": 404.0,
+      "length_meters": 419.0,
       "depth_meters": "",
       "source": "",
       "date": "",
@@ -43822,7 +43822,7 @@
       "country": "UK",
       "state": "Scotland",
       "county": "",
-      "length_meters": 382.0,
+      "length_meters": 250.0,
       "depth_meters": "",
       "source": "",
       "date": "",
@@ -43942,7 +43942,7 @@
       "country": "USA",
       "state": "Alaska",
       "county": "",
-      "length_meters": 287.0,
+      "length_meters": 247.0,
       "depth_meters": "",
       "source": "",
       "date": "",
@@ -45046,7 +45046,7 @@
       "country": "UK",
       "state": "Scotland",
       "county": "",
-      "length_meters": 120.0,
+      "length_meters": 310.0,
       "depth_meters": "",
       "source": "",
       "date": "",
@@ -45514,9 +45514,9 @@
       "country": "USA",
       "state": "Washington",
       "county": "Cowlitz",
-      "length_meters": 2033.32,
+      "length_meters": 1645.92,
       "depth_meters": "",
-      "source": "Gary Petrie email",
+      "source": "Gary Petrie FB",
       "date": "",
       "comment": "mudflow beneath lava"
     },
@@ -45599,8 +45599,8 @@
       "state": "Oregon",
       "county": "Grant",
       "length_meters": 494.06,
-      "depth_meters": "",
-      "source": "Garry Petrie",
+      "depth_meters": "32.3",
+      "source": "Petrie email 4/25/2026",
       "date": "",
       "comment": ""
     },
@@ -46465,7 +46465,7 @@
       "length_meters": 58000.0,
       "depth_meters": "240",
       "source": "International Caver 2000 P78",
-      "date": "2026-01",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -46477,7 +46477,7 @@
       "length_meters": 13513.0,
       "depth_meters": "328",
       "source": "Jordi Lloret-Prieto e-mail",
-      "date": "2026-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -46489,7 +46489,7 @@
       "length_meters": 13190.0,
       "depth_meters": "356",
       "source": "www.hongmeigui.net/deepandlong.php",
-      "date": "2026-04",
+      "date": "4-2017",
       "comment": ""
     },
     {
@@ -46513,7 +46513,7 @@
       "length_meters": 4086.0,
       "depth_meters": "77",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -46537,7 +46537,7 @@
       "length_meters": 2371.0,
       "depth_meters": "114",
       "source": "Martin Ellis e-mail",
-      "date": "2026-05",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -46609,7 +46609,7 @@
       "length_meters": 815.0,
       "depth_meters": "13",
       "source": "Caves in Conglomerate - case of Udin Borst, Slovenia",
-      "date": "2026-05",
+      "date": "5-2016",
       "comment": ""
     },
     {
@@ -46633,7 +46633,7 @@
       "length_meters": 691.0,
       "depth_meters": "41",
       "source": "Martin Ellis e-mail",
-      "date": "2026-03",
+      "date": "3-2025",
       "comment": ""
     },
     {
@@ -46645,7 +46645,7 @@
       "length_meters": 500.0,
       "depth_meters": "202",
       "source": "Jordi Lloret-Prieto e-mail",
-      "date": "2026-03",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -46657,7 +46657,7 @@
       "length_meters": 436.0,
       "depth_meters": "35",
       "source": "Martin Ellis e-mail",
-      "date": "2026-03",
+      "date": "3-2025",
       "comment": ""
     },
     {
@@ -46669,7 +46669,7 @@
       "length_meters": 423.0,
       "depth_meters": "-",
       "source": "Romania-natura74",
-      "date": "2026-05",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -46693,7 +46693,7 @@
       "length_meters": 388.0,
       "depth_meters": "40.3",
       "source": "Romania-natura74",
-      "date": "2026-05",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -46705,7 +46705,7 @@
       "length_meters": 373.0,
       "depth_meters": "59",
       "source": "Romania-natura74",
-      "date": "2026-05",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -46717,7 +46717,7 @@
       "length_meters": 307.0,
       "depth_meters": "19",
       "source": "Caves in Conglomerate - case of Udin Borst, Slovenia",
-      "date": "2026-05",
+      "date": "5-2016",
       "comment": ""
     },
     {
@@ -46729,7 +46729,7 @@
       "length_meters": 306.0,
       "depth_meters": "6",
       "source": "Caves in Conglomerate - case of Udin Borst, Slovenia",
-      "date": "2026-05",
+      "date": "5-2016",
       "comment": ""
     },
     {
@@ -46753,7 +46753,7 @@
       "length_meters": 2550.0,
       "depth_meters": "38",
       "source": "Peter Sprouse",
-      "date": "2026-05",
+      "date": "5-2023",
       "comment": ""
     },
     {
@@ -46765,7 +46765,7 @@
       "length_meters": 2087.0,
       "depth_meters": "20",
       "source": "Peter Sprouse",
-      "date": "2026-05",
+      "date": "5-2023",
       "comment": ""
     },
     {
@@ -46777,7 +46777,7 @@
       "length_meters": 1680.0,
       "depth_meters": "24",
       "source": "Peter Sprouse",
-      "date": "2026-05",
+      "date": "5-2023",
       "comment": ""
     },
     {
@@ -46789,7 +46789,7 @@
       "length_meters": 314.0,
       "depth_meters": "15",
       "source": "Peter Sprouse",
-      "date": "2026-05",
+      "date": "5-2023",
       "comment": ""
     },
     {
@@ -46801,7 +46801,7 @@
       "length_meters": 176.0,
       "depth_meters": "5",
       "source": "Peter Sprouse",
-      "date": "2026-05",
+      "date": "5-2023",
       "comment": ""
     },
     {
@@ -46813,7 +46813,7 @@
       "length_meters": 58.0,
       "depth_meters": "4",
       "source": "Peter Sprouse",
-      "date": "2026-05",
+      "date": "5-2023",
       "comment": ""
     },
     {
@@ -46825,7 +46825,7 @@
       "length_meters": 28.0,
       "depth_meters": "3",
       "source": "Peter Sprouse",
-      "date": "2026-05",
+      "date": "5-2023",
       "comment": ""
     },
     {
@@ -46837,7 +46837,7 @@
       "length_meters": 27.0,
       "depth_meters": "3",
       "source": "Peter Sprouse",
-      "date": "2026-05",
+      "date": "5-2023",
       "comment": ""
     },
     {
@@ -46849,7 +46849,7 @@
       "length_meters": 20.0,
       "depth_meters": "1",
       "source": "Peter Sprouse",
-      "date": "2026-05",
+      "date": "5-2023",
       "comment": ""
     },
     {
@@ -46861,7 +46861,7 @@
       "length_meters": 881.0,
       "depth_meters": "216",
       "source": "Matt Skeels, Oregon High Desert Grotto e-mail",
-      "date": "2026-04",
+      "date": "4-2020",
       "comment": ""
     },
     {
@@ -46873,7 +46873,7 @@
       "length_meters": 747.0,
       "depth_meters": "224.3",
       "source": "Matt Skeels, Oregon High Desert Grotto e-mail",
-      "date": "2026-04",
+      "date": "4-2020",
       "comment": ""
     },
     {
@@ -46885,7 +46885,7 @@
       "length_meters": 556.0,
       "depth_meters": "99.1",
       "source": "Matt Skeels, Oregon High Desert Grotto e-mail",
-      "date": "2026-04",
+      "date": "4-2020",
       "comment": ""
     },
     {
@@ -46897,7 +46897,7 @@
       "length_meters": 18900.0,
       "depth_meters": "170",
       "source": "Encyclopedia of Caves C102P851",
-      "date": "2026-07",
+      "date": "7-2011",
       "comment": ""
     },
     {
@@ -46909,7 +46909,7 @@
       "length_meters": 4700.0,
       "depth_meters": "481",
       "source": "NSS News V68N7P17",
-      "date": "2026-07",
+      "date": "7-2016",
       "comment": ""
     },
     {
@@ -46921,7 +46921,7 @@
       "length_meters": 4273.0,
       "depth_meters": "215",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -46933,7 +46933,7 @@
       "length_meters": 4000.0,
       "depth_meters": "",
       "source": "Encyclopedia of Caves C102P851",
-      "date": "2026-07",
+      "date": "7-2011",
       "comment": ""
     },
     {
@@ -46945,7 +46945,7 @@
       "length_meters": 3200.0,
       "depth_meters": "404",
       "source": "NSS News V68N7P17",
-      "date": "2026-07",
+      "date": "7-2016",
       "comment": ""
     },
     {
@@ -46957,7 +46957,7 @@
       "length_meters": 3000.0,
       "depth_meters": "",
       "source": "Encyclopedia of Caves C102P851",
-      "date": "2026-07",
+      "date": "7-2011",
       "comment": ""
     },
     {
@@ -46969,7 +46969,7 @@
       "length_meters": 2700.0,
       "depth_meters": "",
       "source": "NSS News V68N7P17",
-      "date": "2026-07",
+      "date": "7-2016",
       "comment": ""
     },
     {
@@ -46981,7 +46981,7 @@
       "length_meters": 2376.0,
       "depth_meters": "",
       "source": "Top Caves in Sandstone India 2018",
-      "date": "2026-05",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -47005,7 +47005,7 @@
       "length_meters": 2200.0,
       "depth_meters": "150",
       "source": "Encyclopedia of Caves C102P851",
-      "date": "2026-07",
+      "date": "7-2011",
       "comment": ""
     },
     {
@@ -47041,7 +47041,7 @@
       "length_meters": 1900.0,
       "depth_meters": "",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47065,7 +47065,7 @@
       "length_meters": 1659.0,
       "depth_meters": "",
       "source": "Top Caves in Sandstone India 2018",
-      "date": "2026-05",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -47089,7 +47089,7 @@
       "length_meters": 1615.0,
       "depth_meters": "-",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47101,7 +47101,7 @@
       "length_meters": 1596.0,
       "depth_meters": "",
       "source": "Descent 250 P18",
-      "date": "2026-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -47149,7 +47149,7 @@
       "length_meters": 1189.0,
       "depth_meters": "",
       "source": "Descent 250 P18",
-      "date": "2026-06",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -47161,7 +47161,7 @@
       "length_meters": 1179.0,
       "depth_meters": "314",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47221,7 +47221,7 @@
       "length_meters": 691.0,
       "depth_meters": "41",
       "source": "Liviu Valenas e-mail",
-      "date": "2026-06",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -47233,7 +47233,7 @@
       "length_meters": 616.0,
       "depth_meters": "",
       "source": "Descent 250 P18",
-      "date": "2026-03",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -47257,7 +47257,7 @@
       "length_meters": 550.0,
       "depth_meters": "",
       "source": "Descent 250 P18",
-      "date": "2026-12",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -47269,7 +47269,7 @@
       "length_meters": 502.0,
       "depth_meters": "",
       "source": "Descent 250 P18",
-      "date": "2026-04",
+      "date": "6-2016",
       "comment": ""
     },
     {
@@ -47281,7 +47281,7 @@
       "length_meters": 482.0,
       "depth_meters": "30.3",
       "source": "Liviu Valenas & Martin Ellis e-mail",
-      "date": "2026-03",
+      "date": "3-2020",
       "comment": ""
     },
     {
@@ -47293,7 +47293,7 @@
       "length_meters": 284.0,
       "depth_meters": "8.6",
       "source": "Liviu Valenas & Martin Ellis e-mail",
-      "date": "2026-03",
+      "date": "3-2020",
       "comment": ""
     },
     {
@@ -47317,7 +47317,7 @@
       "length_meters": 181.0,
       "depth_meters": "15",
       "source": "Martin Ellis e-mail",
-      "date": "2026-01",
+      "date": "4-2021",
       "comment": ""
     },
     {
@@ -47329,7 +47329,7 @@
       "length_meters": 150.0,
       "depth_meters": "",
       "source": "Liviu Valenas & Martin Ellis e-mail",
-      "date": "2026-03",
+      "date": "3-2020",
       "comment": ""
     },
     {
@@ -47341,7 +47341,7 @@
       "length_meters": 150.0,
       "depth_meters": "",
       "source": "Martin Ellis e-mail",
-      "date": "2026-03",
+      "date": "3-2020",
       "comment": ""
     },
     {
@@ -47353,7 +47353,7 @@
       "length_meters": 133.0,
       "depth_meters": "11.6",
       "source": "Liviu Valenas & Martin Ellis e-mail",
-      "date": "2026-05",
+      "date": "3-2020",
       "comment": ""
     },
     {
@@ -47377,7 +47377,7 @@
       "length_meters": 122.0,
       "depth_meters": "61",
       "source": "Clinton Elmore on Facebook",
-      "date": "2026-04",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -47389,7 +47389,7 @@
       "length_meters": 120.0,
       "depth_meters": "",
       "source": "Liviu Valenas & Martin Ellis e-mail",
-      "date": "2026-03",
+      "date": "3-2020",
       "comment": ""
     },
     {
@@ -47401,7 +47401,7 @@
       "length_meters": 110.0,
       "depth_meters": "8.7",
       "source": "Liviu Valenas e-mail",
-      "date": "2026-04",
+      "date": "5-2019",
       "comment": ""
     },
     {
@@ -47413,7 +47413,7 @@
       "length_meters": 90.0,
       "depth_meters": "5",
       "source": "Martin Ellis e-mail",
-      "date": "2026-03",
+      "date": "4-2021",
       "comment": ""
     },
     {
@@ -47425,7 +47425,7 @@
       "length_meters": 85.0,
       "depth_meters": "",
       "source": "Martin Ellis e-mail",
-      "date": "2026-04",
+      "date": "4-2021",
       "comment": ""
     },
     {
@@ -47437,7 +47437,7 @@
       "length_meters": 61.0,
       "depth_meters": "22.9",
       "source": "Clinton Elmore on Facebook",
-      "date": "2026-06",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -47449,7 +47449,7 @@
       "length_meters": 46.0,
       "depth_meters": "2",
       "source": "Martin Ellis e-mail",
-      "date": "2026-06",
+      "date": "4-2021",
       "comment": ""
     },
     {
@@ -47461,7 +47461,7 @@
       "length_meters": 45.0,
       "depth_meters": "30.5",
       "source": "Clinton Elmore on Facebook",
-      "date": "2026-06",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -47473,7 +47473,7 @@
       "length_meters": 45.0,
       "depth_meters": "4",
       "source": "Martin Ellis e-mail",
-      "date": "2026-06",
+      "date": "4-2021",
       "comment": ""
     },
     {
@@ -47485,7 +47485,7 @@
       "length_meters": 0.0,
       "depth_meters": "580",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47497,7 +47497,7 @@
       "length_meters": 0.0,
       "depth_meters": "320",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-03",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47509,7 +47509,7 @@
       "length_meters": 0.0,
       "depth_meters": "295",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-02",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47521,7 +47521,7 @@
       "length_meters": 0.0,
       "depth_meters": "290",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47533,7 +47533,7 @@
       "length_meters": 0.0,
       "depth_meters": "194",
       "source": "Tim Truluck",
-      "date": "2026-12",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47545,7 +47545,7 @@
       "length_meters": 4300.0,
       "depth_meters": "187",
       "source": "Jordi Lloret-Prieto e-mail",
-      "date": "2026-06",
+      "date": "3-2016",
       "comment": ""
     },
     {
@@ -47557,7 +47557,7 @@
       "length_meters": 1029.0,
       "depth_meters": "120",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47581,7 +47581,7 @@
       "length_meters": 500.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 1 P143",
-      "date": "2026-04",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47593,7 +47593,7 @@
       "length_meters": 485.0,
       "depth_meters": "",
       "source": "Boaz Langford e-mail",
-      "date": "2026-10",
+      "date": "4-2019",
       "comment": ""
     },
     {
@@ -47605,7 +47605,7 @@
       "length_meters": 462.0,
       "depth_meters": "",
       "source": "Atlas Great Caves of the World",
-      "date": "2026-09",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47617,7 +47617,7 @@
       "length_meters": 426.0,
       "depth_meters": "",
       "source": "Boaz Langford e-mail",
-      "date": "2026-06",
+      "date": "4-2019",
       "comment": ""
     },
     {
@@ -47629,7 +47629,7 @@
       "length_meters": 355.0,
       "depth_meters": "",
       "source": "Boaz Langford e-mail",
-      "date": "2026-02",
+      "date": "4-2019",
       "comment": ""
     },
     {
@@ -47653,7 +47653,7 @@
       "length_meters": 1390.0,
       "depth_meters": "94",
       "source": "Marcos Vaqueiro e-mail",
-      "date": "2026-09",
+      "date": "9-2016",
       "comment": ""
     },
     {
@@ -47665,7 +47665,7 @@
       "length_meters": 1180.0,
       "depth_meters": "168.6",
       "source": "Cascade Caver V35N6P45",
-      "date": "2026-09",
+      "date": "6-2001",
       "comment": ""
     },
     {
@@ -47689,7 +47689,7 @@
       "length_meters": 956.0,
       "depth_meters": "151.5",
       "source": "NSS News V44N4P88",
-      "date": "2026-03",
+      "date": "4-2001",
       "comment": ""
     },
     {
@@ -47701,7 +47701,7 @@
       "length_meters": 905.0,
       "depth_meters": "34",
       "source": "Marcos Vaqueiro e-mail",
-      "date": "2026-01",
+      "date": "9-2016",
       "comment": ""
     },
     {
@@ -47713,7 +47713,7 @@
       "length_meters": 500.0,
       "depth_meters": "30",
       "source": "Marcos Vaqueiro e-mail",
-      "date": "2026-02",
+      "date": "9-2016",
       "comment": ""
     },
     {
@@ -47725,7 +47725,7 @@
       "length_meters": 450.0,
       "depth_meters": "",
       "source": "Atlas of the Great Caves and Karst of Africa Part 1 P112",
-      "date": "2026-03",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47737,7 +47737,7 @@
       "length_meters": 373.2,
       "depth_meters": "33.4",
       "source": "Paul Burger",
-      "date": "2026-05",
+      "date": "3-2023",
       "comment": ""
     },
     {
@@ -47773,7 +47773,7 @@
       "length_meters": 195.6,
       "depth_meters": "23.6",
       "source": "Paul Burger",
-      "date": "2026-05",
+      "date": "3-2023",
       "comment": ""
     },
     {
@@ -47785,7 +47785,7 @@
       "length_meters": 187.0,
       "depth_meters": "1.8",
       "source": "Ed Devine",
-      "date": "2026-06",
+      "date": "5-2016",
       "comment": ""
     },
     {
@@ -47797,7 +47797,7 @@
       "length_meters": 150.0,
       "depth_meters": "20",
       "source": "Marcos Vaqueiro e-mail",
-      "date": "2026-05",
+      "date": "9-2016",
       "comment": ""
     },
     {
@@ -47809,7 +47809,7 @@
       "length_meters": 150.0,
       "depth_meters": "18",
       "source": "Marcos Vaqueiro e-mail",
-      "date": "2026-06",
+      "date": "9-2016",
       "comment": ""
     },
     {
@@ -47821,7 +47821,7 @@
       "length_meters": 52.0,
       "depth_meters": "5.8",
       "source": "Bill Koerschner e-mail",
-      "date": "2026-05",
+      "date": "5-2021",
       "comment": ""
     },
     {
@@ -47833,7 +47833,7 @@
       "length_meters": 50.0,
       "depth_meters": "-",
       "source": "Atlas of the Great Caves and Karst of Africa Part 1 P64",
-      "date": "2026-06",
+      "date": "6-2017",
       "comment": ""
     },
     {
@@ -47845,7 +47845,7 @@
       "length_meters": 45.0,
       "depth_meters": "5.5",
       "source": "Bill Koerschner e-mail",
-      "date": "2026-05",
+      "date": "5-2021",
       "comment": ""
     },
     {
@@ -49061,6 +49061,902 @@
       "date": "2026-07",
       "comment": "",
       "status": ""
+    },
+    {
+      "type": "",
+      "cave_name": "King Cave",
+      "country": "USA",
+      "state": "Tennessee",
+      "county": "Warren",
+      "length_meters": 9067.2,
+      "depth_meters": "31.7",
+      "source": "Gerald Moni email",
+      "date": "2025-07",
+      "comment": "",
+      "_loose": false,
+      "_page_type": null
+    },
+    {
+      "type": "",
+      "cave_name": "Walker Spring Cave",
+      "country": "USA",
+      "state": "Tennessee",
+      "county": "Franklin",
+      "length_meters": 3217.08,
+      "depth_meters": "49.99",
+      "source": "TCS",
+      "date": "2015-02",
+      "comment": "",
+      "_loose": false,
+      "_page_type": null
+    },
+    {
+      "type": "lava",
+      "cave_name": "Bobcat Cave",
+      "country": "USA",
+      "state": "California",
+      "county": "Siskiyou",
+      "length_meters": 1565.9,
+      "depth_meters": "",
+      "source": "Peter Bosted",
+      "date": "2016-07",
+      "comment": "",
+      "_loose": false,
+      "_page_type": "lava"
+    },
+    {
+      "type": "lava",
+      "cave_name": "Cueva Benisahare",
+      "country": "Spain",
+      "state": "Canarias Island",
+      "county": "La Palma Island",
+      "length_meters": 584.0,
+      "depth_meters": "",
+      "source": "Grupo de Espeleologia de Canarias Benisahare",
+      "date": "2016-01",
+      "comment": "",
+      "_loose": false,
+      "_page_type": "lava"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Hakikar Cave",
+      "country": "Israel",
+      "state": "",
+      "county": "",
+      "length_meters": 1392.0,
+      "depth_meters": "37.5",
+      "source": "Boaz Langford",
+      "date": "",
+      "comment": "Map",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Indios-Virgen System",
+      "country": "Argentina",
+      "state": "",
+      "county": "",
+      "length_meters": 763.0,
+      "depth_meters": "36",
+      "source": "Dino Mendy email",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Grotte Garrigues (Laterite)",
+      "country": "Guinea",
+      "state": "",
+      "county": "",
+      "length_meters": 500.0,
+      "depth_meters": "",
+      "source": "Atlas of the Great Caves and Karst of Africa Part 1 P134",
+      "date": "",
+      "comment": "Laterite",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Alpargatas I",
+      "country": "Argentina",
+      "state": "",
+      "county": "",
+      "length_meters": 179.0,
+      "depth_meters": "38",
+      "source": "Dino Mendy emal",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Cannonball Run Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 145.4,
+      "depth_meters": "9.4",
+      "source": "D. Medville",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Dirty Rat Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 134.7,
+      "depth_meters": "10.4",
+      "source": "D. Medville",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "UV Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 123.4,
+      "depth_meters": "19.2",
+      "source": "D. Medville",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Trespass Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 123.1,
+      "depth_meters": "10.7",
+      "source": "D. Medville",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Skylight Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 118.567,
+      "depth_meters": "",
+      "source": "B. Richards, Cal Cave Vol 39, no. 2",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Coyote Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 103.632,
+      "depth_meters": "19.81",
+      "source": "D.Medville",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Yuyera",
+      "country": "Argentina",
+      "state": "",
+      "county": "",
+      "length_meters": 52.2,
+      "depth_meters": "19",
+      "source": "Dino Mendy emal",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Gruta Naranja",
+      "country": "Argentina",
+      "state": "",
+      "county": "",
+      "length_meters": 46.6,
+      "depth_meters": "5",
+      "source": "Dino Mendy emal",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Las entradas",
+      "country": "Argentina",
+      "state": "",
+      "county": "",
+      "length_meters": 42.5,
+      "depth_meters": "4",
+      "source": "Dino Mendy emal",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "piping",
+      "cave_name": "Bruja",
+      "country": "Argentina",
+      "state": "",
+      "county": "",
+      "length_meters": 32.4,
+      "depth_meters": "11",
+      "source": "Dino Mendy emal",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "piping"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Lost and Found Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 313.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Minesweeper Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 300.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Flute Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 250.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Cathedral Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 241.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Castle View Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 200.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Sandymount Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 200.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Teanaputa Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 200.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Prion Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 200.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Rapid Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 200.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Echoes of the Past Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 197.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Shag Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 197.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Bat Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 190.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Arch Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 187.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "P?ua Palace",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 170.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Airplane Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 160.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Mermaid Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 153.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Log Race Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 150.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Hall of Whispers Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 150.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Pebble Beach Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 150.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Jacks Blowhole",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 150.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Three Fingers Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 149.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "M?ori Bay Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 137.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Blowhole Beach Big Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 137.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Painted Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 137.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Dry Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 134.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "P?ua Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 134.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Shallow Beach Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 130.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Owl Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 121.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Arch Bypass Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 120.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Thunder Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 115.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Breathing Cave",
+      "country": "USA",
+      "state": "",
+      "county": "",
+      "length_meters": 106.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Karekare Swamp Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 105.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Swimming Pool Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 100.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Cave of a Hundred Names",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 97.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "North Piha 10",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 90.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Muriwai Gut",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 82.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Lion Rock Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 82.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "South Bethells Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 80.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Little Neighbour Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 80.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "sea",
+      "cave_name": "Reflection Cave",
+      "country": "New Zealand",
+      "state": "",
+      "county": "",
+      "length_meters": 70.0,
+      "depth_meters": "",
+      "source": "",
+      "date": "",
+      "comment": "",
+      "_loose": true,
+      "_page_type": "sea"
+    },
+    {
+      "type": "gypsum",
+      "cave_name": "Cueva del Yeso",
+      "country": "Spain",
+      "state": "Andalucia",
+      "county": "Cordoba",
+      "length_meters": 2676.0,
+      "depth_meters": "",
+      "source": "Jose Luis Membrado e-mail",
+      "date": "1-2016",
+      "comment": "",
+      "_loose": false,
+      "_page_type": "gypsum"
+    },
+    {
+      "type": "gypsum",
+      "cave_name": "Widow Cave",
+      "country": "U.S.A.",
+      "state": "Oklahoma",
+      "county": "Major",
+      "length_meters": 1693.0,
+      "depth_meters": "",
+      "source": "NSS News V47N3P77",
+      "date": "3-2001",
+      "comment": "",
+      "_loose": false,
+      "_page_type": "gypsum"
+    },
+    {
+      "type": "gypsum",
+      "cave_name": "Crystal Cave",
+      "country": "USA",
+      "state": "Texas",
+      "county": "Culberson",
+      "length_meters": 525.0,
+      "depth_meters": "79.9",
+      "source": "Texas Speleological Survey via Terry Holsinger e-mail",
+      "date": "1-2016",
+      "comment": "",
+      "_loose": false,
+      "_page_type": "gypsum"
+    },
+    {
+      "type": "",
+      "cave_name": "pestera 6S de la Manzalesti",
+      "country": "Romania",
+      "state": "Vrancea",
+      "county": "Subcarpatii Vrancei",
+      "length_meters": 3234.0,
+      "depth_meters": "42",
+      "source": "Alex Pologea e-mail",
+      "date": "2-2020",
+      "comment": "",
+      "_loose": false,
+      "_page_type": null
+    },
+    {
+      "type": "",
+      "cave_name": "Wind Cave",
+      "country": "USA",
+      "state": "Pennsylvania",
+      "county": "Lancaster",
+      "length_meters": 320.0,
+      "depth_meters": "13.7",
+      "source": "FB Map",
+      "date": "2-2021",
+      "comment": "",
+      "_loose": false,
+      "_page_type": null
+    },
+    {
+      "type": "",
+      "cave_name": "A Furma (Granite)",
+      "country": "Portugal",
+      "state": "",
+      "county": "Minho-Lima",
+      "length_meters": 176.0,
+      "depth_meters": "-",
+      "source": "Marcos Vaqueiro e-mail",
+      "date": "9-2016",
+      "comment": "",
+      "_loose": false,
+      "_page_type": null
     }
   ]
 }

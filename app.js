@@ -19,6 +19,7 @@
     'world/longest': { title: 'Longest Caves', scope: 'world', set: 'caves', rank: 'length', types: true },
     'world/deepest': { title: 'Deepest Caves', scope: 'world', set: 'caves', rank: 'depth', types: true },
     'world/pits': { title: 'Deepest Pits', scope: 'world', set: 'pits', minDepth: 250, note: 'Pits and climbs of 250 m or more.' },
+    'world/speleothems': { title: 'Longest Cave Formations', scope: 'world', set: 'features', note: 'Speleothems · compiled by Dave Bunnell · updated 3 Oct 2026' },
     'world/chambers': { title: 'Largest Chambers (by area)', scope: 'world', set: 'chambers', group: 'chambers', dtype: 'Chamber (Area Rank)', rankKey: 'area_m2' },
     'world/volume': { title: 'Largest Chambers (by volume)', scope: 'world', set: 'chambers', group: 'chambers', dtype: 'Chamber (Volume Rank)', rankKey: 'volume_million_m3' },
     'world/passages': { title: 'Largest Trunk Passages', scope: 'world', set: 'chambers', group: 'chambers', dtype: 'Trunk', rankKey: 'volume_million_m3' },
@@ -56,6 +57,12 @@
       { id: 'Updated', label: 'Updated', sort: 'Updated', hide: true },
       { id: 'Comment', label: 'Comment', sort: 'Comment', hide: true }
     ],
+    features: [
+      { id: 'feature', label: 'Feature', sort: 'feature', always: true },
+      { id: 'measure', label: 'Length', sort: 'meters', num: true },
+      { id: 'location', label: 'Location', sort: 'location' },
+      { id: 'note', label: 'Note', sort: 'note', hide: true }
+    ],
     chambers: [
       { id: 'rank', label: '#', kind: 'rank', sort: 'rank', always: true },
       { id: 'cave_name', label: 'Cave / Chamber', sort: 'cave_name', always: true },
@@ -73,7 +80,7 @@
   const PRIMARY = { 'world/longest': 'length_meters', 'usa/longest': 'length_meters', 'world/deepest': 'depth_meters', 'usa/deepest': 'depth_meters', 'world/pits': 'Meters', 'usa/pits': 'Meters', 'world/chambers': 'area_m2', 'world/volume': 'volume_million_m3', 'world/passages': 'volume_million_m3' };
 
   // ---------- state ----------
-  const store = { caves: null, pits: null, chambers: null, meta: null };
+  const store = { caves: null, pits: null, chambers: null, features: null, meta: null };
   let view = 'world/longest';
   let S = {};               // per-view state from the URL
   // localStorage can throw (private mode, blocked cookies) or hold junk; never let that kill the page
@@ -156,7 +163,7 @@
     const def = VIEWS[view];
     const set = def.set;
     const f = set === 'caves' ? { country: 'country', state: 'state', type: 'type' } : set === 'pits' ? { country: 'Country', state: 'State' } : { country: 'country' };
-    const rankKey = set === 'caves' ? (def.rank === 'depth' ? 'depth_meters' : 'length_meters') : set === 'pits' ? 'Meters' : def.rankKey;
+    const rankKey = set === 'caves' ? (def.rank === 'depth' ? 'depth_meters' : 'length_meters') : set === 'pits' ? 'Meters' : set === 'features' ? 'meters' : def.rankKey;
     let rows = baseRows().slice();
 
     if (def.dtype) rows = rows.filter(r => r.data_type === def.dtype);
@@ -180,7 +187,7 @@
 
     const q = norm(S.q).trim();
     if (q) {
-      const keys = set === 'caves' ? ['cave_name', 'country', 'state', 'county', 'source'] : set === 'pits' ? ['Cave', 'Name', 'Country', 'State', 'County', 'Source'] : ['cave_name', 'country', 'source'];
+      const keys = set === 'features' ? ['feature', 'location', 'measure', 'note'] : set === 'caves' ? ['cave_name', 'country', 'state', 'county', 'source'] : set === 'pits' ? ['Cave', 'Name', 'Country', 'State', 'County', 'Source'] : ['cave_name', 'country', 'source'];
       rows = rows.filter(r => keys.some(k => norm(r[k]).includes(q)));
     }
 
@@ -285,8 +292,8 @@
     const rows = baseRows();
     const key = { country: set === 'caves' ? 'country' : set === 'pits' ? 'Country' : 'country', state: set === 'caves' ? 'state' : 'State' };
     const cSel = $('#country'), sSel = $('#state');
-    const hasCountry = def.scope === 'world';
-    const hasState = set !== 'chambers';
+    const hasCountry = def.scope === 'world' && set !== 'features';
+    const hasState = set !== 'chambers' && set !== 'features';
     cSel.parentElement.hidden = !hasCountry;
     sSel.parentElement.hidden = !hasState;
     if (hasCountry) {
@@ -302,6 +309,7 @@
     $('#q').value = S.q;
     $('#minlabel').textContent = set === 'caves' && def.rank === 'length' ? (units === 'metric' ? 'Min length (km)' : 'Min length (mi)') : set === 'chambers' ? (def.rankKey === 'area_m2' ? 'Min area (thousand m²)' : 'Min volume (million m³)') : (units === 'metric' ? 'Min depth (m)' : 'Min depth (ft)');
     $('#min').value = S.min;
+    $('#min').parentElement.hidden = set === 'features';   // nothing to threshold on in the formations list
     $('#per').value = S.per;
     $('#unitbtn').textContent = units === 'metric' ? 'Show imperial (mi / ft)' : 'Show metric (m)';
 
@@ -370,9 +378,9 @@
     bind();
     const get = f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
     try {
-      const [c, p, ch, meta] = await Promise.all([get('caves_data.json'), get('pits_data.json'), get('chambers_data.json'), get('meta.json').catch(() => null)]);
+      const [c, p, ch, sp, meta] = await Promise.all([get('caves_data.json'), get('pits_data.json'), get('chambers_data.json'), get('speleothems_data.json'), get('meta.json').catch(() => null)]);
       // superseded = renamed/stale rows kept in the data file but never ranked
-      store.caves = c.data.filter(r => r.status !== 'superseded'); store.pits = p.data; store.chambers = ch.data; store.meta = meta;
+      store.caves = c.data.filter(r => r.status !== 'superseded'); store.pits = p.data; store.chambers = ch.data; store.features = sp.data; store.meta = meta;
     } catch (e) {
       $('#tbody').innerHTML = '<tr><td class="empty">Could not load the data files. If you opened this page straight from disk, serve it over http instead.</td></tr>';
       return;

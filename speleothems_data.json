@@ -1,0 +1,98 @@
+{
+  "compiled_by": "Dave Bunnell (http://www.goodearthgraphics.com/virtcave/largest.htm)",
+  "source_page": "https://cave-exploring.com/index.php/long-and-deep-caves-of-the-world/longest-cave-formations-speleothems/",
+  "updated": "2026-10-03",
+  "data": [
+    {
+      "feature": "Longest column",
+      "measure": "61.5 meters",
+      "meters": 61.5,
+      "location": "Tham Sao Hin, Thailand",
+      "note": ""
+    },
+    {
+      "feature": "Tallest unitary stalagmite",
+      "measure": "72.76 meters",
+      "meters": 72.76,
+      "location": "YuLongdong, Guangxi Province, China",
+      "note": ""
+    },
+    {
+      "feature": "Tallest stalagmite in a cluster",
+      "measure": "70 meters",
+      "meters": 70,
+      "location": "Hang Son Doong, Vietnam",
+      "note": ""
+    },
+    {
+      "feature": "Longest free-hanging stalactite",
+      "measure": "28 meters",
+      "meters": 28,
+      "location": "Gruta do Janelao, Brazil",
+      "note": ""
+    },
+    {
+      "feature": "Longest single soda straw",
+      "measure": "9.13 meters",
+      "meters": 9.13,
+      "location": "Wonder Cave, Gunung Mulu, Malaysia",
+      "note": ""
+    },
+    {
+      "feature": "Longest soda straw grouping",
+      "measure": "9.03 meters plus several over 8 meters",
+      "meters": 9.03,
+      "location": "Unnamed cave, Mexico",
+      "note": ""
+    },
+    {
+      "feature": "Tallest gour (rimstone dam)",
+      "measure": "22 meters",
+      "meters": 22,
+      "location": "Actun Kotob, Belize",
+      "note": ""
+    },
+    {
+      "feature": "Longest single gour in a cave",
+      "measure": "61 meters",
+      "meters": 61,
+      "location": "Xe Bang Fai Cave, Laos",
+      "note": ""
+    },
+    {
+      "feature": "Longest single gour, formed on the surface",
+      "measure": "610 meters long, 20 meters high",
+      "meters": 610,
+      "location": "Wadi Sannur Cavern, Egypt",
+      "note": "Wadi Sannur is a rare type of cave formed by roofing over of a giant surface gour at its spillover point. The gour was formed by a large thermal spring."
+    },
+    {
+      "feature": "Longest connected gour series",
+      "measure": "400 meters",
+      "meters": 400,
+      "location": "Tinas Tepe Magara, Turkey",
+      "note": ""
+    },
+    {
+      "feature": "Flowstone cascade with greatest vertical extent",
+      "measure": "150 meters",
+      "meters": 150,
+      "location": "Neverland to Dead Sea, Lechuguilla Cave, New Mexico",
+      "note": ""
+    },
+    {
+      "feature": "Longest continuous formation, white calcite crust in a stream channel",
+      "measure": "12+ miles surveyed, continues on…",
+      "meters": 19312,
+      "location": "Snowy River Passage, Fort Stanton Cave, New Mexico (as of February 2026)",
+      "note": "Length is a lower bound: 12+ miles surveyed and the formation continues."
+    },
+    {
+      "feature": "Longest gypsum flower petal (supported)",
+      "measure": "1.98 meters",
+      "meters": 1.98,
+      "location": "Double Bopper Cave, Arizona, USA",
+      "note": ""
+    }
+  ]
+}

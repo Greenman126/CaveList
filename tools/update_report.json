@@ -1,0 +1,7737 @@
+{
+ "pages": {
+  "world-long-caves": 687,
+  "usa-long-cave-list": 1234,
+  "usa-deep-caves": 281,
+  "world-deep-caves": 412,
+  "world-underwater-caves": 212,
+  "world-lava-tubes": 846,
+  "world-piping-caves": 95,
+  "world-longest-sea-caves": 194,
+  "world-longest-gypsum-caves": 158,
+  "longest-non-traditional-caves": 192
+ },
+ "new": [
+  {
+   "cave_name": "King Cave",
+   "country": "USA",
+   "state": "Tennessee",
+   "length_meters": 9067.2,
+   "depth_meters": "31.7",
+   "date": "2025-07",
+   "type": ""
+  },
+  {
+   "cave_name": "Walker Spring Cave",
+   "country": "USA",
+   "state": "Tennessee",
+   "length_meters": 3217.08,
+   "depth_meters": "49.99",
+   "date": "2015-02",
+   "type": ""
+  },
+  {
+   "cave_name": "Bobcat Cave",
+   "country": "USA",
+   "state": "California",
+   "length_meters": 1565.9,
+   "depth_meters": "",
+   "date": "2016-07",
+   "type": "lava"
+  },
+  {
+   "cave_name": "Cueva Benisahare",
+   "country": "Spain",
+   "state": "Canarias Island",
+   "length_meters": 584.0,
+   "depth_meters": "",
+   "date": "2016-01",
+   "type": "lava"
+  },
+  {
+   "cave_name": "Hakikar Cave",
+   "country": "Israel",
+   "state": "",
+   "length_meters": 1392.0,
+   "depth_meters": "37.5",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Indios-Virgen System",
+   "country": "Argentina",
+   "state": "",
+   "length_meters": 763.0,
+   "depth_meters": "36",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Grotte Garrigues (Laterite)",
+   "country": "Guinea",
+   "state": "",
+   "length_meters": 500.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Alpargatas I",
+   "country": "Argentina",
+   "state": "",
+   "length_meters": 179.0,
+   "depth_meters": "38",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Cannonball Run Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 145.4,
+   "depth_meters": "9.4",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Dirty Rat Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 134.7,
+   "depth_meters": "10.4",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "UV Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 123.4,
+   "depth_meters": "19.2",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Trespass Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 123.1,
+   "depth_meters": "10.7",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Skylight Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 118.567,
+   "depth_meters": "",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Coyote Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 103.632,
+   "depth_meters": "19.81",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Yuyera",
+   "country": "Argentina",
+   "state": "",
+   "length_meters": 52.2,
+   "depth_meters": "19",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Gruta Naranja",
+   "country": "Argentina",
+   "state": "",
+   "length_meters": 46.6,
+   "depth_meters": "5",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Las entradas",
+   "country": "Argentina",
+   "state": "",
+   "length_meters": 42.5,
+   "depth_meters": "4",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Bruja",
+   "country": "Argentina",
+   "state": "",
+   "length_meters": 32.4,
+   "depth_meters": "11",
+   "date": "",
+   "type": "piping"
+  },
+  {
+   "cave_name": "Lost and Found Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 313.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Minesweeper Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 300.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Flute Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 250.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Cathedral Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 241.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Castle View Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 200.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Sandymount Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 200.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Teanaputa Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 200.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Prion Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 200.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Rapid Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 200.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Echoes of the Past Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 197.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Shag Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 197.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Bat Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 190.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Arch Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 187.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "P?ua Palace",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 170.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Airplane Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 160.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Mermaid Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 153.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Log Race Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 150.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Hall of Whispers Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 150.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Pebble Beach Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 150.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Jacks Blowhole",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 150.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Three Fingers Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 149.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "M?ori Bay Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 137.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Blowhole Beach Big Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 137.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Painted Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 137.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Dry Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 134.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "P?ua Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 134.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Shallow Beach Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 130.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Owl Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 121.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Arch Bypass Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 120.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Thunder Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 115.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Breathing Cave",
+   "country": "USA",
+   "state": "",
+   "length_meters": 106.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Karekare Swamp Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 105.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Swimming Pool Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 100.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Cave of a Hundred Names",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 97.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "North Piha 10",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 90.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Muriwai Gut",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 82.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Lion Rock Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 82.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "South Bethells Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 80.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Little Neighbour Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 80.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Reflection Cave",
+   "country": "New Zealand",
+   "state": "",
+   "length_meters": 70.0,
+   "depth_meters": "",
+   "date": "",
+   "type": "sea"
+  },
+  {
+   "cave_name": "Cueva del Yeso",
+   "country": "Spain",
+   "state": "Andalucia",
+   "length_meters": 2676.0,
+   "depth_meters": "",
+   "date": "1-2016",
+   "type": "gypsum"
+  },
+  {
+   "cave_name": "Widow Cave",
+   "country": "U.S.A.",
+   "state": "Oklahoma",
+   "length_meters": 1693.0,
+   "depth_meters": "",
+   "date": "3-2001",
+   "type": "gypsum"
+  },
+  {
+   "cave_name": "Crystal Cave",
+   "country": "USA",
+   "state": "Texas",
+   "length_meters": 525.0,
+   "depth_meters": "79.9",
+   "date": "1-2016",
+   "type": "gypsum"
+  },
+  {
+   "cave_name": "pestera 6S de la Manzalesti",
+   "country": "Romania",
+   "state": "Vrancea",
+   "length_meters": 3234.0,
+   "depth_meters": "42",
+   "date": "2-2020",
+   "type": ""
+  },
+  {
+   "cave_name": "Wind Cave",
+   "country": "USA",
+   "state": "Pennsylvania",
+   "length_meters": 320.0,
+   "depth_meters": "13.7",
+   "date": "2-2021",
+   "type": ""
+  },
+  {
+   "cave_name": "A Furma (Granite)",
+   "country": "Portugal",
+   "state": "",
+   "length_meters": 176.0,
+   "depth_meters": "-",
+   "date": "9-2016",
+   "type": ""
+  }
+ ],
+ "changed": [
+  {
+   "cave": "Ozerna",
+   "state": "Ternopil",
+   "country": "Ukraine",
+   "diffs": {
+    "date": [
+     "2017-09",
+     "9-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Scialet de les Nuits Blanches - Superieur du clos d'Aspres",
+   "state": "Isere",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Reseau des Grottes aux Fees",
+   "state": "Vallorbe",
+   "country": "Switzerland",
+   "diffs": {
+    "date": [
+     "2009-07",
+     "7-2009"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Puri (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "",
+     "8-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Kryshtaleva (Kristal'naja)",
+   "state": "Ternopil",
+   "country": "Ukraine",
+   "diffs": {
+    "date": [
+     "2017-09",
+     "9-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva del Saman",
+   "state": "Edo Zulia",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Sistema Kulogorskaya-Troya .",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Aven Lacas",
+   "state": "Occitanie",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2022-06",
+     "6-22"
+    ]
+   }
+  },
+  {
+   "cave": "\u00c9vent de Rogn\u00e8s",
+   "state": "Occitanie",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2022-06",
+     "6-22"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte du Banquier",
+   "state": "Occitanie",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2022-06",
+     "6-22"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte de Malaval",
+   "state": "Occitanie",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2022-06",
+     "6-22"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte de Fontrabiouse",
+   "state": "Occitanie",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2022-06",
+     "6-22"
+    ]
+   }
+  },
+  {
+   "cave": "Trou du Vent",
+   "state": "Nouvelle-Aquitaine",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2022-06",
+     "6-22"
+    ]
+   }
+  },
+  {
+   "cave": "Mullamullang Cave (Chalk)",
+   "state": "Western Australia",
+   "country": "Australia",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Spipola-Aquafredda",
+   "state": "",
+   "country": "Italy",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Mearat Malcham",
+   "state": "Mt. Sedom",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "2019-07",
+     "3-2019"
+    ]
+   }
+  },
+  {
+   "cave": "D.C. Jester Cave System",
+   "state": "Oklahoma",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "1988-03",
+     "3-1988"
+    ]
+   }
+  },
+  {
+   "cave": "Parks Ranch Cave",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Selman Cave System",
+   "state": "Oklahoma",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-07",
+     "7-2016"
+    ]
+   }
+  },
+  {
+   "cave": "T.S.O.D. Cave (Talus,Anorthosite)",
+   "state": "New York",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Crystal Caverns",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Double Barrel Shotgun Cave",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Scrooge Cave",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Carcass Cave",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Martin Cave System",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Horseshoe Vally Cave",
+   "state": "Oklahoma",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "1995-08",
+     "8-1995"
+    ]
+   }
+  },
+  {
+   "cave": "Jansill/Driftwood Cave System .",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Fanning Ranch North & South Cave .",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Triple Engle Pit",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Nescatunga Cave",
+   "state": "Oklahoma",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2017-05",
+     "5-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Bingham Cave",
+   "state": "Oklahoma",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "1998-07",
+     "7-1998"
+    ]
+   }
+  },
+  {
+   "cave": "Coffee Cave",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Hay's Cave",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Sculpture Cave",
+   "state": "Oklahoma",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2017-05",
+     "5-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Alabaster Caverns",
+   "state": "Oklahoma",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Pearl Cave",
+   "state": "Oklahoma",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Bear Gulch Cave",
+   "state": "California",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-05",
+     "5-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Wayne's Womb Cave",
+   "state": "New Mexico",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Bat Cave (Gneiss)",
+   "state": "North Carolina",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "M.B.D.A.T.H.S. Cave (Talus,Granite)",
+   "state": "New Hampshire",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Abyss under the Lift",
+   "state": "",
+   "country": "Slovenia",
+   "diffs": {
+    "source": [
+     "",
+     "???\""
+    ]
+   }
+  },
+  {
+   "cave": "Reseau Ded",
+   "state": "Isere",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Abismo Guy Collet (Quartzite)",
+   "state": "Barcelos-AM",
+   "country": "Brazil",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Giant Cave",
+   "state": "",
+   "country": "Belize",
+   "diffs": {
+    "source": [
+     "\u00a0Jim Coke (QRSS)",
+     "Jim Coke (QRSS)"
+    ]
+   }
+  },
+  {
+   "cave": "Deadhorse",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Ape Cave",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Dynamited",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Scotts",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Falls Creek",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Poachers",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Kickatat",
+     "Kickatat County"
+    ]
+   }
+  },
+  {
+   "cave": "New",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Chubby Bunny",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Pickings",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Oles",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Skinmites",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Little Red River",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "county": [
+     "Skamania",
+     "Skamania County"
+    ]
+   }
+  },
+  {
+   "cave": "Caverna de la Liebre",
+   "state": "Prevot",
+   "country": "Argentina",
+   "diffs": {
+    "length_meters": [
+     1225.0,
+     2051.0
+    ],
+    "depth_meters": [
+     "61",
+     "112"
+    ],
+    "source": [
+     "EspeleoAr - UAE",
+     "Dino Mendy email"
+    ]
+   }
+  },
+  {
+   "cave": "Christmas Canyon Cave",
+   "state": "Washington",
+   "country": "USA",
+   "diffs": {
+    "length_meters": [
+     2033.32,
+     1645.92
+    ],
+    "source": [
+     "Gary Petrie email",
+     "Gary Petrie FB"
+    ]
+   }
+  },
+  {
+   "cave": "Caverna Sol Dentro o Gruta Deseada",
+   "state": "Rodeo san Juan",
+   "country": "Argentina",
+   "diffs": {
+    "length_meters": [
+     556.0,
+     832.2
+    ],
+    "depth_meters": [
+     "",
+     "31.3"
+    ],
+    "source": [
+     "EspeleoAr - UAE",
+     "Dino Mendy email"
+    ]
+   }
+  },
+  {
+   "cave": "Caverna Los Vascos",
+   "state": "Rodeo san Juan",
+   "country": "Argentina",
+   "diffs": {
+    "length_meters": [
+     318.4,
+     563.64
+    ],
+    "source": [
+     "EspeleoAr - UAE",
+     "Dino Mendy email"
+    ]
+   }
+  },
+  {
+   "cave": "Officers Cave",
+   "state": "Oregon",
+   "country": "USA",
+   "diffs": {
+    "depth_meters": [
+     "",
+     "32.3"
+    ],
+    "source": [
+     "Garry Petrie",
+     "Petrie email 4/25/2026"
+    ]
+   }
+  },
+  {
+   "cave": "Caverna Espelaion Seis",
+   "state": "Rodeo san Juan",
+   "country": "Argentina",
+   "diffs": {
+    "source": [
+     "EspeleoAr - UAE",
+     "Dino Mendy"
+    ]
+   }
+  },
+  {
+   "cave": "Noisy Cave",
+   "state": "South Island",
+   "country": "New Zealand",
+   "diffs": {
+    "length_meters": [
+     563.0,
+     645.0
+    ]
+   }
+  },
+  {
+   "cave": "Mercer Bay Cave",
+   "state": "Auckland",
+   "country": "New Zealand",
+   "diffs": {
+    "length_meters": [
+     470.0,
+     488.0
+    ]
+   }
+  },
+  {
+   "cave": "Pink Cathedral Cave",
+   "state": "South Island",
+   "country": "New Zealand",
+   "diffs": {
+    "length_meters": [
+     404.0,
+     419.0
+    ]
+   }
+  },
+  {
+   "cave": "Calder\u2019s Geo Cave/Arch",
+   "state": "Scotland",
+   "country": "UK",
+   "diffs": {
+    "length_meters": [
+     120.0,
+     310.0
+    ]
+   }
+  },
+  {
+   "cave": "Hol o' Bordie",
+   "state": "Scotland",
+   "country": "UK",
+   "diffs": {
+    "length_meters": [
+     382.0,
+     250.0
+    ]
+   }
+  },
+  {
+   "cave": "Puffin Grotto",
+   "state": "Alaska",
+   "country": "USA",
+   "diffs": {
+    "length_meters": [
+     287.0,
+     247.0
+    ]
+   }
+  },
+  {
+   "cave": "Sistema Olimpiyskaya-Lomonosovskaya .",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Slavka",
+   "state": "Ternopil",
+   "country": "Ukraine",
+   "diffs": {
+    "date": [
+     "2021-05",
+     "5-2021"
+    ]
+   }
+  },
+  {
+   "cave": "Verteba",
+   "state": "Ternopil",
+   "country": "Ukraine",
+   "diffs": {
+    "date": [
+     "2017-09",
+     "9-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Konstitutionaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ]
+   }
+  },
+  {
+   "cave": "Kungur Ice Cave",
+   "state": "Perm Region",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Guud Aanod",
+   "state": "El Afwein",
+   "country": "Somalia",
+   "diffs": {
+    "date": [
+     "2012-07",
+     "7-2012"
+    ]
+   }
+  },
+  {
+   "cave": "Severniy Siphon",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Ordinskaya Cave (Under Water)",
+   "state": "Perm Region",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Zolotoy Kluchik",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Sima de las Yeseras (Cueva de Estremera) .",
+   "state": "Madrid",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2017-04",
+     "4-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Simfoniya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Bol'shaya Pehorovskaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Leningradskaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Reseau Denis Parisis",
+   "state": "Val-la'Oise",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Alexandra Tereschenko",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Vodnaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Jubileynaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Atlantida",
+   "state": "Khmelnytsk",
+   "country": "Ukraine",
+   "diffs": {
+    "date": [
+     "2017-09",
+     "9-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Ingh.Ca' Siepe",
+   "state": "",
+   "country": "Italy",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Hy\u00e4nenlabyrinth",
+   "state": "Erigavo",
+   "country": "Somalia",
+   "diffs": {
+    "date": [
+     "2012-07",
+     "7-2012"
+    ]
+   }
+  },
+  {
+   "cave": "Pehorovskiy Proval",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Ugryn'",
+   "state": "Ternopil",
+   "country": "Ukraine",
+   "diffs": {
+    "date": [
+     "2017-09",
+     "9-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Re Tiberio",
+   "state": "",
+   "country": "Italy",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Kulogorskaya-5",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Pogranichnaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Severyanka",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Uvileyna",
+   "state": "Ternopil",
+   "country": "Ukraine",
+   "diffs": {
+    "date": [
+     "2017-09",
+     "9-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Golubinskiy Proval",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Geograficheskogo Obschestva USSR",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Muzeynaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Guud Biyod",
+   "state": "El Afwein",
+   "country": "Somalia",
+   "diffs": {
+    "date": [
+     "2012-07",
+     "7-2012"
+    ]
+   }
+  },
+  {
+   "cave": "H\u00f6hle 1 bei Las Anodf",
+   "state": "Las Anod",
+   "country": "Somalia",
+   "diffs": {
+    "date": [
+     "2012-07",
+     "7-2012"
+    ]
+   }
+  },
+  {
+   "cave": "Zheleznie Vorota 1-2",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Lunnie Gori",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Saburovskaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Barbarossahoehle",
+   "state": "Thueringen",
+   "country": "Germany",
+   "diffs": {
+    "date": [
+     "2016-09",
+     "9-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Nizhnyaya Saburovskaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Aprelskiy Uzel",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Coves de Rotgers",
+   "state": "Catalu\u00f1a",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2001-04",
+     "4-2001"
+    ]
+   }
+  },
+  {
+   "cave": "Kitezh",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Severnaya Venetsiya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Dvinskaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Siyanie",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Evgeny Gurkalo",
+     "Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Malaya Golubinskaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Speleomor'e",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Malaya Pehorovskaya",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Bol'shoy Holodil'nik",
+   "state": "Arkhangelsk",
+   "country": "Russia",
+   "diffs": {
+    "source": [
+     "\u00a0Victor Malkov, Evgeny Gurkalo",
+     "Victor Malkov, Evgeny Gurkalo"
+    ],
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "cueva del Leon",
+   "state": "Neuquen",
+   "country": "Argentina",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "D.E.S. Cave",
+   "state": "Kansas",
+   "country": "U.S.A.",
+   "diffs": {
+    "date": [
+     "2016-08",
+     "8-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte de Champ-Bernard",
+   "state": "Savoie",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte de Vaujours",
+   "state": "Seine-Saint-Denis",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Abu an Niran No.4",
+   "state": "Abu an Niran",
+   "country": "Libya",
+   "diffs": {
+    "date": [
+     "2006-07",
+     "7-2006"
+    ]
+   }
+  },
+  {
+   "cave": "Balme de Sardi\u00e9res",
+   "state": "Savoie",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Button Ranch Cave",
+   "state": "South Dakota",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2016-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Traversee de G\u00e9broulaz",
+   "state": "Savoie",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte de Su\u00e9s",
+   "state": "Alpes-Maritimes",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Fontaine des Iscles",
+   "state": "Alpes-Maritimes",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Nyumbanitu Cave",
+   "state": "SW Tanzania",
+   "country": "Tanzania",
+   "diffs": {
+    "date": [
+     "2021-04",
+     "4-2021"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte-\u00e9mergence des Planes",
+   "state": "Savoie",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte du Moulin d'Oeremont",
+   "state": "Val-la'Oise",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2002-07",
+     "7-2002"
+    ]
+   }
+  },
+  {
+   "cave": "Dolinenlabyrinth",
+   "state": "Hudum",
+   "country": "Somalia",
+   "diffs": {
+    "date": [
+     "2012-07",
+     "7-2012"
+    ]
+   }
+  },
+  {
+   "cave": "Bol'shaja Oreshnaja",
+   "state": "Russia",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2026-01",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Cova Cuberes",
+   "state": "Catalonia",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Longmen Dong",
+   "state": "Sichuan",
+   "country": "China",
+   "diffs": {
+    "date": [
+     "2026-04",
+     "4-2017"
+    ]
+   }
+  },
+  {
+   "cave": "cueva de Fuentemolinos",
+   "state": "Castilla y Le\u00f3n",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Maa/Tham Yang",
+   "state": "Nan",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva del Portillo de la Pena",
+   "state": "Olancho",
+   "country": "Honduras",
+   "diffs": {
+    "date": [
+     "",
+     "1-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Arnezeva luknja",
+   "state": "",
+   "country": "Slovenia",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Nam Tok/Tham Tiang",
+   "state": "Nan",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "3-2025"
+    ]
+   }
+  },
+  {
+   "cave": "Avenc Montserrat Ubach",
+   "state": "Catalonia",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Pha Kong",
+   "state": "Nan",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "3-2025"
+    ]
+   }
+  },
+  {
+   "cave": "Tosorog/Gorge",
+   "state": "Bucegi Mtn.",
+   "country": "Romania",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Avenul de Sub Babele",
+   "state": "Bucegi Mtn.",
+   "country": "Romania",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Bucuoiu",
+   "state": "Bucegi Mtn.",
+   "country": "Romania",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Dacarjevo brezno",
+   "state": "",
+   "country": "Slovenia",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Dopulnek",
+   "state": "",
+   "country": "Slovenia",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Cocklebiddy Cave (Chalk)",
+   "state": "Western Australia",
+   "country": "Australia",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Sistema la Iguana (tufa)",
+   "state": "Tamaulipas",
+   "country": "Mexico",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva la Confusion (tufa)",
+   "state": "Tamaulipas",
+   "country": "Mexico",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva de Cuarteles (tufa)",
+   "state": "Tamaulipas",
+   "country": "Mexico",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte Garrigues (Laterite)",
+   "state": "Fouta-Djallon",
+   "country": "Guinea",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva de la Casa (tufa)",
+   "state": "Tamaulipas",
+   "country": "Mexico",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Tick Bait Cave (tufa)",
+   "state": "Tamaulipas",
+   "country": "Mexico",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva de Marcos (tufa)",
+   "state": "Tamaulipas",
+   "country": "Mexico",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva de Poza Caracol (tufa)",
+   "state": "Tamaulipas",
+   "country": "Mexico",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva Machacado (tufa)",
+   "state": "Tamaulipas",
+   "country": "Mexico",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Exley's Attic (tufa)",
+   "state": "Tamaulipas",
+   "country": "Mexico",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Pure Imagination Cave (Glacier cave, melting away)",
+   "state": "Oregon",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-04",
+     "4-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Snow Dragon Cave (Glacier cave, melting away)",
+   "state": "Oregon",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-04",
+     "4-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Frozen Minotaue Cave (Glacier cave, melting away)",
+   "state": "Oregon",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-04",
+     "4-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Imawari Yeuta",
+   "state": "",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2026-07",
+     "7-2011"
+    ]
+   }
+  },
+  {
+   "cave": "Ojos Cristal Cave System (Crystal Eyes) (Quartzite)",
+   "state": "Bolivar",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "",
+     "2-2018"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva Muchimuk-Colibri",
+   "state": "Churi",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2016-07",
+     "7-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Gruta do Centenarrio (Martimiano ?)",
+   "state": "Inficionado",
+   "country": "Brazil",
+   "diffs": {
+    "date": [
+     "2026-07",
+     "7-2016"
+    ]
+   }
+  },
+  {
+   "cave": "cova del Serrat del Vent (Sandstone)",
+   "state": "Catalonia",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva de la Ara\u00f1as - Cortina - Eladio",
+   "state": "Bolivar",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2026-07",
+     "7-2011"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Lum Shken (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "2009-07",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Gruta da Bocaina",
+   "state": "Inficionado",
+   "country": "Brazil",
+   "diffs": {
+    "date": [
+     "2026-07",
+     "7-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Mawtynhiang",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "",
+     "8-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva del Diadlo",
+   "state": "",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2026-07",
+     "7-2011"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Dam (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "depth_meters": [
+     "17.41",
+     ""
+    ],
+    "date": [
+     "",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Gruta das Bromelias",
+   "state": "Ibitipoca",
+   "country": "Brazil",
+   "diffs": {
+    "date": [
+     "2026-07",
+     "7-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Cueva Zuma",
+   "state": "Churi",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2008-07",
+     "7-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Mawpun (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Okoimo Yeuta",
+   "state": "",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2026-07",
+     "7-2011"
+    ]
+   }
+  },
+  {
+   "cave": "fontaine du Vignal (Sandstone)",
+   "state": "Ardeche",
+   "country": "France",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Lymbit (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Mogoto Cave (Sandstone)",
+   "state": "Limpopo",
+   "country": "South Africa",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Jynnaiw (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Pamskei (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "sima Major de Sarisarinama (Quartzite)",
+   "state": "Bolivar",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "cueva de Cunday",
+   "state": "Tolimal",
+   "country": "Colombia",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Patihan",
+   "state": "Ubon Ratchathani",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Plang Mawsyrpat (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Lewlong (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "2026-12",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Krem Tylong Kobah (Sandstone)",
+   "state": "Meghalaya",
+   "country": "India",
+   "diffs": {
+    "date": [
+     "2026-04",
+     "6-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Meut (Mued)",
+   "state": "Ubon Ratchathani",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "3-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Ogba Ogbunike",
+   "state": "Ogbunike",
+   "country": "Nigeria",
+   "diffs": {
+    "date": [
+     "",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Phou Pom 1",
+   "state": "Ubon Ratchathani",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "3-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Nam Lot",
+   "state": "Ubon Ratchathani",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-01",
+     "4-2021"
+    ]
+   }
+  },
+  {
+   "cave": "Air Raid Shelter Cave No 1",
+   "state": "Phitsanulok",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "3-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Seri Thai",
+   "state": "Sakon Nakhon",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "3-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Ghia",
+   "state": "Ubon Ratchathani",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "3-2020"
+    ]
+   }
+  },
+  {
+   "cave": "El Abismo",
+   "state": "Tennessee",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-04",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Cham Pha Tong",
+   "state": "Sakon Nakhon",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "3-2020"
+    ]
+   }
+  },
+  {
+   "cave": "Komodouro Cave (Siliceous Sandstone)",
+   "state": "",
+   "country": "Mali",
+   "diffs": {
+    "date": [
+     "2022-08",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Phu Phanom Di 8",
+   "state": "Ubon Ratchathani",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-04",
+     "5-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Wat Sila At",
+   "state": "Chalyaphum",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "4-2021"
+    ]
+   }
+  },
+  {
+   "cave": "Air Raid Shelter Cave No 2",
+   "state": "Phetchabun",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-04",
+     "4-2021"
+    ]
+   }
+  },
+  {
+   "cave": "Plateau Sotano",
+   "state": "Tennessee",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Klong",
+   "state": "Phetchabun",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "4-2021"
+    ]
+   }
+  },
+  {
+   "cave": "Horror Bora Rift",
+   "state": "Tennessee",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Tham Nam",
+   "state": "Phetchabun",
+   "country": "Thailand",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "4-2021"
+    ]
+   }
+  },
+  {
+   "cave": "sistema Sabadell",
+   "state": "Huesca",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "sima Auyantepuy Norte (Quartzite)",
+   "state": "Bolivar",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Mawenge Mwena",
+   "state": "",
+   "country": "Zimbabwe",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "sima Anoda Este 2 (Quartzite)",
+   "state": "Bolivar",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2026-02",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "sima Anoda Sur 1 (Quartzite)",
+   "state": "Bolivar",
+   "country": "Venezuela",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Jungle Pot",
+   "state": "",
+   "country": "Zimbabwe",
+   "diffs": {
+    "date": [
+     "2020-01",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Bounding Pot",
+   "state": "",
+   "country": "Zimbabwe",
+   "diffs": {
+    "date": [
+     "2026-12",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "3N (Namakdan) Cave",
+   "state": "Qeshm Island",
+   "country": "Iran",
+   "diffs": {
+    "date": [
+     "",
+     "7-205"
+    ]
+   }
+  },
+  {
+   "cave": "Cova dels Meandres de sales",
+   "state": "Catalonia",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Dnepropetrovskaia",
+   "state": "",
+   "country": "Tajikistan",
+   "diffs": {
+    "date": [
+     "",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Ghar-e Daneshya",
+   "state": "Hormoz Island",
+   "country": "Iran",
+   "diffs": {
+    "date": [
+     "2019-07",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Komsomolskaia",
+   "state": "",
+   "country": "Tajikistan",
+   "diffs": {
+    "date": [
+     "2009-07",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Sedom",
+   "state": "Mt. Sedom",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Colonel",
+   "state": "Mt. Sedom",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Hakikar Cave",
+   "state": "Dead Sea",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "2019-09",
+     "3-2020"
+    ]
+   }
+  },
+  {
+   "cave": "White Foam Cave",
+   "state": "Shiraz",
+   "country": "Iran",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "8-2018"
+    ]
+   }
+  },
+  {
+   "cave": "Bolsog Cirka",
+   "state": "",
+   "country": "Tajikistan",
+   "diffs": {
+    "date": [
+     "2009-07",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Zechuchit",
+   "state": "Mt. Sedom",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Cirgue de Bol'soj Cave",
+   "state": "Palmir",
+   "country": "Russia",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Doljeno Cudo",
+   "state": "",
+   "country": "Tajikistan",
+   "diffs": {
+    "date": [
+     "2009-07",
+     "3-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Gulnazia Cave",
+   "state": "",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "",
+     "4-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Notza Cave",
+   "state": "",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "2017-07",
+     "4-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Zalafel",
+   "state": "Mt. Sedom",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "2017-04",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Ikirkas Cave",
+   "state": "",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "",
+     "4-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Peteq",
+   "state": "Mt. Sedom",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Toroton Cave (Salty Bedrock)",
+   "state": "Great Rift Valley",
+   "country": "Kenya",
+   "diffs": {
+    "date": [
+     "2026-04",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Konus Cave",
+   "state": "",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "2026-10",
+     "4-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Qolnoa",
+   "state": "Mt. Sedom",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "2026-09",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Hanit Cave",
+   "state": "",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "4-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Zanav-Michnasim Cave",
+   "state": "",
+   "country": "Israel",
+   "diffs": {
+    "date": [
+     "2026-02",
+     "4-2019"
+    ]
+   }
+  },
+  {
+   "cave": "Bodagrottorna (Boulder/Granite)",
+   "state": "G\u00e4vleborg",
+   "country": "Sweden",
+   "diffs": {
+    "date": [
+     "2013-07",
+     "8-2016"
+    ]
+   }
+  },
+  {
+   "cave": "A Trapa Cave (Granite)",
+   "state": "Galicia",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-09",
+     "9-2016"
+    ]
+   }
+  },
+  {
+   "cave": "H\u00f6lickgrottan (Granite)",
+   "state": "G\u00e4vleborg",
+   "country": "Sweden",
+   "diffs": {
+    "date": [
+     "",
+     "8-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Hurricane Cave (Granite Boulder/Talus)",
+   "state": "Colorado",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-09",
+     "6-2001"
+    ]
+   }
+  },
+  {
+   "cave": "Greenhorn System (Boulder Cave)",
+   "state": "California",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "4-2001"
+    ]
+   }
+  },
+  {
+   "cave": "O Folon Cave (Granite)",
+   "state": "Galicia",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-01",
+     "9-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Almek\u00e4rrgrytet (Granite)",
+   "state": "J\u00f6nk\u00f6ping",
+   "country": "Sweden",
+   "diffs": {
+    "date": [
+     "",
+     "8-2016"
+    ]
+   }
+  },
+  {
+   "cave": "\u00d6rnn\u00e4stet (Gneiss)",
+   "state": "G\u00e4vleborg",
+   "country": "Sweden",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "8-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Str\u00e4ngbergsgrottan (Granite)",
+   "state": "J\u00e4mtland",
+   "country": "Sweden",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "8-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Albarellos Cave System (Granite)",
+   "state": "Galicia",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-02",
+     "9-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Danzuriyaa Cave (Basalt)",
+   "state": "Debre",
+   "country": "Ethiopia",
+   "diffs": {
+    "date": [
+     "2026-03",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Gillberga Gryt (Granite)",
+   "state": "Uppsala",
+   "country": "Sweden",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "8-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Twit Twins",
+   "state": "Colorado",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "3-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Stora Tr\u00e4ngbergsgrottan (Granite?)",
+   "state": "V\u00e4stmanland",
+   "country": "Sweden",
+   "diffs": {
+    "date": [
+     "2016-03",
+     "8-2016"
+    ]
+   }
+  },
+  {
+   "cave": "\u00d6stra Kl\u00f6vbergsgrottan",
+   "state": "S\u00f6dermanland",
+   "country": "Sweden",
+   "diffs": {
+    "date": [
+     "",
+     "1-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Frugrottan",
+   "state": "S\u00f6dermanland",
+   "country": "Sweden",
+   "diffs": {
+    "date": [
+     "",
+     "1-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte du March\u00e8 (Schist)",
+   "state": "Fouta-Djallon",
+   "country": "Guinea",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Iceberg Cave",
+   "state": "Colorado",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "3-2023"
+    ]
+   }
+  },
+  {
+   "cave": "Three Sisters Cave",
+   "state": "Virginia",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "5-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Ogba Odoru (Schist)",
+   "state": "Adu-Achi",
+   "country": "Nigeria",
+   "diffs": {
+    "date": [
+     "",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Adeghas Cave System (Granite0",
+   "state": "Galicia",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "9-2016"
+    ]
+   }
+  },
+  {
+   "cave": "A Touba do Brion Cobreiras Talus (Granite)",
+   "state": "Galicia",
+   "country": "Spain",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "9-2016"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte de Bourdout Oumou (Schist)",
+   "state": "",
+   "country": "Chad",
+   "diffs": {
+    "date": [
+     "2017-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Kellys Knob 67",
+   "state": "Virginia",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2021"
+    ]
+   }
+  },
+  {
+   "cave": "Grotte de Kom Zoll\u00e8",
+   "state": "",
+   "country": "Central Afr. Rep.",
+   "diffs": {
+    "date": [
+     "2026-06",
+     "6-2017"
+    ]
+   }
+  },
+  {
+   "cave": "Kellys Knob 63",
+   "state": "Virginia",
+   "country": "USA",
+   "diffs": {
+    "date": [
+     "2026-05",
+     "5-2021"
+    ]
+   }
+  }
+ ],
+ "orphans": [
+  [
+   "Holqa Warabesa",
+   "Ethiopia",
+   "West Harrar",
+   3102.0,
+   "2026-08"
+  ],
+  [
+   "rhar A\u00efssa No.2",
+   "Tunisia",
+   "Kasserine",
+   250.0,
+   "2026-05"
+  ],
+  [
+   "Grotte de Diffa Doga",
+   "Niger",
+   "Niamey",
+   60.0,
+   "2026-05"
+  ],
+  [
+   "Grotte Damous",
+   "Tunisia",
+   "Kef Oust",
+   300.0,
+   "2026-05"
+  ],
+  [
+   "Karstgang St.Pietersberg",
+   "Netherlands",
+   "Limburg",
+   140.0,
+   "2026-05"
+  ],
+  [
+   "rhar A\u00efssa No.1",
+   "Tunisia",
+   "Kasserine",
+   360.0,
+   "2026-04"
+  ],
+  [
+   "Sistema del Risco",
+   "Spain",
+   "Cantabria",
+   12773.0,
+   "2025-10"
+  ],
+  [
+   "Big Boy Cave",
+   "USA",
+   "Tennessee",
+   1828.8,
+   "2025-07"
+  ],
+  [
+   "Nunley Mountain Cave",
+   "USA",
+   "Tennessee",
+   32347.8,
+   "2025-07"
+  ],
+  [
+   "Trnuljcica",
+   "Slovenia",
+   "Kanin",
+   1224.8,
+   "2025-01"
+  ],
+  [
+   "Gruberhornh\u00f6hle",
+   "Austria",
+   "Hoher G\u00f6ll",
+   6700.0,
+   "2024-06"
+  ],
+  [
+   "Gamssteigh\u00f6hle",
+   "Austria",
+   "Hoher G\u00f6ll",
+   9980.0,
+   "2024-06"
+  ],
+  [
+   "Gamsl\u00f6cher-Kolowrat-H\u00f6hlensystem",
+   "Austria",
+   "Untersberg",
+   50721.0,
+   "2024-06"
+  ],
+  [
+   "Torca de la Llana de la Len",
+   "Spain",
+   "Cantabria",
+   13603.0,
+   "2023-04"
+  ],
+  [
+   "Torca del Cueto C\u00e1rabo",
+   "Spain",
+   "Bizkaia",
+   10000.0,
+   "2023-04"
+  ],
+  [
+   "Sistema Cembavieya-Parodia",
+   "Spain",
+   "Asturias",
+   9056.0,
+   "2023-04"
+  ],
+  [
+   "Sima del Aire",
+   "Spain",
+   "Malaga",
+   15593.0,
+   "2023-04"
+  ],
+  [
+   "Cueva del Agua (Covalagua)",
+   "Spain",
+   "Cantabia",
+   9082.0,
+   "2023-04"
+  ],
+  [
+   "Tham Nam Lang",
+   "Thailand",
+   "Mae Hong Son",
+   8950.0,
+   "2023-03"
+  ],
+  [
+   "Tham Takobi",
+   "Thailand",
+   "Tak",
+   7346.0,
+   "2023-03"
+  ],
+  [
+   "Tham Pung Hung.Tham Huai Kun",
+   "Thailand",
+   "Mae Hong Son",
+   8697.0,
+   "2023-03"
+  ],
+  [
+   "Tham Krachaeng",
+   "Thailand",
+   "Yala",
+   5633.0,
+   "2023-03"
+  ],
+  [
+   "Tham Nam Wang Si Thamma",
+   "Thailand",
+   "Nakhon Si Thammarat",
+   5400.0,
+   "2023-03"
+  ],
+  [
+   "Morrell (Worley) Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   8447.37,
+   "2023-03"
+  ],
+  [
+   "Gassel-Tropfsteinh\u00f6hle",
+   "Austria",
+   "Trauntaler Alpen",
+   6088.0,
+   "2023-03"
+  ],
+  [
+   "Untere Brettstein-B\u00e4renh\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   5420.0,
+   "2023-03"
+  ],
+  [
+   "Tropik-H\u00f6hlensystem (Viertel-Tropik-H\u00f6hle)",
+   "Austria",
+   "Leoganger Steinberge",
+   5381.0,
+   "2023-03"
+  ],
+  [
+   "Lou-Toti-H\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   5360.0,
+   "2023-03"
+  ],
+  [
+   "Wolfebner Schachtlabyrinth",
+   "Austria",
+   "Allg\u00e4uer Alpen",
+   5275.0,
+   "2023-03"
+  ],
+  [
+   "Lechnerweidh\u00f6hle",
+   "Austria",
+   "D\u00fcrrenstein",
+   5252.0,
+   "2023-03"
+  ],
+  [
+   "Ochsenmaulh\u00f6hle",
+   "Austria",
+   "Loferer Steinberge",
+   6150.0,
+   "2023-03"
+  ],
+  [
+   "Offenbarungssystem",
+   "Austria",
+   "Totes Gebirge",
+   6646.0,
+   "2023-03"
+  ],
+  [
+   "Hirschgrubenh\u00f6hle",
+   "Austria",
+   "Hochschwab",
+   5596.0,
+   "2023-03"
+  ],
+  [
+   "Holde H\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   7148.0,
+   "2023-03"
+  ],
+  [
+   "Pfannloch",
+   "Austria",
+   "\u00d6tscher",
+   5590.0,
+   "2023-03"
+  ],
+  [
+   "Eisenhut",
+   "Austria",
+   "Totes Gebirge",
+   7292.0,
+   "2023-03"
+  ],
+  [
+   "Rote Pumpe (\u00c4ul-H\u00f6hlensystem)",
+   "Austria",
+   "Steinernes Meer",
+   7841.0,
+   "2023-03"
+  ],
+  [
+   "Frauenofen",
+   "Austria",
+   "Tennengebirge",
+   8087.0,
+   "2023-03"
+  ],
+  [
+   "Dellerklapfh\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   8751.0,
+   "2023-03"
+  ],
+  [
+   "Sch\u00f6nbergh\u00f6hle",
+   "Austria",
+   "Dachstein",
+   9308.0,
+   "2023-03"
+  ],
+  [
+   "H\u00fcttstatth\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   9370.0,
+   "2023-03"
+  ],
+  [
+   "Elmh\u00f6hlensystem",
+   "Austria",
+   "Totes Gebirge",
+   5472.0,
+   "2023-03"
+  ],
+  [
+   "Trockenes Loch",
+   "Austria",
+   "T\u00fcrnitzer Alpen",
+   5200.0,
+   "2023-03"
+  ],
+  [
+   "Gowling Hale",
+   "Austria",
+   "Dachstein",
+   2817.0,
+   "2023-03"
+  ],
+  [
+   "Grubsteineish\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   2728.0,
+   "2023-03"
+  ],
+  [
+   "Dachstein-Rieseneish\u00f6hle",
+   "Austria",
+   "Dachstein",
+   2700.0,
+   "2023-03"
+  ],
+  [
+   "Eisschacht-Sinterh\u00f6hlensystem",
+   "Austria",
+   "Totes Gebirge",
+   2659.0,
+   "2023-03"
+  ],
+  [
+   "Gro\u00dfes Almbergloch",
+   "Austria",
+   "Totes Gebirge",
+   2616.0,
+   "2023-03"
+  ],
+  [
+   "Grauer Riese",
+   "Austria",
+   "Totes Gebirge",
+   2579.0,
+   "2023-03"
+  ],
+  [
+   "Wandbachfall",
+   "Austria",
+   "Hochk\u00f6nig",
+   2500.0,
+   "2023-03"
+  ],
+  [
+   "K\u00fchlloch",
+   "Austria",
+   "Osterhorngruppe",
+   2350.0,
+   "2023-03"
+  ],
+  [
+   "Eisensteinh\u00f6hle",
+   "Austria",
+   "Fischauer Berge",
+   2341.0,
+   "2023-03"
+  ],
+  [
+   "Potentialschacht",
+   "Austria",
+   "Hochschwab",
+   2329.0,
+   "2023-03"
+  ],
+  [
+   "Heimkehrh\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   2276.0,
+   "2023-03"
+  ],
+  [
+   "Frauenmantelh\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   2264.0,
+   "2023-03"
+  ],
+  [
+   "Wildbachh\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   2257.0,
+   "2023-03"
+  ],
+  [
+   "Schlazfresser-Schacht (Gouffre du Bouf Combine)",
+   "Austria",
+   "Totes Gebirge",
+   2237.0,
+   "2023-03"
+  ],
+  [
+   "Burnie's Pot",
+   "Austria",
+   "Dachstein",
+   2230.0,
+   "2023-03"
+  ],
+  [
+   "Eislueg",
+   "Austria",
+   "Totes Gebirge",
+   2142.0,
+   "2023-03"
+  ],
+  [
+   "Gro\u00dfe Kemetsteinh\u00f6hle",
+   "Austria",
+   "Tennengebirge",
+   2100.0,
+   "2023-03"
+  ],
+  [
+   "Gemsenh\u00f6hle",
+   "Austria",
+   "D\u00fcrrenstein",
+   2082.0,
+   "2023-03"
+  ],
+  [
+   "Eiskuppelschacht",
+   "Austria",
+   "Totes Gebirge",
+   2081.0,
+   "2023-03"
+  ],
+  [
+   "Nanoschacht",
+   "Austria",
+   "Totes Gebirge",
+   2041.0,
+   "2023-03"
+  ],
+  [
+   "Canyonschacht",
+   "Austria",
+   "Totes Gebirge",
+   2040.0,
+   "2023-03"
+  ],
+  [
+   "Speikkogelh\u00f6hle 434",
+   "Austria",
+   "Totes Gebirge",
+   2033.0,
+   "2023-03"
+  ],
+  [
+   "Im-Zwisch-H\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   2789.0,
+   "2023-03"
+  ],
+  [
+   "Junih\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   5056.0,
+   "2023-03"
+  ],
+  [
+   "Brunnecker-Petrefakten-H\u00f6hlensystem",
+   "Austria",
+   "Tennengebirge",
+   4920.0,
+   "2023-03"
+  ],
+  [
+   "Tauern-H\u00f6hle (vormals H\u00fctterschacht)",
+   "Austria",
+   "Totes Gebirge",
+   4893.0,
+   "2023-03"
+  ],
+  [
+   "Eiskogelh\u00f6hle",
+   "Austria",
+   "Tennengebirge",
+   4600.0,
+   "2023-03"
+  ],
+  [
+   "Eish\u00f6hle in den Windbachk\u00f6pfen",
+   "Austria",
+   "Steinernes Meer",
+   4432.0,
+   "2023-03"
+  ],
+  [
+   "Hermannsh\u00f6hle",
+   "Austria",
+   "Bucklige Welt",
+   4430.0,
+   "2023-03"
+  ],
+  [
+   "Fischgesicht-H\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   4280.0,
+   "2023-03"
+  ],
+  [
+   "M\u00f6rkh\u00f6hle",
+   "Austria",
+   "Dachstein",
+   4211.0,
+   "2023-03"
+  ],
+  [
+   "Wei\u00dfplatten-H\u00f6hlensystem",
+   "Austria",
+   "R\u00e4tikon",
+   4206.0,
+   "2023-03"
+  ],
+  [
+   "Drachenh\u00f6hle",
+   "Austria",
+   "Grazer Bergland",
+   4187.0,
+   "2023-03"
+  ],
+  [
+   "Koppenbr\u00fcllerh\u00f6hle",
+   "Austria",
+   "Dachstein",
+   4054.0,
+   "2023-03"
+  ],
+  [
+   "\u00c4u\u00dfere Hennenkopfh\u00f6hle",
+   "Austria",
+   "Steinernes Meer",
+   3796.0,
+   "2023-03"
+  ],
+  [
+   "Toter-Winkel-H\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   3697.0,
+   "2023-03"
+  ],
+  [
+   "Illegaler Harem",
+   "Austria",
+   "Totes Gebirge",
+   3633.0,
+   "2023-03"
+  ],
+  [
+   "Salzofenh\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   3588.0,
+   "2023-03"
+  ],
+  [
+   "H\u00f6hle unter dem Schneekorken",
+   "Austria",
+   "Tennengebirge",
+   3585.0,
+   "2023-03"
+  ],
+  [
+   "Schneckenloch",
+   "Austria",
+   "Hochifen",
+   3558.0,
+   "2023-03"
+  ],
+  [
+   "Altforscherschacht",
+   "Austria",
+   "Steinernes Meer",
+   3414.0,
+   "2023-03"
+  ],
+  [
+   "Obstanser Eish\u00f6hle",
+   "Austria",
+   "Karnische Alpen",
+   3364.0,
+   "2023-03"
+  ],
+  [
+   "Quellh\u00f6hle F\u00fcrstenbrunn",
+   "Austria",
+   "Untersberg",
+   3300.0,
+   "2023-03"
+  ],
+  [
+   "Rote Spinne",
+   "Austria",
+   "Tennengebirge",
+   3200.0,
+   "2023-03"
+  ],
+  [
+   "Altherrenh\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   3191.0,
+   "2023-03"
+  ],
+  [
+   "Klammkogelh\u00f6hle",
+   "Austria",
+   "Totes Gebirge",
+   3036.0,
+   "2023-03"
+  ],
+  [
+   "B\u00e4rwies-Eish\u00f6hle",
+   "Austria",
+   "Kr\u00e4uterin",
+   7260.0,
+   "2023-03"
+  ],
+  [
+   "Miljacka II",
+   "Croatia",
+   "Dalmacija",
+   3365.0,
+   "2023-01"
+  ],
+  [
+   "Vilina \u0161pilja-Izvor Omble",
+   "Croatia",
+   "ju\u017ena Dalmacija",
+   3050.0,
+   "2023-01"
+  ],
+  [
+   "Mijatova jama",
+   "Croatia",
+   "Kordun",
+   1204.0,
+   "2023-01"
+  ],
+  [
+   "Vrulja Ze?ica",
+   "Croatia",
+   "Dalmacija",
+   1210.0,
+   "2023-01"
+  ],
+  [
+   "Fantomska jama",
+   "Croatia",
+   "Ju\u017eni Velebit",
+   1218.0,
+   "2023-01"
+  ],
+  [
+   "Rudeli?a \u0161pilja (Vukeli?a pe?ina; Kosti?a pe?ina)",
+   "Croatia",
+   "Cetinska krajina",
+   1448.0,
+   "2023-01"
+  ],
+  [
+   "Sustav Mate\u0161i?eva \u0161pilja - Popova?ka \u0161pilja",
+   "Croatia",
+   "Kordun",
+   1246.0,
+   "2023-01"
+  ],
+  [
+   "Strmoti?a ponor",
+   "Croatia",
+   "Lika",
+   1437.0,
+   "2023-01"
+  ],
+  [
+   "Dola?a",
+   "Croatia",
+   "\u017dumberak",
+   1262.0,
+   "2023-01"
+  ],
+  [
+   "Ponor Kolinasi",
+   "Croatia",
+   "Istra",
+   1278.0,
+   "2023-01"
+  ],
+  [
+   "Hajdova hi\u017ea",
+   "Croatia",
+   "Gorski Kotar",
+   1188.0,
+   "2023-01"
+  ],
+  [
+   "\u0160piljski sustav Gospodska \u0161pilja - Vrilo Cetine (Glava\u0161)",
+   "Croatia",
+   "Cetinska krajina",
+   4982.0,
+   "2023-01"
+  ],
+  [
+   "Ponor pod Kremenom",
+   "Croatia",
+   "Slunj",
+   1099.0,
+   "2023-01"
+  ],
+  [
+   "\u0160pilja ?ude",
+   "Croatia",
+   "Dalmacija",
+   1101.0,
+   "2023-01"
+  ],
+  [
+   "Izvor Zagorske Mre\u017enice",
+   "Croatia",
+   "Ogulinsko - Pla\u0161?anska zavala",
+   1147.0,
+   "2023-01"
+  ],
+  [
+   "Ponor Pepelarica",
+   "Croatia",
+   "Srednji Velebit",
+   1167.0,
+   "2023-01"
+  ],
+  [
+   "Ponor Vele vode",
+   "Croatia",
+   "Gorski Kotar",
+   1495.0,
+   "2023-01"
+  ],
+  [
+   "Bezdanja?a pod Vatinovcem (Horvatova \u0161pilja)",
+   "Croatia",
+   "Lika",
+   1176.0,
+   "2023-01"
+  ],
+  [
+   "Donja Cerova?ka \u0161pilja",
+   "Croatia",
+   "Lika",
+   4207.0,
+   "2023-01"
+  ],
+  [
+   "Gornja Cerova?ka spilja",
+   "Croatia",
+   "Lika",
+   4035.0,
+   "2023-01"
+  ],
+  [
+   "Kaverna na staciona\u017ei 1+637 Vodena",
+   "Croatia",
+   "Dalmacija",
+   1177.0,
+   "2023-01"
+  ],
+  [
+   "Lokvarka",
+   "Croatia",
+   "Gorski Kotar",
+   1179.0,
+   "2023-01"
+  ],
+  [
+   "Flanjkova \u0161pilja",
+   "Croatia",
+   "Kordun",
+   1488.0,
+   "2023-01"
+  ],
+  [
+   "Velka Vrulja",
+   "Croatia",
+   "Dalmacija",
+   1554.0,
+   "2023-01"
+  ],
+  [
+   "Sustav Ponorac - Jovina pe?ina",
+   "Croatia",
+   "Kordun",
+   2834.0,
+   "2023-01"
+  ],
+  [
+   "Markov ponor",
+   "Croatia",
+   "Lika",
+   2240.0,
+   "2023-01"
+  ],
+  [
+   "Izvor Gojak",
+   "Croatia",
+   "Kordun",
+   2312.0,
+   "2023-01"
+  ],
+  [
+   "Du\u0161a",
+   "Croatia",
+   "Ju\u017eni Velebit",
+   2781.0,
+   "2023-01"
+  ],
+  [
+   "Provala",
+   "Croatia",
+   "\u017dumberak",
+   2161.0,
+   "2023-01"
+  ],
+  [
+   "Miljacka I i V",
+   "Croatia",
+   "Dalmacija",
+   2456.0,
+   "2023-01"
+  ],
+  [
+   "Lubu\u0161ka jama",
+   "Croatia",
+   "Srednji Velebit",
+   2395.0,
+   "2023-01"
+  ],
+  [
+   "Klementina I",
+   "Croatia",
+   "Srednji Velebit",
+   2403.0,
+   "2023-01"
+  ],
+  [
+   "\u0160pilja za Groma?kom vlakom",
+   "Croatia",
+   "Dalmacija",
+   2439.0,
+   "2023-01"
+  ],
+  [
+   "Golubnja?a u Grulovi?ima",
+   "Croatia",
+   "Dalmacija",
+   2189.0,
+   "2023-01"
+  ],
+  [
+   "Ponor Vinicio Potleca",
+   "Croatia",
+   "Istra",
+   1708.0,
+   "2023-01"
+  ],
+  [
+   "\u0160pilja Bedara",
+   "Croatia",
+   "\u017dumberak",
+   1593.0,
+   "2023-01"
+  ],
+  [
+   "Dragi?a \u0161pilja II",
+   "Croatia",
+   "Cetinska krajina",
+   1625.0,
+   "2023-01"
+  ],
+  [
+   "Babina jama",
+   "Croatia",
+   "Lika",
+   1672.0,
+   "2023-01"
+  ],
+  [
+   "Punar u Luci",
+   "Croatia",
+   "Lika",
+   1695.0,
+   "2023-01"
+  ],
+  [
+   "Kusa II",
+   "Croatia",
+   "Ju\u017eni Velebit",
+   3010.0,
+   "2023-01"
+  ],
+  [
+   "Jamski sustav A-1 - Vilimova jama (A-2)",
+   "Croatia",
+   "Dalmacija",
+   1732.0,
+   "2023-01"
+  ],
+  [
+   "Mandelaja",
+   "Croatia",
+   "Ogulinsko - Pla\u0161?anska zavala",
+   2835.0,
+   "2023-01"
+  ],
+  [
+   "Ponor Su\u0161ik",
+   "Croatia",
+   "Lika",
+   1780.0,
+   "2023-01"
+  ],
+  [
+   "Izvor Li?anke (Veliko vrelo)",
+   "Croatia",
+   "Gorski Kotar",
+   1816.0,
+   "2023-01"
+  ],
+  [
+   "Adios",
+   "Croatia",
+   "Kordun",
+   1969.0,
+   "2023-01"
+  ],
+  [
+   "Kaverna u tunelu Plat",
+   "Croatia",
+   "Dalmacija",
+   1985.0,
+   "2023-01"
+  ],
+  [
+   "Jama na Javoru",
+   "Croatia",
+   "Ju\u017eni Velebit",
+   2060.0,
+   "2023-01"
+  ],
+  [
+   "Ponor Bregi",
+   "Croatia",
+   "Istra",
+   2110.0,
+   "2023-01"
+  ],
+  [
+   "Piskovica",
+   "Croatia",
+   "Istra",
+   1036.0,
+   "2023-01"
+  ],
+  [
+   "Mo?iljska \u0161pilja",
+   "Croatia",
+   "Dalmacija",
+   1038.0,
+   "2023-01"
+  ],
+  [
+   "Kojina jama",
+   "Croatia",
+   "Kordun",
+   1070.0,
+   "2023-01"
+  ],
+  [
+   "Sustav Kicljeve jame",
+   "Croatia",
+   "Gorski kotar",
+   1075.0,
+   "2023-01"
+  ],
+  [
+   "Majerovo Vrilo",
+   "Croatia",
+   "Mala Kapela",
+   1020.0,
+   "2023-01"
+  ],
+  [
+   "Rokina bezdana",
+   "Croatia",
+   "Lika",
+   1016.0,
+   "2023-01"
+  ],
+  [
+   "Gua Kelam 2",
+   "Malaysia",
+   "Perlis",
+   3748.0,
+   "2023-01"
+  ],
+  [
+   "Jama u Birbovoj dragi",
+   "Croatia",
+   "Istra",
+   1001.0,
+   "2023-01"
+  ],
+  [
+   "Atila",
+   "Croatia",
+   "Srednji Velebit",
+   2410.0,
+   "2023-01"
+  ],
+  [
+   "Jelar ponor",
+   "Croatia",
+   "Lika",
+   1094.0,
+   "2023-01"
+  ],
+  [
+   "Kotlu\u0161a",
+   "Croatia",
+   "Cetinska krajina",
+   5436.0,
+   "2023-01"
+  ],
+  [
+   "Veternica",
+   "Croatia",
+   "Medvednica",
+   5996.0,
+   "2023-01"
+  ],
+  [
+   "Tamnica",
+   "Croatia",
+   "Kordun",
+   1093.0,
+   "2023-01"
+  ],
+  [
+   "\u0160pilja u kamenolomu Debelja?a",
+   "Croatia",
+   "Lika",
+   1082.0,
+   "2023-01"
+  ],
+  [
+   "Sirena",
+   "Croatia",
+   "Sjeverni Velebit",
+   1075.0,
+   "2023-01"
+  ],
+  [
+   "Magura Cave",
+   "Bulgaria",
+   "Vidin",
+   2500.0,
+   "2022-08"
+  ],
+  [
+   "Gua Baba / Lop Po Sang",
+   "Malaysia",
+   "Perlis",
+   2900.0,
+   "2022-08"
+  ],
+  [
+   "Tunnel de Sanga",
+   "Mali",
+   "Sanga",
+   100.0,
+   "2022-08"
+  ],
+  [
+   "Sustav Zracak nade II - Kaverna u tunelu Ucka",
+   "Croatia",
+   "Ucka",
+   6596.0,
+   "2022-08"
+  ],
+  [
+   "Raychova Dupka",
+   "Bulgaria",
+   "Lovech",
+   3333.0,
+   "2022-08"
+  ],
+  [
+   "Callao Cave",
+   "Philippines",
+   "Luzon Island",
+   9000.0,
+   "2022-08"
+  ],
+  [
+   "Devet\u00e0shka Cave (Devet\u00e0shka peshter\u00e0 )",
+   "Bulgaria",
+   "",
+   2442.0,
+   "2022-08"
+  ],
+  [
+   "Grotta-Tunnel sopra Kokonu Cave (Siliceous Sandstone)",
+   "Mali",
+   "Banani/Bongo",
+   65.0,
+   "2022-08"
+  ],
+  [
+   "Namun Spring Cave",
+   "Myanmar",
+   "Sothern Shan",
+   2628.0,
+   "2022-08"
+  ],
+  [
+   "Gargantua",
+   "Canada",
+   "AB/BC",
+   6001.0,
+   "2022-08"
+  ],
+  [
+   "Ursa Major",
+   "Canada",
+   "BC",
+   8088.0,
+   "2022-08"
+  ],
+  [
+   "Spiljski sustav Tounjcica",
+   "Croatia",
+   "Krpel",
+   9104.0,
+   "2022-08"
+  ],
+  [
+   "Thanksgiving Cave",
+   "Canada",
+   "BC",
+   8386.0,
+   "2022-08"
+  ],
+  [
+   "Jama Kod Raspora",
+   "Croatia",
+   "Raspor",
+   7252.0,
+   "2022-08"
+  ],
+  [
+   "Sustav Jopiceva spilja - Bent",
+   "Croatia",
+   "Brebornica",
+   6710.0,
+   "2022-08"
+  ],
+  [
+   "Yae Htwet Kyote Khine Gu (Spring Stone Cave)",
+   "Myanmar",
+   "Shan",
+   1917.0,
+   "2022-08"
+  ],
+  [
+   "Mondowa Huh",
+   "Myanmar",
+   "Shan",
+   1770.0,
+   "2022-08"
+  ],
+  [
+   "Arnhem Cave",
+   "Namibia",
+   "Gobabis",
+   4494.0,
+   "2022-08"
+  ],
+  [
+   "Grotte Porc-\u00c9pic",
+   "Mauritania",
+   "Hodh el Gharbi",
+   72.0,
+   "2022-08"
+  ],
+  [
+   "Megamania Cave",
+   "New Zealand",
+   "South Island",
+   15007.0,
+   "2022-08"
+  ],
+  [
+   "Yagodina Cave (Iimam's hole)",
+   "Bulgaria",
+   "Borino",
+   8501.0,
+   "2022-08"
+  ],
+  [
+   "R\u00e8seau de Frenes",
+   "Belgium",
+   "Namur",
+   3837.0,
+   "2022-08"
+  ],
+  [
+   "Grotte de Remouchamps (Touristque)",
+   "Belgium",
+   "Liege",
+   3883.0,
+   "2022-08"
+  ],
+  [
+   "Trou d'Haquin",
+   "Belgium",
+   "Namur",
+   4321.0,
+   "2022-08"
+  ],
+  [
+   "R\u00e8seau de Waerimont",
+   "Belgium",
+   "Namur",
+   4400.0,
+   "2022-08"
+  ],
+  [
+   "Grotte de Hotton (Touristique)",
+   "Belgium",
+   "Lux",
+   4450.0,
+   "2022-08"
+  ],
+  [
+   "Syst\u00e8me Chawresse-Veronika",
+   "Belgium",
+   "Liege",
+   5654.0,
+   "2022-08"
+  ],
+  [
+   "Souffleur de Beauregard",
+   "Belgium",
+   "Liege",
+   6134.0,
+   "2022-08"
+  ],
+  [
+   "Grote de Rochefort",
+   "Belgium",
+   "Namur",
+   6595.0,
+   "2022-08"
+  ],
+  [
+   "Ghar-e-Ghala",
+   "Iran",
+   "Kermanshah",
+   623.0,
+   "2022-08"
+  ],
+  [
+   "Holqa Bero",
+   "Ethiopia",
+   "West Harrar",
+   884.0,
+   "2022-08"
+  ],
+  [
+   "Bacho Kiro Cave",
+   "Bulgaria",
+   "",
+   3600.0,
+   "2022-08"
+  ],
+  [
+   "Odloman System",
+   "Philippines",
+   "Negros Island",
+   8870.0,
+   "2022-08"
+  ],
+  [
+   "The dark hole",
+   "Bulgaria",
+   "Vrachanski",
+   8000.0,
+   "2022-08"
+  ],
+  [
+   "Odessa - Tumbali System",
+   "Philippines",
+   "Luzon Island",
+   7650.0,
+   "2022-08"
+  ],
+  [
+   "Aynage Cave",
+   "Ethiopia",
+   "West Harrar",
+   3308.0,
+   "2022-08"
+  ],
+  [
+   "Grotte du Nou Bleu",
+   "Belgium",
+   "Liege",
+   3723.0,
+   "2022-08"
+  ],
+  [
+   "Barrack Zourie Cave",
+   "USA",
+   "New York",
+   5182.09,
+   "2022-07"
+  ],
+  [
+   "Sistema sima GESM - sima de la Luna",
+   "Spain",
+   "Malaga",
+   17940.0,
+   "2022-03"
+  ],
+  [
+   "Gouffre du Grand Cor",
+   "Switzerland",
+   "Fully",
+   4550.0,
+   "2022-03"
+  ],
+  [
+   "Fairy Cave",
+   "Taiwan",
+   "Keelung",
+   101.0,
+   "2022-03"
+  ],
+  [
+   "Hanging Roak Cave",
+   "Taiwan",
+   "Pintung",
+   82.0,
+   "2022-03"
+  ],
+  [
+   "Grouffre 4 Fous",
+   "Tunisia",
+   "Zaghouan",
+   350.0,
+   "2022-03"
+  ],
+  [
+   "A Furma (Granite)",
+   "Portugal",
+   "North Region",
+   353.0,
+   "2022-03"
+  ],
+  [
+   "Sima del Nevero",
+   "Spain",
+   "Malaga",
+   6655.0,
+   "2022-03"
+  ],
+  [
+   "Heart of Gould",
+   "USA",
+   "Tennessee",
+   8523.43,
+   "2022-01"
+  ],
+  [
+   "Jamski sustav Kita Gacesina - Drazenova puhaljka ?",
+   "Croatia",
+   "",
+   30914.0,
+   "2021-10"
+  ],
+  [
+   "A\u00efn Dab No.2",
+   "Tunisia",
+   "Siliana",
+   400.0,
+   "2021-10"
+  ],
+  [
+   "Kuna Kamtiar",
+   "Iraq",
+   "Sulaimania",
+   5060.0,
+   "2021-10"
+  ],
+  [
+   "rhar Tilist",
+   "Tunisia",
+   "Tamerza-Midist",
+   320.0,
+   "2021-10"
+  ],
+  [
+   "Istripura Cave, Pannala",
+   "Sri Lanka",
+   "Central",
+   600.0,
+   "2021-10"
+  ],
+  [
+   "Nimir Cave",
+   "Egypt",
+   "Eastern Desert",
+   36.0,
+   "2021-10"
+  ],
+  [
+   "Rice Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   14645.0,
+   "2021-10"
+  ],
+  [
+   "The Cataracts of Miramar",
+   "Costa Rica",
+   "Puntarenas",
+   541.32,
+   "2021-06"
+  ],
+  [
+   "Grallera de Pico Fenez (T.38)",
+   "Spain",
+   "Huesca",
+   0.0,
+   "2021-05"
+  ],
+  [
+   "Ermittia Bekoa",
+   "Spain",
+   "Guipuzkoa",
+   10000.0,
+   "2021-05"
+  ],
+  [
+   "Buddha's Hand Cave",
+   "Taiwan",
+   "Keelung",
+   251.0,
+   "2021-04"
+  ],
+  [
+   "Codzo River Cave",
+   "Mozambique",
+   "Sofrala",
+   940.0,
+   "2021-04"
+  ],
+  [
+   "Bible Spring Cave",
+   "USA",
+   "Tennessee",
+   1690.73,
+   "2021-02"
+  ],
+  [
+   "Pozo del Portillo (conglomerate)",
+   "Honduras",
+   "Olancho",
+   1400.0,
+   "2021-01"
+  ],
+  [
+   "Meimu Cave",
+   "China Tibet",
+   "Ngai",
+   4973.0,
+   "2020-12"
+  ],
+  [
+   "Gong bu Cave",
+   "China Tibet",
+   "Ngai",
+   4800.0,
+   "2020-12"
+  ],
+  [
+   "Dimen Cave",
+   "China Tibet",
+   "Ngai",
+   4788.0,
+   "2020-12"
+  ],
+  [
+   "Gubu Cave",
+   "China Tibet",
+   "Ngai",
+   4676.0,
+   "2020-12"
+  ],
+  [
+   "Gongbu ice Cave2",
+   "China Tibet",
+   "Ngai",
+   4650.0,
+   "2020-12"
+  ],
+  [
+   "Westdriefontein",
+   "South Africa",
+   "Western Transvaal",
+   5785.0,
+   "2020-11"
+  ],
+  [
+   "Sistema del Jou la Canal Parda - Canai\u00f2n de los Desvios",
+   "Spain",
+   "Asturias",
+   12119.0,
+   "2020-08"
+  ],
+  [
+   "Krizna jama",
+   "Slovenia",
+   "",
+   8273.0,
+   "2020-08"
+  ],
+  [
+   "Cueva de los Mariposas",
+   "Puerto Rico",
+   "Isla de Mona",
+   252.13,
+   "2020-04"
+  ],
+  [
+   "Langun-Gobingob Cave System",
+   "Philippines",
+   "Samar Island",
+   5000.0,
+   "2020-04"
+  ],
+  [
+   "Chip's Hole/Cals System (Pipeline)",
+   "USA",
+   "Florida",
+   10251.52,
+   "2020-03"
+  ],
+  [
+   "Sumidero del Embalsador",
+   "Spain",
+   "Cuenca",
+   10000.0,
+   "2020-01"
+  ],
+  [
+   "damous Ben Habib",
+   "Tunisia",
+   "B\u00e8ja",
+   335.0,
+   "2020-01"
+  ],
+  [
+   "Grallera del Tallon",
+   "Spain",
+   "Huesca",
+   0.0,
+   "2020-01"
+  ],
+  [
+   "Sorgente de Massah",
+   "Libya",
+   "Cyrenaical",
+   475.0,
+   "2019-11"
+  ],
+  [
+   "A\u00efn Debussia",
+   "Libya",
+   "Banghazi",
+   847.0,
+   "2019-11"
+  ],
+  [
+   "Petrole Nord",
+   "Libya",
+   "Cyrenaical",
+   400.0,
+   "2019-11"
+  ],
+  [
+   "Jewett III",
+   "USA",
+   "Tennessee",
+   4055.1,
+   "2019-09"
+  ],
+  [
+   "Taxia Dong",
+   "Taiwan",
+   "Koahiung",
+   231.0,
+   "2019-08"
+  ],
+  [
+   "Sahra",
+   "Iraq",
+   "Sulaimania",
+   1080.0,
+   "2019-07"
+  ],
+  [
+   "Fasaya",
+   "Iraq",
+   "Anbar",
+   1000.0,
+   "2019-07"
+  ],
+  [
+   "Cue4va de la Linea",
+   "Dominican Republic",
+   "Hato Mayor",
+   260.0,
+   "2019-04"
+  ],
+  [
+   "Godwin Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   5774.0,
+   "2019-01"
+  ],
+  [
+   "ThunderHole Cave",
+   "USA",
+   "New York",
+   3219.0,
+   "2018-10"
+  ],
+  [
+   "Skull Cave",
+   "USA",
+   "New York",
+   7419.08,
+   "2018-10"
+  ],
+  [
+   "Matinko Falls Cave #2",
+   "Solomon Islands",
+   "",
+   92.0,
+   "2018-10"
+  ],
+  [
+   "Tilkiler Sinkhole (Conglomerate)",
+   "Turkey",
+   "",
+   0.0,
+   "2017-09"
+  ],
+  [
+   "Omar Cav e",
+   "Egypt",
+   "Eastern Desert",
+   100.0,
+   "2017-07"
+  ],
+  [
+   "Ngalau Surat",
+   "Indonesia",
+   "Sumatra",
+   6524.0,
+   "2017-06"
+  ],
+  [
+   "Gua Semerep",
+   "Indonesia",
+   "Kalimantan Barat",
+   8000.0,
+   "2017-06"
+  ],
+  [
+   "Luweng Ombo",
+   "Indonesia",
+   "Java Tengah",
+   7000.0,
+   "2017-06"
+  ],
+  [
+   "Gua Kelumbak-Gua Keeabe-Gua Mungan System",
+   "Indonesia",
+   "Kalimantan",
+   6949.0,
+   "2017-06"
+  ],
+  [
+   "El Makhrum",
+   "Egypt",
+   "Western Desert",
+   30.0,
+   "2017-06"
+  ],
+  [
+   "Istvan-Lapai-Barlan",
+   "Hungary",
+   "",
+   8700.0,
+   "2017-06"
+  ],
+  [
+   "Beke-Barlang",
+   "Hungary",
+   "Borsod-Aba\u00faj-Zempl\u00e9n",
+   7183.0,
+   "2017-06"
+  ],
+  [
+   "Ferenc-Hegyi-Barlang",
+   "Hungary",
+   "",
+   7000.0,
+   "2017-06"
+  ],
+  [
+   "fom\u00e8 Tiouki nord (Dolerite)",
+   "Guinea",
+   "Gora Yamba",
+   680.0,
+   "2017-06"
+  ],
+  [
+   "Grotte de la Plantation (Schist)",
+   "Guinea",
+   "Soug\u00e8ta",
+   400.0,
+   "2017-06"
+  ],
+  [
+   "Grotte de Nianka",
+   "Guinea",
+   "Allya",
+   220.0,
+   "2017-06"
+  ],
+  [
+   "Grotte vde la Rivi\u00e8re Ibemb\u00e8",
+   "Gabon",
+   "Lastoursville",
+   641.0,
+   "2017-06"
+  ],
+  [
+   "Grotte de Lebamba",
+   "Gabon",
+   "Lebamba",
+   700.0,
+   "2017-06"
+  ],
+  [
+   "Gua Tanettye",
+   "Indonesia",
+   "Sulawesi Selatan",
+   9692.0,
+   "2017-06"
+  ],
+  [
+   "Gua Barat - Gua Purat",
+   "Indonesia",
+   "Java",
+   9600.0,
+   "2017-06"
+  ],
+  [
+   "Gua Batu Lubang",
+   "Indonesia",
+   "Moluccas",
+   8685.0,
+   "2017-06"
+  ],
+  [
+   "Cueva Caracas",
+   "Equatorial Guinea",
+   "Ebebiyin",
+   36.0,
+   "2017-06"
+  ],
+  [
+   "Cuevas de LA Entrada",
+   "Dominican Republic",
+   "Maria Trinidad Sancez",
+   420.0,
+   "2017-06"
+  ],
+  [
+   "Djara Cave",
+   "Egypt",
+   "Western Desert",
+   83.0,
+   "2017-06"
+  ],
+  [
+   "Qaqa Mach'ay",
+   "Peru",
+   "",
+   300.0,
+   "2017-06"
+  ],
+  [
+   "Pir Ghaib Gharr Gharra",
+   "Pakistan",
+   "Balochistan",
+   1275.0,
+   "2017-06"
+  ],
+  [
+   "La Cueva en el Cerro Punta",
+   "Panama",
+   "Chiriqui",
+   43.0,
+   "2017-06"
+  ],
+  [
+   "Harrsions Cave",
+   "Barbados",
+   "St.Thomas",
+   1050.0,
+   "2017-06"
+  ],
+  [
+   "Wadi Sannur Cave4",
+   "Egypt",
+   "Eastern Desert",
+   275.0,
+   "2017-06"
+  ],
+  [
+   "Grotte de Kom Zoll\u00e8",
+   "Central African Republic",
+   "",
+   50.0,
+   "2017-06"
+  ],
+  [
+   "rhar djebel Serdj",
+   "Tunisia",
+   "Kairouan",
+   4100.0,
+   "2017-06"
+  ],
+  [
+   "Jaskinia Mietusia",
+   "Poland",
+   "",
+   1135.0,
+   "2017-04"
+  ],
+  [
+   "Bianfu Dong (Bat Cave)",
+   "Taiwan",
+   "Hsinchu",
+   127.0,
+   "2016-12"
+  ],
+  [
+   "Dimba No,2",
+   "Mozambique",
+   "Sofrala",
+   866.0,
+   "2016-12"
+  ],
+  [
+   "ghar Karkar",
+   "Morocco",
+   "Safi",
+   2300.0,
+   "2016-12"
+  ],
+  [
+   "Hranicka Propast",
+   "Czech Rep.",
+   "",
+   0.0,
+   "2016-10"
+  ],
+  [
+   "Cueva Puyo",
+   "Peru",
+   "",
+   170.0,
+   "2016-10"
+  ],
+  [
+   "Popcorn Rift",
+   "Peru",
+   "",
+   45.0,
+   "2016-10"
+  ],
+  [
+   "Popcorn Cave",
+   "Peru",
+   "",
+   45.0,
+   "2016-10"
+  ],
+  [
+   "Breathlessness",
+   "Peru",
+   "",
+   44.0,
+   "2016-10"
+  ],
+  [
+   "Cueva Col",
+   "Peru",
+   "",
+   43.0,
+   "2016-10"
+  ],
+  [
+   "Engelken Cave",
+   "USA",
+   "Iowa",
+   152.4,
+   "2016-10"
+  ],
+  [
+   "Camps Gulf Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   12564.15,
+   "2016-10"
+  ],
+  [
+   "Lost Cove Cave (Buggytop) (Saltpeter)",
+   "USA",
+   "Tennessee",
+   3141.44,
+   "2016-10"
+  ],
+  [
+   "Dunbar Cave - Roy Woodard System (Saltpeter)",
+   "USA",
+   "Tennessee",
+   15852.04,
+   "2016-09"
+  ],
+  [
+   "Lower Delissea",
+   "USA",
+   "Hawaii",
+   3553.4,
+   "2016-09"
+  ],
+  [
+   "Bulmer Caverns ( Castle Keep - Gormenghast)",
+   "New Zealand",
+   "South Island",
+   74316.0,
+   "2016-09"
+  ],
+  [
+   "Temple of the Gods",
+   "Namibia",
+   "Otavi Bergland",
+   944.0,
+   "2016-09"
+  ],
+  [
+   "Torca Tejera",
+   "Spain",
+   "Asturias",
+   0.0,
+   "2016-09"
+  ],
+  [
+   "McFail's Cave",
+   "USA",
+   "New York",
+   11411.86,
+   "2016-08"
+  ],
+  [
+   "Illyuzia-Mezhonnogo-Snezhnaya",
+   "Georgia",
+   "Abkhazia",
+   24080.0,
+   "2016-08"
+  ],
+  [
+   "Grote de Ndongou",
+   "Gabon",
+   "Lebamba",
+   720.0,
+   "2016-08"
+  ],
+  [
+   "kef Friouato",
+   "Morocco",
+   "djabel Messaoud",
+   2640.0,
+   "2016-08"
+  ],
+  [
+   "Armageddon Cave",
+   "South Africa",
+   "Westonaria",
+   4023.0,
+   "2016-08"
+  ],
+  [
+   "Grotte Ngougourouma (Grotte de Kessipougou)",
+   "Gabon",
+   "Lastoursville",
+   1550.0,
+   "2016-08"
+  ],
+  [
+   "Bat Cave",
+   "South Africa",
+   "Western Transvaal",
+   4410.0,
+   "2016-08"
+  ],
+  [
+   "Chaos Cave",
+   "South Africa",
+   "Western Transvaal",
+   6030.0,
+   "2016-08"
+  ],
+  [
+   "Cango Cave",
+   "South Africa",
+   "Cape",
+   5275.0,
+   "2016-08"
+  ],
+  [
+   "Sterkfontein Cave / Lincoln-Fault-Cave System",
+   "South Africa",
+   "Western Transvaal",
+   5230.0,
+   "2016-08"
+  ],
+  [
+   "Thabazimbi Cave",
+   "South Africa",
+   "North West Trtansvaal",
+   4480.0,
+   "2016-08"
+  ],
+  [
+   "Gua Tempurung",
+   "Malaysia",
+   "Perak",
+   4800.0,
+   "2016-08"
+  ],
+  [
+   "Stefanova",
+   "Slovakia",
+   "Nizke Tatry",
+   17981.0,
+   "2016-07"
+  ],
+  [
+   "Gronligrotta",
+   "Norway",
+   "",
+   4100.0,
+   "2016-07"
+  ],
+  [
+   "Setergrotta",
+   "Norway",
+   "",
+   3400.0,
+   "2016-07"
+  ],
+  [
+   "Cueva de Porton",
+   "Panama",
+   "Chiriqui",
+   707.0,
+   "2016-07"
+  ],
+  [
+   "Vishevsky - Boylok (Boybuloq)",
+   "Uzbekistan",
+   "Uzbekistan",
+   25000.0,
+   "2016-07"
+  ],
+  [
+   "Hughes Cave (157) (Saltpeter)",
+   "USA",
+   "Alabama",
+   3355.48,
+   "2016-06"
+  ],
+  [
+   "Wilson's Cave (M.C.N.P.)",
+   "USA",
+   "Kentucky",
+   4115.09,
+   "2016-06"
+  ],
+  [
+   "Kyet Cave",
+   "Myanmar",
+   "Loikaw",
+   2194.0,
+   "2016-06"
+  ],
+  [
+   "Labyrinth (Estimate)",
+   "USA",
+   "New York",
+   4267.98,
+   "2016-06"
+  ],
+  [
+   "SCAG",
+   "USA",
+   "New York",
+   3048.1,
+   "2016-06"
+  ],
+  [
+   "Mystery (Surprize, Fallbrook) Cave",
+   "USA",
+   "New York",
+   3040.05,
+   "2016-06"
+  ],
+  [
+   "Greftsprekka",
+   "Norway",
+   "",
+   4784.0,
+   "2016-06"
+  ],
+  [
+   "Greftkjelen",
+   "Norway",
+   "",
+   6817.0,
+   "2016-06"
+  ],
+  [
+   "Ogba Ihunabo",
+   "Nigeria",
+   "Inyi-Enugu",
+   43.0,
+   "2016-06"
+  ],
+  [
+   "Dante",
+   "Namibia",
+   "Otavi Bergland",
+   826.0,
+   "2016-06"
+  ],
+  [
+   "Loves Blowing Cave",
+   "USA",
+   "Tennessee",
+   4572.15,
+   "2016-06"
+  ],
+  [
+   "Achere Cave",
+   "Ethiopia",
+   "West Harrar",
+   3830.0,
+   "2016-05"
+  ],
+  [
+   "Horseshoe Rift",
+   "USA",
+   "Tennessee",
+   1631.87,
+   "2016-01"
+  ],
+  [
+   "Gardner's Gut",
+   "New Zealand",
+   "South Island",
+   12197.0,
+   "2016-01"
+  ],
+  [
+   "Big Boy Canyons Cave",
+   "USA",
+   "Tennessee",
+   1828.21,
+   "2016-01"
+  ],
+  [
+   "Trudehullet",
+   "Norway",
+   "",
+   3704.0,
+   "2016-01"
+  ],
+  [
+   "Kach Gharra (Juniper Shaft Cave)",
+   "Pakistan",
+   "Balochistan",
+   0.0,
+   "2016-01"
+  ],
+  [
+   "Hang Cha Lo",
+   "Vietnam",
+   "Quang Binh",
+   4483.0,
+   "2016-01"
+  ],
+  [
+   "Khoang Cave",
+   "Vietnam",
+   "Hoa Binh",
+   5000.0,
+   "2016-01"
+  ],
+  [
+   "Hang Toi",
+   "Vietnam",
+   "Quang Binh",
+   5258.0,
+   "2016-01"
+  ],
+  [
+   "Nguom Sap",
+   "Vietnam",
+   "Cao Bang",
+   5379.0,
+   "2016-01"
+  ],
+  [
+   "Xanadu Cave System",
+   "USA",
+   "Tennessee",
+   38724.04,
+   "2015-02"
+  ],
+  [
+   "Amish Blowing Cave System (Saltpeter)",
+   "USA",
+   "Tennessee",
+   4058.77,
+   "2015-02"
+  ],
+  [
+   "Lockwood Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   4876.31,
+   "2015-02"
+  ],
+  [
+   "Warren Springs Cave",
+   "USA",
+   "Tennessee",
+   3141.44,
+   "2015-02"
+  ],
+  [
+   "Lost Creek Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   6633.72,
+   "2015-02"
+  ],
+  [
+   "Ogba Oche",
+   "Nigeria",
+   "Uwani Ono",
+   80.0,
+   "2015-02"
+  ],
+  [
+   "Buffalo Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   6654.64,
+   "2015-02"
+  ],
+  [
+   "Crownover Saltpeter Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   4345.23,
+   "2015-02"
+  ],
+  [
+   "Morgan Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   6418.06,
+   "2015-02"
+  ],
+  [
+   "King Cave (King Saltpeter Cave)",
+   "USA",
+   "Tennessee",
+   2206.41,
+   "2015-02"
+  ],
+  [
+   "Your Cave / Iron Cave",
+   "USA",
+   "Tennessee",
+   6887.99,
+   "2015-02"
+  ],
+  [
+   "Kletno Bear Cave",
+   "Poland",
+   "",
+   2000.0,
+   "2015-02"
+  ],
+  [
+   "Cueva del Miledon (Conglomerate)",
+   "Chile",
+   "",
+   0.0,
+   "2015-02"
+  ],
+  [
+   "Nunley Mtn.Cave System (Maria Angela Grotto)",
+   "USA",
+   "Tennessee",
+   24268.91,
+   "2015-02"
+  ],
+  [
+   "Espey Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   9699.52,
+   "2015-02"
+  ],
+  [
+   "Nangara-Komba Shelter",
+   "Central African Republic",
+   "",
+   76.0,
+   "2014-07"
+  ],
+  [
+   "Istripura Cave, Welimada 2",
+   "Sri Lanka",
+   "Uva",
+   150.0,
+   "2013-07"
+  ],
+  [
+   "Istripura Cave, Kosgolla",
+   "Sri Lanka",
+   "Central",
+   120.0,
+   "2013-07"
+  ],
+  [
+   "Ravana Ellla Cave",
+   "Sri Lanka",
+   "Uva",
+   100.0,
+   "2013-07"
+  ],
+  [
+   "Periya Mandapam",
+   "Sri Lanka",
+   "Northen",
+   70.0,
+   "2013-07"
+  ],
+  [
+   "Tidal Well, Puttur",
+   "Sri Lanka",
+   "Northen",
+   58.0,
+   "2013-07"
+  ],
+  [
+   "Wavul Galge, Wellawaya",
+   "Sri Lanka",
+   "Uva",
+   215.0,
+   "2013-07"
+  ],
+  [
+   "Wel;lawaya Cave (Sarasin 1939)",
+   "Sri Lanka",
+   "Uva",
+   215.0,
+   "2013-07"
+  ],
+  [
+   "Grottes de la Lougoulou",
+   "Congo",
+   "",
+   100.0,
+   "2012-07"
+  ],
+  [
+   "Poha Caved",
+   "Solomon Islands",
+   "",
+   25.0,
+   "2012-07"
+  ],
+  [
+   "Tomlen Cave #1 (Womens Cave)",
+   "Solomon Islands",
+   "",
+   30.0,
+   "2012-07"
+  ],
+  [
+   "Grottes de Malala I-II",
+   "Congo",
+   "",
+   350.0,
+   "2012-07"
+  ],
+  [
+   "Hayla Cave",
+   "Somalia",
+   "Golis Mou ntans",
+   800.0,
+   "2012-07"
+  ],
+  [
+   "Showli Berdi",
+   "Somalia",
+   "Gedo",
+   675.0,
+   "2012-07"
+  ],
+  [
+   "Mugdile",
+   "Somalia",
+   "Gedo",
+   200.0,
+   "2012-07"
+  ],
+  [
+   "Resurgence de la Mboumba",
+   "Congo",
+   "Madingou",
+   215.0,
+   "2012-07"
+  ],
+  [
+   "G\u00fcvercin Deli?i",
+   "Turkey",
+   "Antalya",
+   2302.0,
+   "2010-12"
+  ],
+  [
+   "Cirbin Ali",
+   "Turkey",
+   "Kocaeli",
+   2227.0,
+   "2010-12"
+  ],
+  [
+   "Dupnisa",
+   "Turkey",
+   "Kirklareli",
+   3150.0,
+   "2010-12"
+  ],
+  [
+   "Tinaztepe",
+   "Turkey",
+   "Konya",
+   2195.0,
+   "2010-12"
+  ],
+  [
+   "Tilkiler",
+   "Turkey",
+   "Antalya",
+   7036.0,
+   "2010-12"
+  ],
+  [
+   "K?z?lelma",
+   "Turkey",
+   "Denizli",
+   6630.0,
+   "2010-12"
+  ],
+  [
+   "G\u00f6kg\u00f6l",
+   "Turkey",
+   "Denizli",
+   3350.0,
+   "2010-12"
+  ],
+  [
+   "\u00c7ukurpinar",
+   "Turkey",
+   "Mersin",
+   3350.0,
+   "2010-12"
+  ],
+  [
+   "Yaylac?k \u2013 ?nilti Pazar?",
+   "Turkey",
+   "Antalya",
+   5929.0,
+   "2010-12"
+  ],
+  [
+   "K?z?lin",
+   "Turkey",
+   "Denizli",
+   2530.0,
+   "2010-12"
+  ],
+  [
+   "G\u00fcrleyik*",
+   "Turkey",
+   "Denizli",
+   2500.0,
+   "2010-12"
+  ],
+  [
+   "Yaz\u00f6ren",
+   "Turkey",
+   "Balikesir",
+   3564.0,
+   "2010-12"
+  ],
+  [
+   "Insuyu",
+   "Turkey",
+   "Denizli",
+   8350.0,
+   "2010-12"
+  ],
+  [
+   "Alt?nbe?ik",
+   "Turkey",
+   "Antalya",
+   4638.0,
+   "2010-12"
+  ],
+  [
+   "Susuz",
+   "Turkey",
+   "Konya",
+   2303.0,
+   "2010-12"
+  ],
+  [
+   "?kig\u00f6z",
+   "Turkey",
+   "Istambul",
+   4816.0,
+   "2010-12"
+  ],
+  [
+   "Ayvaini",
+   "Turkey",
+   "Bursa",
+   4866.0,
+   "2010-12"
+  ],
+  [
+   "Mencilis",
+   "Turkey",
+   "Denizli",
+   5250.0,
+   "2010-12"
+  ],
+  [
+   "Pinarg\u00f6z\u00fc",
+   "Turkey",
+   "Isparta",
+   8950.0,
+   "2010-12"
+  ],
+  [
+   "Sa\u00e7aya??",
+   "Turkey",
+   "Antalya",
+   2125.0,
+   "2010-12"
+  ],
+  [
+   "Kad?ini",
+   "Turkey",
+   "Antalya",
+   2676.0,
+   "2010-12"
+  ],
+  [
+   "Inkese",
+   "Turkey",
+   "Istambul",
+   2007.0,
+   "2010-12"
+  ],
+  [
+   "\u00c7okra?an",
+   "Turkey",
+   "U?ak",
+   2050.0,
+   "2010-12"
+  ],
+  [
+   "Grotte de Pitashi",
+   "Dem.Rep. Congo",
+   "Kamina",
+   2000.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Ngimba Dimba",
+   "Dem.Rep. Congo",
+   "Mbanza Nrungu",
+   1600.0,
+   "2009-07"
+  ],
+  [
+   "Kateng Boko (Formed in Laterite)",
+   "Burkina Faso",
+   "Oubitrenga",
+   40.0,
+   "2009-07"
+  ],
+  [
+   "tadi Kieza",
+   "Dem.Rep. Congo",
+   "Mbanza Nrungu",
+   1300.0,
+   "2009-07"
+  ],
+  [
+   "Petite Grotte Ndemvo",
+   "Cameroon",
+   "Fongo Tongo",
+   172.0,
+   "2009-07"
+  ],
+  [
+   "Grotte Kaa",
+   "Cameroon",
+   "Bati\u00e8",
+   168.0,
+   "2009-07"
+  ],
+  [
+   "Resavska",
+   "Serbia",
+   "Eastern Serbia",
+   2850.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Kilubi",
+   "Dem.Rep. Congo",
+   "Katanga",
+   2000.0,
+   "2009-07"
+  ],
+  [
+   "Cerje Cave (Cerjanka)",
+   "Serbia",
+   "Southeast Serbia",
+   7149.0,
+   "2009-07"
+  ],
+  [
+   "Ryuga Cave (Ryugado Cave)",
+   "Japan",
+   "Kochi",
+   4000.0,
+   "2009-07"
+  ],
+  [
+   "Grotte Demvoh Femelle",
+   "Cameroon",
+   "West Cameron",
+   161.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Loung",
+   "Cameroon",
+   "West Cameron",
+   140.0,
+   "2009-07"
+  ],
+  [
+   "Gouffre de Mbilibeekon",
+   "Cameroon",
+   "Nko'\u00e8ty\u00e8",
+   220.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Mugobo",
+   "Burundi",
+   "east Burundi",
+   90.0,
+   "2009-07"
+  ],
+  [
+   "Grotte Kabambi",
+   "Dem.Rep. Congo",
+   "Mt.Hoyo",
+   1600.0,
+   "2009-07"
+  ],
+  [
+   "Grotte Demvoh M\u00e2le",
+   "Cameroon",
+   "Fongo Tongo",
+   290.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Kayovu",
+   "Burundi",
+   "south east Burundi",
+   39.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Nkolbisson - Pharmacie",
+   "Cameroon",
+   "Yaounde",
+   117.0,
+   "2009-07"
+  ],
+  [
+   "Emergence de Ziaka",
+   "Dem.Rep. Congo",
+   "Kwilu Ngongo",
+   1300.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Meya - Nzouari",
+   "Congo",
+   "",
+   1500.0,
+   "2009-07"
+  ],
+  [
+   "Perte de Mboumba",
+   "Congo",
+   "Madingou",
+   1200.0,
+   "2009-07"
+  ],
+  [
+   "Badze Cave",
+   "Zimbabwe",
+   "Hurongwe",
+   1037.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Bankoussou",
+   "Congo",
+   "Madingou",
+   500.0,
+   "2009-07"
+  ],
+  [
+   "Big End Chasm",
+   "Zimbabwe",
+   "",
+   390.0,
+   "2009-07"
+  ],
+  [
+   "Black Crystal Abyss",
+   "Zimbabwe",
+   "",
+   407.0,
+   "2009-07"
+  ],
+  [
+   "Bashungwe Cave",
+   "Zimbabwe",
+   "Hurongwe",
+   457.0,
+   "2009-07"
+  ],
+  [
+   "Chimsoro Cave",
+   "Zimbabwe",
+   "",
+   532.0,
+   "2009-07"
+  ],
+  [
+   "Highlands Cave",
+   "Zimbabwe",
+   "Chhinhoyi",
+   691.0,
+   "2009-07"
+  ],
+  [
+   "Magweto Caverns",
+   "Zimbabwe",
+   "Hurongwe",
+   698.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Lint\u00e8 no.1",
+   "Cameroon",
+   "Lint\u00e8",
+   100.0,
+   "2009-07"
+  ],
+  [
+   "kef el Kaous",
+   "Algeria",
+   "Honaine",
+   4160.0,
+   "2009-07"
+  ],
+  [
+   "a\u00efn Bir Tessaa El Kbira",
+   "Algeria",
+   "Cirque de Barbadjani",
+   2205.0,
+   "2009-07"
+  ],
+  [
+   "rhar Kabal",
+   "Algeria",
+   "diebel Sidi Blal",
+   2060.0,
+   "2009-07"
+  ],
+  [
+   "ghar Kef (downstream section)",
+   "Algeria",
+   "Dahredj",
+   2028.0,
+   "2009-07"
+  ],
+  [
+   "rhar Amalou",
+   "Algeria",
+   "Azerou es Srhir",
+   2000.0,
+   "2009-07"
+  ],
+  [
+   "rhar es Skhoun",
+   "Algeria",
+   "Azerou el K\u00e8bit",
+   1750.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de la guelta d'Arche\u00ef",
+   "Chad",
+   "Ennedi",
+   50.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Bicha (Schist)",
+   "Chad",
+   "Ennedi",
+   55.0,
+   "2009-07"
+  ],
+  [
+   "Gruta do Tchivinguiro",
+   "Angola",
+   "Huila",
+   1000.0,
+   "2009-07"
+  ],
+  [
+   "Touk\u00e8 fom\u00e8",
+   "Guinea",
+   "Seguaya",
+   300.0,
+   "2009-07"
+  ],
+  [
+   "Gruta do Rio N'Gunza (Grotte de Furna Grande)",
+   "Angola",
+   "Porto Amboim",
+   500.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de N'kila-N'tari",
+   "Congo",
+   "Madingou",
+   1500.0,
+   "2009-07"
+  ],
+  [
+   "Gruta do Mulolas",
+   "Angola",
+   "Humpata",
+   40.0,
+   "2009-07"
+  ],
+  [
+   "Gruta do Leba",
+   "Angola",
+   "Humpata",
+   30.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de l'Arche",
+   "Chad",
+   "Tibesti",
+   62.0,
+   "2009-07"
+  ],
+  [
+   "Chinhoyi Cave",
+   "Zimbabwe",
+   "Chhinhoyi",
+   887.0,
+   "2009-07"
+  ],
+  [
+   "Bone Cave",
+   "Botswana",
+   "NW Botswana",
+   460.0,
+   "2009-07"
+  ],
+  [
+   "Complexe d'Anjohy Tsivintsy",
+   "Madagascar",
+   "Bemaraha",
+   6207.0,
+   "2009-07"
+  ],
+  [
+   "Anjohi Tsilika",
+   "Madagascar",
+   "Bemaraha",
+   6581.0,
+   "2009-07"
+  ],
+  [
+   "Anjohimilaintety",
+   "Madagascar",
+   "Ambilobe",
+   9005.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Salanga",
+   "Dem.Rep. Congo",
+   "Gandajika",
+   2000.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Lint\u00e8 no.2",
+   "Cameroon",
+   "Lint\u00e8",
+   95.0,
+   "2009-07"
+  ],
+  [
+   "Grande Grotte de Thhysvile",
+   "Dem.Rep. Congo",
+   "Mbanza Nrungu",
+   2100.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Kiwakishi",
+   "Dem.Rep. Congo",
+   "Mitabwa",
+   2100.0,
+   "2009-07"
+  ],
+  [
+   "Grotte de Ngovo (Grotte de Langa)",
+   "Dem.Rep. Congo",
+   "Mbanza Nrungu",
+   5860.0,
+   "2009-07"
+  ],
+  [
+   "Rangkul'saja (Syjkyrduu)",
+   "Tajikistan",
+   "",
+   268.0,
+   "2009-07"
+  ],
+  [
+   "Membo Cave",
+   "Zambia",
+   "Membo Hill",
+   730.0,
+   "2009-07"
+  ],
+  [
+   "!Wa Doum",
+   "Botswana",
+   "NW Botswana",
+   850.0,
+   "2009-07"
+  ],
+  [
+   "Nandembo Cave System",
+   "Tanzania",
+   "Kilwa",
+   7510.0,
+   "2009-07"
+  ],
+  [
+   "Mpatawa Cave",
+   "Tanzania",
+   "Kilwa",
+   1160.0,
+   "2009-07"
+  ],
+  [
+   "Drotsky's Cave",
+   "Botswana",
+   "Ngamiland",
+   1200.0,
+   "2009-07"
+  ],
+  [
+   "Blue Cave",
+   "Botswana",
+   "NW Botswana",
+   1800.0,
+   "2009-07"
+  ],
+  [
+   "Amboni Cave 1 & 2 System",
+   "Tanzania",
+   "Tanga",
+   1105.0,
+   "2009-07"
+  ],
+  [
+   "Mampombo Cave",
+   "Tanzania",
+   "Kilwa",
+   1250.0,
+   "2009-07"
+  ],
+  [
+   "Namaingo Wet Cave",
+   "Tanzania",
+   "Kilwa",
+   2390.0,
+   "2009-07"
+  ],
+  [
+   "Mwinyigogo Cave",
+   "Tanzania",
+   "Tanga",
+   2640.0,
+   "2009-07"
+  ],
+  [
+   "Hang Co Ban",
+   "Vietnam",
+   "Son La",
+   8500.0,
+   "2008-07"
+  ],
+  [
+   "Roung Prasat",
+   "Cambodia",
+   "Kampot",
+   906.0,
+   "2008-07"
+  ],
+  [
+   "Boca Complex",
+   "Mozambique",
+   "Sofrala",
+   695.0,
+   "2008-07"
+  ],
+  [
+   "Muchaikaime No.5",
+   "Mozambique",
+   "Sofrala",
+   667.0,
+   "2008-07"
+  ],
+  [
+   "Cueva de la Arana",
+   "Venezuela",
+   "Bolivar",
+   3500.0,
+   "2008-07"
+  ],
+  [
+   "Western Codzo Cave",
+   "Mozambique",
+   "Sofrala",
+   612.0,
+   "2008-07"
+  ],
+  [
+   "Ninga Miriango",
+   "Mozambique",
+   "Sofrala",
+   610.0,
+   "2008-07"
+  ],
+  [
+   "Dombo No.1",
+   "Mozambique",
+   "Sofrala",
+   253.0,
+   "2008-07"
+  ],
+  [
+   "Kyauk Khaung",
+   "Myanmar",
+   "Sothern Shan",
+   4813.0,
+   "2008-07"
+  ],
+  [
+   "La Ang Phnom Prampi",
+   "Cambodia",
+   "Battambang",
+   783.0,
+   "2008-07"
+  ],
+  [
+   "Roung Kbal Khla",
+   "Cambodia",
+   "Kampot",
+   763.0,
+   "2008-07"
+  ],
+  [
+   "Roung Preah Nipean",
+   "Cambodia",
+   "Kampot",
+   746.0,
+   "2008-07"
+  ],
+  [
+   "Roung Bat Khteas",
+   "Cambodia",
+   "Kampot",
+   978.0,
+   "2008-07"
+  ],
+  [
+   "Bo Tao Dong",
+   "Taiwan",
+   "Koahiung",
+   95.0,
+   "2008-07"
+  ],
+  [
+   "Moon Cave",
+   "Taiwan",
+   "Hualien",
+   99.0,
+   "2008-07"
+  ],
+  [
+   "Shinu Dong",
+   "Taiwan",
+   "Koahiung",
+   69.0,
+   "2008-07"
+  ],
+  [
+   "Hanh Phong Nha",
+   "Vietnam",
+   "Quang Binh",
+   8821.0,
+   "2008-07"
+  ],
+  [
+   "Roung Dei Ho - Roung Thom Ken",
+   "Cambodia",
+   "Kampot",
+   1806.0,
+   "2008-07"
+  ],
+  [
+   "Phoe Inn Gu",
+   "Myanmar",
+   "Shan",
+   1210.0,
+   "2006-07"
+  ],
+  [
+   "Nur Mohaned",
+   "Ethiopia",
+   "Goro",
+   2500.0,
+   "1999-10"
+  ],
+  [
+   "Grotte de Nguedi Eduma",
+   "Gabon",
+   "Lebamba",
+   830.0,
+   "1999-10"
+  ],
+  [
+   "Ghaub Cave",
+   "Namibia",
+   "Otavi Bergland",
+   2708.0,
+   "1999-10"
+  ],
+  [
+   "Sauta (Blowing Wind) Cave (50) (Saltpeter)",
+   "USA",
+   "Alabama",
+   4509.38,
+   "1999-06"
+  ],
+  [
+   "Pofadder Cave",
+   "Namibia",
+   "Otavi Bergland",
+   2812.0,
+   "1999-04"
+  ],
+  [
+   "Grotte de Bongol;o",
+   "Gabon",
+   "Lebamba",
+   1150.0,
+   "1999-04"
+  ],
+  [
+   "Grotte de Lipopa (Grotte Ndoubou)(Grotte de Lastoursville)",
+   "Gabon",
+   "Lastoursville",
+   1352.0,
+   "1999-04"
+  ],
+  [
+   "Grotte de Pahou No.1",
+   "Gabon",
+   "Lastoursville",
+   1153.0,
+   "1999-04"
+  ],
+  [
+   "Sequoyah Cave (333) (Saltpeter)",
+   "USA",
+   "Alabama",
+   2079.27,
+   "1998-01"
+  ],
+  [
+   "Lookout Mountain Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   3992.78,
+   "1996-01"
+  ],
+  [
+   "Jaco Spring Cave",
+   "USA",
+   "Tennessee",
+   1615.78,
+   "1996-01"
+  ],
+  [
+   "Hubbards Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   3999.22,
+   "1996-01"
+  ],
+  [
+   "(Philpotts) Pumphouse Cave",
+   "USA",
+   "Tennessee",
+   2732.67,
+   "1996-01"
+  ],
+  [
+   "Bob Williams Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   3352.26,
+   "1992-09"
+  ],
+  [
+   "Chadwells Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   3273.41,
+   "1992-09"
+  ],
+  [
+   "Thanksgiving Horror",
+   "USA",
+   "Tennessee",
+   1676.94,
+   "1992-09"
+  ],
+  [
+   "Kings Saltpeter Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   4132.8,
+   "1992-09"
+  ],
+  [
+   "Indian Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   4152.11,
+   "1992-05"
+  ],
+  [
+   "Cumberland Caverns (Saltpeter)",
+   "USA",
+   "Tennessee",
+   44443.64,
+   "1992-03"
+  ],
+  [
+   "Wet Cave / Above (Well) Wet Cave",
+   "USA",
+   "Tennessee",
+   2275.61,
+   "1990-06"
+  ],
+  [
+   "Stratenska jaskyna - Psie diery ??",
+   "Slovakia",
+   "Spissko-gemersky",
+   23670.0,
+   "1988-10"
+  ],
+  [
+   "Jaskyna Mrtvych netopierov ??",
+   "Slovakia",
+   "Nizke Tatry",
+   21042.0,
+   "1988-10"
+  ],
+  [
+   "Potpece Cave (Potpecka pecina)",
+   "Serbia",
+   "",
+   1000.0,
+   "1988-10"
+  ],
+  [
+   "Tallucah Cave (47) (Saltpeter)",
+   "USA",
+   "Alabama",
+   4193.95,
+   "1987-08"
+  ],
+  [
+   "Secret - Bensons Cave",
+   "USA",
+   "New York",
+   1828.21,
+   "1987-04"
+  ],
+  [
+   "Mountain Eye Cave System (Saltpeter)",
+   "USA",
+   "Tennessee",
+   25084.84,
+   "1987-03"
+  ],
+  [
+   "Flat Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   1828.21,
+   "1986-09"
+  ],
+  [
+   "Oaks Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   1828.21,
+   "1986-09"
+  ],
+  [
+   "Snail Shell Cave System",
+   "USA",
+   "Tennessee",
+   15974.35,
+   "1986-07"
+  ],
+  [
+   "Zarathustra Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   11313.69,
+   "1986-07"
+  ],
+  [
+   "Hardins - Junkyard Cave System",
+   "USA",
+   "Tennessee",
+   4700.89,
+   "1986-07"
+  ],
+  [
+   "Carroll Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   1657.62,
+   "1986-07"
+  ],
+  [
+   "Custer Hollow Cave",
+   "USA",
+   "Tennessee",
+   5577.99,
+   "1986-07"
+  ],
+  [
+   "Johnsons Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   4863.44,
+   "1986-07"
+  ],
+  [
+   "Stamp's Cave",
+   "USA",
+   "Tennessee",
+   7620.24,
+   "1986-07"
+  ],
+  [
+   "Campbell Saltpetre Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   4572.15,
+   "1986-07"
+  ],
+  [
+   "Nickajack Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   2407.58,
+   "1986-07"
+  ],
+  [
+   "Guess (Creek) Cave (594) (Saltpeter)",
+   "USA",
+   "Alabama",
+   9553.07,
+   "1985-03"
+  ],
+  [
+   "Big Bone Cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   15493.15,
+   "1984-06"
+  ],
+  [
+   "Lost Sea (Craighead Caverns) (Saltpeter)",
+   "USA",
+   "Tennessee",
+   2294.92,
+   "1983-03"
+  ],
+  [
+   "Owen Spring Cave (Sequatchie)",
+   "USA",
+   "Tennessee",
+   2019.73,
+   "1983-03"
+  ],
+  [
+   "Abbott Saltpeter cave (Saltpeter)",
+   "USA",
+   "Tennessee",
+   2919.35,
+   "1983-03"
+  ],
+  [
+   "Cave Cove Spring Cave",
+   "USA",
+   "Tennessee",
+   2010.07,
+   "1983-03"
+  ],
+  [
+   "Wolf Cave (192) (Saltpeter)",
+   "USA",
+   "Alabama",
+   2779.34,
+   "1980-04"
+  ],
+  [
+   "Keeton Cave (446) (Saltpeter)",
+   "USA",
+   "Alabama",
+   5040.47,
+   "1980-04"
+  ],
+  [
+   "Eudy Cave (107) (Saltpeter)",
+   "USA",
+   "Alabama",
+   2301.36,
+   "1980-04"
+  ],
+  [
+   "Mahendra gupha",
+   "Nepal",
+   "Gandaki",
+   275.0,
+   ""
+  ],
+  [
+   "Naos Cave",
+   "Namibia",
+   "Otavi Bergland",
+   917.0,
+   ""
+  ],
+  [
+   "Na Gar Gu (Dragon Cave)",
+   "Myanmar",
+   "Shan",
+   1654.0,
+   ""
+  ],
+  [
+   "Phruno River Cave",
+   "Myanmar",
+   "Loikaw",
+   4590.0,
+   ""
+  ],
+  [
+   "Twyfelfontein Wondergat",
+   "Namibia",
+   "Kaokoveld",
+   830.0,
+   ""
+  ],
+  [
+   "Markusgrotta",
+   "Norway",
+   "",
+   5004.0,
+   ""
+  ],
+  [
+   "Hopong Spring Cave",
+   "Myanmar",
+   "Shan",
+   1655.0,
+   ""
+  ],
+  [
+   "Nooitgedach\u00f5hle",
+   "Namibia",
+   "Karibib",
+   755.0,
+   ""
+  ],
+  [
+   "Jordbrugrotta",
+   "Norway",
+   "",
+   5091.0,
+   ""
+  ],
+  [
+   "Gyokusendo",
+   "Japan",
+   "Okinawa",
+   5000.0,
+   ""
+  ],
+  [
+   "Nosibh\u00f5hle",
+   "Namibia",
+   "Otavi Bergland",
+   689.0,
+   ""
+  ],
+  [
+   "Red River Cave",
+   "Myanmar",
+   "Kiayah",
+   4095.0,
+   ""
+  ],
+  [
+   "II G\u00e2uab AS",
+   "Namibia",
+   "Hakos Mountains",
+   695.0,
+   ""
+  ],
+  [
+   "Racer Cave",
+   "Malaysia",
+   "Sarawak",
+   5203.0,
+   ""
+  ],
+  [
+   "Qattine Azar",
+   "Lebanon",
+   "",
+   7500.0,
+   ""
+  ],
+  [
+   "Mgharet Jeita",
+   "Lebanon",
+   "",
+   10000.0,
+   ""
+  ],
+  [
+   "rhar Chara",
+   "Morocco",
+   "Agadir",
+   7650.0,
+   ""
+  ],
+  [
+   "a\u00efn Melghfi",
+   "Morocco",
+   "Azilal",
+   2732.0,
+   ""
+  ],
+  [
+   "a\u00efn d'Anou de I'oued Farda",
+   "Morocco",
+   "Rif",
+   2854.0,
+   ""
+  ],
+  [
+   "ifri N'hamed N'Taou\u00efa",
+   "Morocco",
+   "Azilal",
+   3053.0,
+   ""
+  ],
+  [
+   "kef Aziza",
+   "Morocco",
+   "Tazzouguert",
+   3500.0,
+   ""
+  ],
+  [
+   "rhar Chiker",
+   "Morocco",
+   "Chara",
+   3865.0,
+   ""
+  ],
+  [
+   "Tragadro",
+   "Peru",
+   "",
+   122.0,
+   ""
+  ],
+  [
+   "Barton Creek Cave",
+   "Belize",
+   "Cayo",
+   3657.6,
+   ""
+  ],
+  [
+   "Puna Mach'ay",
+   "Peru",
+   "",
+   70.0,
+   ""
+  ],
+  [
+   "rhar Kriz",
+   "Tunisia",
+   "Khaled Nord",
+   1130.0,
+   ""
+  ],
+  [
+   "rhar A\u00efn et Tseb",
+   "Tunisia",
+   "Kairouan",
+   2700.0,
+   ""
+  ],
+  [
+   "Tham Chiang Dao",
+   "Thailand",
+   "Chiang Mai",
+   5170.0,
+   ""
+  ],
+  [
+   "Ngunde Cave",
+   "Tanzania",
+   "Kilwa",
+   681.0,
+   ""
+  ],
+  [
+   "Amboni Cave 8",
+   "Tanzania",
+   "Tanga",
+   755.0,
+   ""
+  ],
+  [
+   "10,000 Bais Cave",
+   "Taiwan",
+   "Pintung",
+   67.0,
+   ""
+  ],
+  [
+   "Wavulpane",
+   "Sri Lanka",
+   "Sabaragamuwa",
+   400.0,
+   ""
+  ],
+  [
+   "Istripura Cave, Welimada",
+   "Sri Lanka",
+   "Uva",
+   600.0,
+   ""
+  ],
+  [
+   "Grotte de Mbenaltembe",
+   "Gabon",
+   "Mb\u00e8l\u00e8naletemb\u00e8",
+   2380.0,
+   ""
+  ],
+  [
+   "Grotte Moungueke",
+   "Gabon",
+   "Lastoursville",
+   1591.0,
+   ""
+  ],
+  [
+   "Gamo Saada",
+   "Ethiopia",
+   "Bale",
+   489.0,
+   ""
+  ],
+  [
+   "Ganayati",
+   "Ethiopia",
+   "West Harrar",
+   520.0,
+   ""
+  ],
+  [
+   "Cxanon Fodder Cave",
+   "Bahamas",
+   "Long Island",
+   38.1,
+   ""
+  ],
+  [
+   "Caverna del Indio",
+   "Argentina",
+   "Rodeo san Juan",
+   668.0,
+   ""
+  ],
+  [
+   "Sistema Roraima Sur",
+   "Venezuela",
+   "",
+   16400.0,
+   ""
+  ],
+  [
+   "Hang Son Doong",
+   "Vietnam",
+   "Quang Binh",
+   7678.0,
+   ""
+  ],
+  [
+   "Nguom Ban San",
+   "Vietnam",
+   "Lang Son",
+   5416.0,
+   ""
+  ],
+  [
+   "Leopard's Hill Cave",
+   "Zambia",
+   "Leopard's Hill",
+   298.0,
+   ""
+  ],
+  [
+   "Kapongo Cave",
+   "Zambia",
+   "Kafue rive gorge",
+   245.0,
+   ""
+  ],
+  [
+   "Ambigua Cave",
+   "USA",
+   "Hawaii",
+   1763.8,
+   ""
+  ],
+  [
+   "Saturna 4",
+   "Peru",
+   "",
+   50.0,
+   ""
+  ],
+  [
+   "Crystal Cave",
+   "South Africa",
+   "Western Transvaal",
+   8025.0,
+   ""
+  ],
+  [
+   "Wonderfontein",
+   "South Africa",
+   "Carletonville",
+   9420.0,
+   ""
+  ],
+  [
+   "Kleines Labyrinth",
+   "Somalia",
+   "Las Anod",
+   190.0,
+   ""
+  ],
+  [
+   "Tomlen Cave #2 (Mens Cave)",
+   "Solomon Islands",
+   "",
+   60.0,
+   ""
+  ],
+  [
+   "Matinko Falls Cave #1",
+   "Solomon Islands",
+   "",
+   61.0,
+   ""
+  ],
+  [
+   "Stopica Cave",
+   "Serbia",
+   "",
+   1691.0,
+   ""
+  ],
+  [
+   "Deguric Cave",
+   "Serbia",
+   "",
+   2027.7,
+   ""
+  ],
+  [
+   "Sistema de los Chorros",
+   "Puerto Rico",
+   "San German",
+   815.0,
+   ""
+  ],
+  [
+   "Maybug",
+   "Philippines",
+   "Samar Island",
+   5754.0,
+   ""
+  ],
+  [
+   "Buralod-Ludi-Camparina System",
+   "Philippines",
+   "Samar Island",
+   6500.0,
+   ""
+  ],
+  [
+   "Wind hole in Muhlenberg",
+   "Germany",
+   "Ennepe-Ruhr-Kreis-",
+   8214.0,
+   ""
+  ],
+  [
+   "Klutert Cave",
+   "Germany",
+   "Ennepe-Ruhr-Kreis-",
+   5845.0,
+   ""
+  ],
+  [
+   "Hardt Cave System",
+   "Germany",
+   "Ennepe-Ruhr-Kreis-",
+   4037.0,
+   ""
+  ],
+  [
+   "Heilenbeck Cave",
+   "Germany",
+   "Ennepe-Ruhr-Kreis-",
+   3972.0,
+   ""
+  ],
+  [
+   "Volmehang-Martinslock System",
+   "Germany",
+   "Ennepe-Ruhr-Kreis-",
+   2666.0,
+   ""
+  ],
+  [
+   "fom\u00e8 Tiouki est (Dolerite)",
+   "Guinea",
+   "Gora Yamba",
+   200.0,
+   ""
+  ],
+  [
+   "Csodabogyos-Barlang",
+   "Hungary",
+   "",
+   6300.0,
+   ""
+  ],
+  [
+   "Molnar Janos-Barlang",
+   "Hungary",
+   "",
+   6000.0,
+   ""
+  ],
+  [
+   "Mackinnon\u2019s Cave",
+   "UK",
+   "Scotland",
+   35.0,
+   ""
+  ],
+  [
+   "Crystal Ice Erosional",
+   "USA",
+   "Washington",
+   506.25,
+   ""
+  ],
+  [
+   "Lake Cave",
+   "USA",
+   "Washington",
+   425.5,
+   ""
+  ],
+  [
+   "Christmas Canyon Annex",
+   "USA",
+   "Washington",
+   255.12,
+   ""
+  ],
+  [
+   "Holqa Oromo",
+   "Ethiopia",
+   "East Hjarrar",
+   1500.0,
+   "2002-01"
+  ],
+  [
+   "Rukiesa",
+   "Ethiopia",
+   "West Harrar",
+   1300.0,
+   "2002-01"
+  ],
+  [
+   "Ogba Odukwa",
+   "Nigeria",
+   "Amanswiodo",
+   40.0,
+   "1993-03"
+  ],
+  [
+   "Ogba Isiume",
+   "Nigeria",
+   "Ihube",
+   25.0,
+   "1993-03"
+  ],
+  [
+   "Amboni Cave 3A",
+   "Tanzania",
+   "Tanga",
+   620.0,
+   "1996-06"
+  ]
+ ],
+ "ambiguous": [],
+ "unknown_types": [],
+ "skipped_by_curation": [
+  "Trnuljcica",
+  "Trnuljcica",
+  "Sima de la Calabaza",
+  "Paka Sala"
+ ],
+ "older_than_existing_skipped": [
+  "Tanne de la Canicule ou SD 27",
+  "Tune des Renards",
+  "R\u00e8seau des Zorzi\u00e8res",
+  "Antre des Damnes",
+  "Reseau Paloume",
+  "Gouffre de",
+  "Couey Lotge",
+  "R\u00e8seau Trois Dents - Qu\u00e8be de Coiche",
+  "R\u00e8seau de Bovinant",
+  "Gouffre Georges",
+  "Gouffre de la Consolation",
+  "Gouffre des Moris vivants",
+  "Gouffre Romy",
+  "Gouffre de la Rasse",
+  "Scialet des Pullis",
+  "Gouffre de Gournier",
+  "Aven du CaladIre",
+  "R\u00e8seau de Balacha",
+  "R\u00e8seau de la Pointe de Sans Bet",
+  "Les cinq Scialets - Hachoir \u00e0 Viande",
+  "Scialet Zakapou\u00ebt",
+  "Gouffre du Mail",
+  "R\u00e8seau de la Pique",
+  "Tanne \u00ea Chaw alies la Grand Trou",
+  "R\u00e8seau Belle - Cassagnous",
+  "Gouffre du Rocher de Louctores",
+  "Gouffre du Papilion",
+  "Murley's Branch Spring",
+  "cueva de Dona Otilla",
+  "Systema Cueva del Agua",
+  "Cater Magara",
+  "Bukovinka",
+  "Systema Cueva Covadura",
+  "Sistema ECA",
+  "Abisso Lusa",
+  "Wimmelburger Schlotte",
+  "Pshashe-Setenay",
+  "Segeberger-Kalkhoehle",
+  "Popova",
+  "Cueva del Peral",
+  "Complejo GEP",
+  "Cueva del Tesoro",
+  "Cueva Fuente del Peral",
+  "Heimkehle",
+  "Numburghoehle",
+  "Schlotte at the Ottilaeschacht .",
+  "Sistema Barranco del Tesoro",
+  "Sistema B.1 - Magda - FA",
+  "Sistema Cano",
+  "Sistema de los Ruidos - Kas",
+  "Pothooks Cave",
+  "Cueva de los Apas",
+  "Ammonal'naja",
+  "Staubleichenhoehle",
+  "Sistema de les Bores del Borro",
+  "Els Sumidors (Tunel dels Sumidors) .",
+  "Walkup Cave",
+  "Arochnaja",
+  "Gun'kina-4",
+  "Dedova Jama",
+  "Conical Sink Cave",
+  "Cave-Al-Metras",
+  "Cueva del Yeso",
+  "Havard Cave",
+  "Abu an Niran No.1",
+  "Root Cellar Cave",
+  "a\u00efn wadi Fasat",
+  "McMoran Cave",
+  "Kladbische Illuziy",
+  "Besleneevskaja-1",
+  "Upper Hinton Creek Cave",
+  "Uchkuduk",
+  "Ash Creek Cave",
+  "Long Crawl Cave",
+  "Dead Bunny Hole",
+  "Walnut Cave",
+  "Collapse Cave",
+  "Creek Cave",
+  "Border Cave",
+  "Little Crystal Cave",
+  "Big Mouth Cave",
+  "Tilkiler Sinkhole",
+  "Cova de I'Espluga (Cova de la Font Major )",
+  "Fuente Grande",
+  "Botet de Casa Rei",
+  "Forat del Tosc\u00e0",
+  "Pozo del Portillo",
+  "Cova del Salnitre",
+  "Cova del Manel",
+  "Avenc de les Rovires",
+  "Cueva Resumidero del Pozo",
+  "Cueva del Miledon",
+  "Gruta das Torras",
+  "Sistema Akopan-Dal Cin-Maripak",
+  "Cueva Juliana",
+  "Sima Auyan Tepuy Noroeste",
+  "Cueva del Churron",
+  "Sima Aonda Superior (Quartzite)",
+  "Magnet Cave",
+  "Sima Aonda",
+  "Bat's / Giant / Climber's System",
+  "Sima Acopan 1",
+  "sima de la Liuvia de Sarisarinama (Sandstone)",
+  "Sistema de la Bora Fosca",
+  "Gruta do Lapao",
+  "Sima Menor",
+  "Ponorul Jitelor (Sandstone)",
+  "Tham Din Phieng",
+  "Tolly's Secret Cave-Buck's Hole",
+  "?",
+  "Forat Mico",
+  "Wolf Den Cave",
+  "Gobholo Cave",
+  "Millerton Lake Cave (Granite Boulder)",
+  "T\u00f6llsj\u00f6grottan",
+  "Lower Millerton Lake Cave (Granite Boulder)"
+ ],
+ "pits": {
+  "new": 8,
+  "changed": 8,
+  "pages": {
+   "usa-domes-and-climbs": 873,
+   "world-deep-pits": 50,
+   "world-deepest-freefall-pits": 7
+  }
+ }
+}

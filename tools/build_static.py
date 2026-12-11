@@ -46,6 +46,8 @@ def load(name):
 
 
 caves, pits, chambers = load('caves_data.json'), load('pits_data.json'), load('chambers_data.json')
+spel_doc = json.load(open(os.path.join(ROOT, 'speleothems_data.json'), encoding='utf-8'))
+SPEL = spel_doc['data']
 caves = [r for r in caves if r.get('status') != 'superseded']   # renamed/stale rows stay in the file but are never ranked
 meta = {}
 try:
@@ -138,6 +140,12 @@ add('world-chambers-volume', 'Largest Cave Chambers by Volume', 'The largest cav
 add('world-trunk-passages', 'Largest Trunk Passages', 'The largest cave trunk passages in the world.',
     ranked([r for r in chambers if r['data_type'] == 'Trunk'], 'volume_million_m3'), CH_COLS)
 
+SPEL_COLS = [('Feature', 0, lambda r, i: r['feature'], 'name'), ('Length', 0, lambda r, i: r['measure'], 'num primary'),
+             ('Location', 0, lambda r, i: r['location'], ''), ('Note', 0, lambda r, i: r['note'], '')]
+add('world-cave-formations', 'Longest Cave Formations (Speleothems)',
+    'The longest and tallest cave formations in the world: columns, stalagmites, stalactites, soda straws, gours, flowstone and gypsum. Compiled by Dave Bunnell.',
+    sorted(SPEL, key=lambda r: -r['meters']), SPEL_COLS)
+
 # per-state pages for USA longest + deepest
 states = sorted({r['state'] for r in usa(caves) if r['state']})
 STATE_PAGES = []
@@ -152,10 +160,10 @@ for st in states:
 
 NAV = [('world-longest', 'World longest'), ('world-deepest', 'World deepest'), ('usa-longest', 'USA longest'), ('usa-deepest', 'USA deepest'),
        ('world-pits', 'World pits'), ('usa-pits', 'USA pits'), ('world-chambers-area', 'Chambers (area)'),
-       ('world-chambers-volume', 'Chambers (volume)'), ('world-trunk-passages', 'Trunk passages')]
+       ('world-chambers-volume', 'Chambers (volume)'), ('world-trunk-passages', 'Trunk passages'), ('world-cave-formations', 'Formations')]
 HASH = {'world-longest': 'world/longest', 'world-deepest': 'world/deepest', 'usa-longest': 'usa/longest', 'usa-deepest': 'usa/deepest',
         'world-pits': 'world/pits', 'usa-pits': 'usa/pits', 'world-chambers-area': 'world/chambers', 'world-chambers-volume': 'world/volume',
-        'world-trunk-passages': 'world/passages'}
+        'world-trunk-passages': 'world/passages', 'world-cave-formations': 'world/speleothems'}
 
 
 # ---------------------------------------------------------------- modern pages
@@ -186,6 +194,7 @@ def page(L, p=1, pages=1):
     ld = json.dumps({"@context": "https://schema.org", "@type": "Dataset", "name": L['title'], "description": desc, "url": url,
                      "creator": {"@type": "Person", "name": "Bob Gulden"}, "dateModified": UPDATED,
                      "isBasedOn": "https://cave-exploring.com/index.php/long-and-deep-caves-of-the-world/"})
+    extra_credit = '<strong>Formations list compiled by Dave Bunnell</strong> (<a href="http://www.goodearthgraphics.com/virtcave/largest.htm">goodearthgraphics.com</a>). ' if sl == 'world-cave-formations' else ''
     pager = ''
     if pages > 1:
         links = ' '.join(f'<a class="btn{" primary" if q == p else ""}" href="{pname(sl, q)}">{(q - 1) * PER + 1}–{min(q * PER, len(allrows))}</a>' for q in range(1, pages + 1))
@@ -217,7 +226,7 @@ def page(L, p=1, pages=1):
 {table(L['cols'], L['rows'], start)}
 </div>
 {pager}</main>
-<footer class="site-footer"><div class="wrap"><p>Data: <a href="https://cave-exploring.com/index.php/long-and-deep-caves-of-the-world/">Long and Deep Caves of the World</a>, originally compiled by Bob Gulden for the Geology and Geography Section of the National Speleological Society and now maintained at cave-exploring.com. Cave locations are not published.</p>
+<footer class="site-footer"><div class="wrap"><p>{extra_credit}Data: <a href="https://cave-exploring.com/index.php/long-and-deep-caves-of-the-world/">Long and Deep Caves of the World</a>, originally compiled by Bob Gulden for the Geology and Geography Section of the National Speleological Society and now maintained at cave-exploring.com. Cave locations are not published.</p>
 <p class="muted"><a href="index.html">All lists</a> · <a href="../caverbob/index.html">Caverbob style</a> · The NSS name and logo are registered trademarks of the National Speleological Society.</p></div></footer>
 </body></html>
 '''

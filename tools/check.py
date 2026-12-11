@@ -15,7 +15,8 @@ def bad(msg):
 # 1. data files parse and have the fields the app needs
 need = {'caves_data.json': ['cave_name', 'country', 'state', 'county', 'length_meters', 'depth_meters', 'type', 'source', 'date'],
         'pits_data.json': ['Cave', 'Name', 'Meters', 'Country', 'State', 'County'],
-        'chambers_data.json': ['cave_name', 'country', 'data_type', 'area_m2', 'volume_million_m3']}
+        'chambers_data.json': ['cave_name', 'country', 'data_type', 'area_m2', 'volume_million_m3'],
+        'speleothems_data.json': ['feature', 'measure', 'meters', 'location']}
 data = {}
 for f, fields in need.items():
     try:

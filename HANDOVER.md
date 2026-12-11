@@ -9,9 +9,9 @@ For: the NSS `cavesdotorg` bot, and the humans who supervise it. Read this file 
 
 - **What it is:** a static website, with no server, database or login. It shows sortable, filterable rankings of the longest and deepest caves, deepest pits and dome climbs, largest chambers and trunk passages, worldwide and for the USA. It also has a plain-HTML copy of every list for search engines, and a "Caverbob style" version that imitates the old Excel pages.
 - **Where it lives:** GitHub repo `Greenman126/CaveList`, branch `main`, served by GitHub Pages at https://greenman126.github.io/CaveList/. The target address is https://long.caves.org/.
-- **Size today:** 4,071 ranked caves (4,087 records; 16 are hidden, see 5.3), 961 pits and climbs, 61 chamber and passage records. Data last refreshed 2026-12-11.
+- **Size today:** 4,135 ranked caves (4,151 records; 16 are hidden, see 5.3), 969 pits and climbs, 61 chamber and passage records, 13 cave-formation records. Data last refreshed 2026-12-11.
 - **How you change it:** edit data or code, run two commands (`python3 tools/build_static.py`, then `python3 tools/check.py`), open a pull request, merge, and Pages publishes in about 2 minutes.
-- **What is NOT finished:** about eight source lists have not been refreshed (5.1), the domain is not set up (4), nobody has confirmed with the owners of the data that the NSS may republish it (6.1), and there is no corrections contact on the site (4.3).
+- **What is NOT finished:** the domain is not set up (4), nobody has confirmed with the owners of the data that the NSS may republish it (6.1), there is no corrections contact on the site (4.3), and a few things in section 5 need a human's judgment.
 
 ---
 
@@ -25,6 +25,7 @@ long.caves, formerly CaveList, presents the "Long and Deep Caves of the World" l
 | World and USA deepest caves | same file, ranked by `depth_meters` | 2,689 with a depth |
 | Deepest pits and dome climbs | `pits_data.json` (world view shows pits of 250 m or more) | 961 |
 | Largest chambers (area), chambers (volume), trunk passages | `chambers_data.json`, split by `data_type` | 38 / 21 / 2 |
+| Longest cave formations (speleothems) | `speleothems_data.json`, compiled by Dave Bunnell (a different compiler from the rest) | 13 |
 
 The Caverbob pages show the same data in a different layout.
 
@@ -35,13 +36,13 @@ The Caverbob pages show the same data in a different layout.
 | Path | What it is |
 |---|---|
 | `index.html`, `app.js`, `style.css` | The interactive app. Views are URL hash routes such as `#/usa/deepest?state=Kentucky&type=lava`. All views are defined in the `VIEWS` object in `app.js`. |
-| `caves_data.json`, `pits_data.json`, `chambers_data.json`, `meta.json` | All data. `meta.json` holds the "data refreshed" date and counts. |
+| `caves_data.json`, `pits_data.json`, `chambers_data.json`, `speleothems_data.json`, `meta.json` | All data. `meta.json` holds the "data refreshed" date and counts. |
 | `caverbob.html`, `caverbob.js` | Interactive Caverbob-style page. Marked `noindex`; the static copies carry the SEO. |
 | `lists/`, `caverbob/`, `sitemap.xml`, `robots.txt`, `404.html` | **Generated** by `tools/build_static.py`. Never edit by hand. |
 | `deepest.html`, `pits.html`, `chambers.html`, `usa_longest.html`, `usa_deepest.html`, `usa_pits.html` | Old URLs from the 2025 site. Generated redirects. |
 | `fonts/`, `img/` | Bundled Sora and EB Garamond fonts (SIL Open Font License), the NSS logo PNG, icons. |
 | `NSSGeo_draft4-2-2026.svg` | Mike's old Geography and Geology logo. **Unused.** Delete it only with Mike's agreement. |
-| `tools/` | `fetch_lists.py` (download), `parse_lists.py` and `update_data.py` (merge downloaded pages), `import_text.py` (merge a pasted table), `build_static.py`, `check.py`, `import_report.json` (audit trail of the last import), `README.md`. |
+| `tools/` | `fetch_lists.py` (download), `parse_lists.py` and `update_data.py` (merge downloaded pages), `import_text.py` (merge a pasted table), `build_static.py`, `check.py`, `curation.json` (decisions the merge must remember), `import_report.json` (audit trail of the last paste import), `update_report.json` (audit trail of the last download merge), `README.md`. |
 | `.github/workflows/check.yml` | Runs `tools/check.py` on every push and pull request. |
 | `README.md`, `AGENTS.md`, `HANDOVER.md` | Intro, the rule sheet for the bot, and this file. |
 
@@ -99,10 +100,12 @@ GitHub Pages deploys from `main` about 2 minutes after a push. After every merge
 
 ## 5. Known issues, and decisions already made
 
-### 5.1 Data that is not refreshed
-Refreshed from source in December 2026: world longest, USA longest, USA deepest, USA domes and climbs, and a pasted copy of the world deepest list (412 caves).
-**Not refreshed** and still on older data: underwater caves, lava tubes, piping caves, sea caves, gypsum caves, non-traditional caves, world deep pits, freefall pits.
-**No parser exists** for the chamber and trunk-passage pages, so `chambers_data.json` is hand-maintained. The **speleothems** list ("Longest Cave Formations") was never in the repo and has no view or parser. This needs a new data file, a `VIEWS` entry in `app.js`, and a case in `build_static.py`.
+### 5.1 What was refreshed, and what was not
+Refreshed from the source site on 2026-12-11: world longest, USA longest, USA deepest, USA domes and climbs, world deepest, underwater, lava tubes, piping, sea caves, gypsum, non-traditional caves, and world deep pits and freefall pits. A pasted copy of the world deepest list (412 caves) was imported earlier the same day.
+Checked and unchanged: the chamber (area), chamber (volume) and trunk-passage pages match `chambers_data.json` (38 / 21 / 2 records, same dates).
+New: `speleothems_data.json` (13 records) was typed from the source page by hand and has **no parser**. Its numeric `meters` field is used only for sorting; "12+ miles surveyed" is stored as a lower bound of 19,312 m.
+Not used: two very large alternate layouts of the same data, `world-longest-caves-by-country` and `usa-long-caves-by-state`. They have shifted column headers and duplicate the main lists.
+**Merge behavior to know about:** the sea-cave and piping pages have different columns, so they are matched on name + country + cave type only, and they only update numbers. Records whose date in the source is older than the record we hold are skipped. `tools/curation.json` lists source rows known to be bad (skipped) and damaged-name aliases.
 
 ### 5.2 Review the earlier merges
 A few large length changes in the first refresh look like name collisions, not real updates (for example Blackfathom River Cave System, MO and King Cave, TN). Duplicate-looking names exist (Hang Em High Cave, Demanovsky jaskynny system, MacKinnon's Cave). Check these against the source.

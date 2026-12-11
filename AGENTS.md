@@ -20,7 +20,7 @@ Read HANDOVER.md first. This file is the short version of the rules.
 ## Where things are
 - App: `index.html`, `app.js` (views in `VIEWS`), `style.css` (NSS brand colors in `:root`), `fonts/`, `img/`.
 - Data: `caves_data.json`, `pits_data.json`, `chambers_data.json`, `meta.json`.
-- Tools: `tools/fetch_lists.py` (download), `tools/update_data.py` (merge downloaded HTML), `tools/import_text.py` (merge a pasted text table), `tools/build_static.py`, `tools/check.py`.
+- Tools: `tools/fetch_lists.py` (download), `tools/update_data.py` (merge downloaded HTML; honors `tools/curation.json`), `tools/import_text.py` (merge a pasted text table), `tools/build_static.py`, `tools/check.py`.
 - Generated (do not edit by hand): `lists/`, `caverbob/`, `sitemap.xml`, `robots.txt`, `404.html`, the old redirect pages (`deepest.html`, `pits.html`, `chambers.html`, `usa_*.html`), and the canonical/social tags in `index.html` and `caverbob.html`.
 
 ## Adding data from a pasted table
