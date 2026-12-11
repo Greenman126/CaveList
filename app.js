@@ -19,7 +19,9 @@
     'world/longest': { title: 'Longest Caves', scope: 'world', set: 'caves', rank: 'length', types: true },
     'world/deepest': { title: 'Deepest Caves', scope: 'world', set: 'caves', rank: 'depth', types: true },
     'world/pits': { title: 'Deepest Pits', scope: 'world', set: 'pits', minDepth: 250, note: 'Pits and climbs of 250 m or more.' },
-    'world/chambers': { title: 'Largest Chambers', scope: 'world', set: 'chambers' },
+    'world/chambers': { title: 'Largest Chambers (by area)', scope: 'world', set: 'chambers', group: 'chambers', dtype: 'Chamber (Area Rank)', rankKey: 'area_m2' },
+    'world/volume': { title: 'Largest Chambers (by volume)', scope: 'world', set: 'chambers', group: 'chambers', dtype: 'Chamber (Volume Rank)', rankKey: 'volume_million_m3' },
+    'world/passages': { title: 'Largest Trunk Passages', scope: 'world', set: 'chambers', group: 'chambers', dtype: 'Trunk', rankKey: 'volume_million_m3' },
     'usa/longest': { title: 'Longest Caves', scope: 'usa', set: 'caves', rank: 'length', types: true },
     'usa/deepest': { title: 'Deepest Caves', scope: 'usa', set: 'caves', rank: 'depth', types: true },
     'usa/pits': { title: 'Pits & Dome Climbs', scope: 'usa', set: 'pits' }
@@ -62,13 +64,13 @@
       { id: 'volume_million_m3', label: 'Volume', kind: 'vol', sort: 'volume_million_m3', num: true },
       { id: 'height_m', label: 'Height', kind: 'height', sort: 'height_m', num: true },
       { id: 'dimensions_str', label: 'L × W × H (m)', sort: 'dimensions_str' },
-      { id: 'data_type', label: 'Kind', sort: 'data_type' },
+      { id: 'data_type', label: 'Kind', sort: 'data_type', hide: true },
       { id: 'source', label: 'Source', sort: 'source', hide: true },
       { id: 'date', label: 'Date', sort: 'date', hide: true }
     ]
   };
   // fields that count as the "headline" (bold) metric per view
-  const PRIMARY = { 'world/longest': 'length_meters', 'usa/longest': 'length_meters', 'world/deepest': 'depth_meters', 'usa/deepest': 'depth_meters', 'world/pits': 'Meters', 'usa/pits': 'Meters', 'world/chambers': 'area_m2' };
+  const PRIMARY = { 'world/longest': 'length_meters', 'usa/longest': 'length_meters', 'world/deepest': 'depth_meters', 'usa/deepest': 'depth_meters', 'world/pits': 'Meters', 'usa/pits': 'Meters', 'world/chambers': 'area_m2', 'world/volume': 'volume_million_m3', 'world/passages': 'volume_million_m3' };
 
   // ---------- state ----------
   const store = { caves: null, pits: null, chambers: null, meta: null };
@@ -154,9 +156,10 @@
     const def = VIEWS[view];
     const set = def.set;
     const f = set === 'caves' ? { country: 'country', state: 'state', type: 'type' } : set === 'pits' ? { country: 'Country', state: 'State' } : { country: 'country' };
-    const rankKey = set === 'caves' ? (def.rank === 'depth' ? 'depth_meters' : 'length_meters') : set === 'pits' ? 'Meters' : 'area_m2';
+    const rankKey = set === 'caves' ? (def.rank === 'depth' ? 'depth_meters' : 'length_meters') : set === 'pits' ? 'Meters' : def.rankKey;
     let rows = baseRows().slice();
 
+    if (def.dtype) rows = rows.filter(r => r.data_type === def.dtype);
     if (def.minDepth) rows = rows.filter(r => (toNum(r.Meters) ?? 0) >= def.minDepth);
     // a depth (or length) ranking only lists records that actually have that measurement
     rows = rows.filter(r => toNum(r[rankKey]) != null);
@@ -167,7 +170,7 @@
     if (S.state && f.state) rows = rows.filter(r => r[f.state] === S.state);
     const min = parseFloat(S.min);
     if (Number.isFinite(min) && min > 0) {
-      const factor = (set === 'caves' && def.rank === 'length') ? (units === 'metric' ? 1000 : 1 / MI) : (set === 'chambers' ? 1000 : units === 'metric' ? 1 : 1 / FT);
+      const factor = (set === 'caves' && def.rank === 'length') ? (units === 'metric' ? 1000 : 1 / MI) : (set === 'chambers' ? (def.rankKey === 'area_m2' ? 1000 : 1) : units === 'metric' ? 1 : 1 / FT);
       rows = rows.filter(r => (toNum(r[rankKey]) ?? -1) >= min * factor);
     }
 
@@ -249,7 +252,7 @@
     $('#viewtitle').textContent = `${def.scope === 'usa' ? 'USA' : 'Worldwide'} · ${def.title}`;
     document.title = `${def.scope === 'usa' ? 'USA' : 'World'} ${def.title} · long.caves`;
     $('#viewnote').textContent = def.note || '';
-    const scope = def.scope, cat = view.split('/')[1];
+    const scope = def.scope, cat = def.group || view.split('/')[1];
     document.querySelectorAll('[data-cat]').forEach(a => {
       const v = `${scope}/${a.dataset.cat}`;
       a.hidden = !VIEWS[v]; a.href = `#/${v}`; a.tabIndex = VIEWS[v] ? 0 : -1; a.setAttribute('aria-hidden', VIEWS[v] ? 'false' : 'true');
@@ -261,6 +264,13 @@
       a.href = `#/${v}`; a.classList.toggle('on', a.dataset.scope === scope);
     });
 
+    // chamber ranking switcher (area / volume / trunk passages)
+    const rw = $('#rankwrap');
+    rw.hidden = def.group !== 'chambers';
+    if (def.group === 'chambers') {
+      $('#rank').innerHTML = Object.entries(VIEWS).filter(([, v]) => v.group === 'chambers')
+        .map(([k, v]) => `<option value="${k}"${k === view ? ' selected' : ''}>${esc(v.title)}</option>`).join('');
+    }
     // cave type dropdown
     const tw = $('#typewrap');
     tw.hidden = !def.types;
@@ -290,7 +300,7 @@
       if (S.state && !ss.includes(S.state)) { S.state = ''; }
     }
     $('#q').value = S.q;
-    $('#minlabel').textContent = set === 'caves' && def.rank === 'length' ? (units === 'metric' ? 'Min length (km)' : 'Min length (mi)') : set === 'chambers' ? 'Min area (thousand m²)' : (units === 'metric' ? 'Min depth (m)' : 'Min depth (ft)');
+    $('#minlabel').textContent = set === 'caves' && def.rank === 'length' ? (units === 'metric' ? 'Min length (km)' : 'Min length (mi)') : set === 'chambers' ? (def.rankKey === 'area_m2' ? 'Min area (thousand m²)' : 'Min volume (million m³)') : (units === 'metric' ? 'Min depth (m)' : 'Min depth (ft)');
     $('#min').value = S.min;
     $('#per').value = S.per;
     $('#unitbtn').textContent = units === 'metric' ? 'Show imperial (mi / ft)' : 'Show metric (m)';
@@ -322,6 +332,7 @@
     $('#country').addEventListener('change', e => { S.country = e.target.value; S.state = ''; S.page = 1; buildControls(); render(); });
     $('#state').addEventListener('change', e => { S.state = e.target.value; S.page = 1; render(); });
     $('#per').addEventListener('change', e => { S.per = e.target.value; S.page = 1; render(); });
+    $('#rank').addEventListener('change', e => { location.hash = '#/' + e.target.value; });
     $('#type').addEventListener('change', e => { S.type = e.target.value; S.page = 1; render(); });
     $('#thead').addEventListener('click', e => {
       const b = e.target.closest('[data-sort]'); if (!b) return;

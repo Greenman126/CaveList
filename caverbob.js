@@ -51,14 +51,30 @@
         ['FREEFALL', 'METERS', r => f(num(r.Freefall), 1), 'c', 'Freefall'],
         ['', 'SOURCE', r => r.Source, 'l', 'Source'], ['', 'DATE', r => fmtDate(r.Updated), 'c', 'Updated']],
       lines: [['title', 'DEEPEST PITS AND DOME CLIMBS   Originally compiled by Bob Gulden']] },
-    'chambers': { label: 'Chambers', set: 'chambers', filter: r => num(r.area_m2) || num(r.volume_million_m3), key: 'area_m2',
+    'chambers': { label: 'Chambers (area)', set: 'chambers', filter: r => r.data_type === 'Chamber (Area Rank)', key: 'area_m2',
       cols: [
         ['', '#', (r, i) => i + 1, 'c'], ['', 'CAVE / CHAMBER', r => r.cave_name, 'l', 'cave_name'], ['', 'COUNTRY', r => r.country, 'l', 'country'],
         ['', 'KIND', r => r.data_type, 'l', 'data_type'],
         ['AREA', 'SQ METERS', r => int(num(r.area_m2)), 'c b', 'area_m2'], ['VOLUME', 'MILLION M3', r => f(num(r.volume_million_m3), 2), 'c', 'volume_million_m3'],
         ['L x W x H', 'METERS', r => r.dimensions_str, 'c', 'dimensions_str'],
         ['', 'SOURCE', r => r.source, 'l', 'source'], ['', 'DATE', r => fmtDate(r.date), 'c', 'date']],
-      lines: [['title', 'LARGEST CAVE CHAMBERS   Originally compiled by Bob Gulden']] }
+      lines: [['title', 'LARGEST CAVE CHAMBERS BY AREA   Originally compiled by Bob Gulden']] },
+        'volume': { label: 'Chambers (volume)', set: 'chambers', filter: r => r.data_type === 'Chamber (Volume Rank)', key: 'volume_million_m3',
+      cols: [
+        ['', '#', (r, i) => i + 1, 'c'], ['', 'CAVE / CHAMBER', r => r.cave_name, 'l', 'cave_name'], ['', 'COUNTRY', r => r.country, 'l', 'country'],
+        ['', 'KIND', r => r.data_type, 'l', 'data_type'],
+        ['AREA', 'SQ METERS', r => int(num(r.area_m2)), 'c b', 'area_m2'], ['VOLUME', 'MILLION M3', r => f(num(r.volume_million_m3), 2), 'c', 'volume_million_m3'],
+        ['L x W x H', 'METERS', r => r.dimensions_str, 'c', 'dimensions_str'],
+        ['', 'SOURCE', r => r.source, 'l', 'source'], ['', 'DATE', r => fmtDate(r.date), 'c', 'date']],
+      lines: [['title', 'LARGEST CAVE CHAMBERS BY VOLUME   Originally compiled by Bob Gulden']] },
+        'passages': { label: 'Trunk Passages', set: 'chambers', filter: r => r.data_type === 'Trunk', key: 'volume_million_m3',
+      cols: [
+        ['', '#', (r, i) => i + 1, 'c'], ['', 'CAVE / CHAMBER', r => r.cave_name, 'l', 'cave_name'], ['', 'COUNTRY', r => r.country, 'l', 'country'],
+        ['', 'KIND', r => r.data_type, 'l', 'data_type'],
+        ['AREA', 'SQ METERS', r => int(num(r.area_m2)), 'c b', 'area_m2'], ['VOLUME', 'MILLION M3', r => f(num(r.volume_million_m3), 2), 'c', 'volume_million_m3'],
+        ['L x W x H', 'METERS', r => r.dimensions_str, 'c', 'dimensions_str'],
+        ['', 'SOURCE', r => r.source, 'l', 'source'], ['', 'DATE', r => fmtDate(r.date), 'c', 'date']],
+      lines: [['title', 'LARGEST TRUNK PASSAGES   Originally compiled by Bob Gulden']] }
   };
 
   const store = {};

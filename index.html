@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="apple-touch-icon" href="img/icon-192.png">
   <link rel="preload" href="fonts/Sora-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261211h">
+  <link rel="stylesheet" href="style.css?v=20261211i">
 </head>
 <body>
   <a class="skip" href="#results">Skip to results</a>
@@ -54,6 +54,9 @@
       <div class="filter-row controls">
         <label class="field grow">Search
           <input type="search" id="q" placeholder="Name, country, state, county, source…" autocomplete="off">
+        </label>
+        <label class="field" id="rankwrap" hidden>Ranking
+          <select id="rank"></select>
         </label>
         <label class="field" id="typewrap" hidden>Cave type
           <select id="type"></select>
@@ -104,6 +107,6 @@
     </div>
   </footer>
   <noscript><p class="wrap" style="padding:20px">long.caves needs JavaScript to show the rankings.</p></noscript>
-  <script src="app.js?v=20261211h"></script>
+  <script src="app.js?v=20261211j"></script>
 </body>
 </html>
