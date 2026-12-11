@@ -1,93 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Worldwide Cave Rankings</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CaveList · Longest and Deepest Caves of the World</title>
+  <meta name="description" content="Sortable, filterable rankings of the world's longest and deepest caves, deep pits and largest chambers, with a USA view.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    
-    <header>
-    
-    <img src="NSSGeo_draft4-2-2026.svg" alt="NSS Geo2 Logo" class="header-logo">
-    <h1 class="page-title">Worldwide Cave Rankings - Longest Caves</h1>
-    
-    <nav class="site-navigation">
-        <div class="nav-group">
-            <span class="group-label">Worldwide:</span>
-            <a href="index.html" class="nav-link">Longest</a>
-            <a href="deepest.html" class="nav-link">Deepest</a>
-            <a href="pits.html" class="nav-link">Pits</a>
-            <a href="chambers.html" class="nav-link">Chambers</a>
-        </div>
-        <div class="nav-separator"></div>
-        <div class="nav-group">
-            <span class="group-label">USA:</span>
-            <a href="usa_longest.html" class="nav-link">Longest</a>
-            <a href="usa_deepest.html" class="nav-link">Deepest</a>
-            <a href="usa_pits.html" class="nav-link">Pits</a>
-        </div>
+  <a class="skip" href="#results">Skip to results</a>
+  <header class="site-header">
+    <div class="head-row">
+      <img src="NSSGeo_draft4-2-2026.svg" alt="NSS Geography and Geology Section logo" class="header-logo">
+      <div class="head-text">
+        <h1 class="page-title">CaveList</h1>
+        <p class="tagline">Longest and deepest caves of the world</p>
+      </div>
+    </div>
+    <nav class="site-navigation" aria-label="Rankings">
+      <div class="nav-group">
+        <span class="group-label">Worldwide</span>
+        <a href="#/world/longest" class="nav-link">Longest</a>
+        <a href="#/world/deepest" class="nav-link">Deepest</a>
+        <a href="#/world/pits" class="nav-link">Pits</a>
+        <a href="#/world/chambers" class="nav-link">Chambers</a>
+      </div>
+      <div class="nav-separator" aria-hidden="true"></div>
+      <div class="nav-group">
+        <span class="group-label">USA</span>
+        <a href="#/usa/longest" class="nav-link">Longest</a>
+        <a href="#/usa/deepest" class="nav-link">Deepest</a>
+        <a href="#/usa/pits" class="nav-link">Pits</a>
+      </div>
     </nav>
-</header>
+  </header>
 
-    <main class="container">
-        <section class="filters">
-            <div class="filter-group">
-                <span>Filter by Type:</span>
-                <button class="filter-btn active" data-type="All">All</button>
-                <button class="filter-btn" data-type="limestone">Limestone</button>
-                <button class="filter-btn" data-type="gypsum">Gypsum</button>
-                <button class="filter-btn" data-type="lava">Lava</button>
-                <button class="filter-btn" data-type="underwater">Underwater</button>
-                <button class="filter-btn" data-type="salt">Salt</button>
-                <button class="filter-btn" data-type="sandstone_quartzite">Sandstone/Quartzite</button>
-                <button class="filter-btn" data-type="piping">Piping</button>
-            </div>
+  <main class="container">
+    <div class="view-head">
+      <h2 id="viewtitle">Worldwide · Longest Caves</h2>
+      <p id="viewnote" class="muted"></p>
+    </div>
 
-            <div class="top-controls">
-                <input type="text" id="searchInput" placeholder="Search caves...">
-                
-                <button id="unitToggleBtn" class="secondary-btn">Switch to Imperial (mi/ft)</button>
+    <section class="filters" aria-label="Filters">
+      <div id="typewrap" class="filter-row" hidden>
+        <span class="flabel">Cave type</span>
+        <div class="chips"></div>
+      </div>
+      <div class="filter-row controls">
+        <label class="field grow">Search
+          <input type="search" id="q" placeholder="Name, country, state, county, source…" autocomplete="off">
+        </label>
+        <label class="field">Country
+          <select id="country"></select>
+        </label>
+        <label class="field">State / province
+          <select id="state"></select>
+        </label>
+        <label class="field narrow"><span id="minlabel">Min length (km)</span>
+          <input type="number" id="min" min="0" step="any" inputmode="decimal" placeholder="any">
+        </label>
+      </div>
+      <div class="filter-row actions">
+        <button type="button" id="unitbtn" class="btn">Show imperial (mi / ft)</button>
+        <label class="field inline">Per page
+          <select id="per"><option>50</option><option selected>100</option><option>250</option><option>500</option><option value="all">All</option></select>
+        </label>
+        <details class="colpicker">
+          <summary class="btn">Columns</summary>
+          <div id="colmenu" class="colmenu"></div>
+        </details>
+        <button type="button" id="csv" class="btn">Download CSV</button>
+        <button type="button" id="copylink" class="btn">Copy link</button>
+        <button type="button" id="reset" class="btn ghost">Reset filters</button>
+      </div>
+    </section>
 
-                <div class="entries-control">
-                    <label for="perPageSelect">Entries per page:</label>
-                    <select id="perPageSelect">
-                        <option value="100" selected>100</option>
-                        <option value="500">500</option>
-                        <option value="1000">1000</option>
-                        <option value="all">All</option>
-                    </select>
-                </div>
-            </div>
-        </section>
+    <p id="count" class="count" role="status" aria-live="polite"></p>
 
-        <div class="table-container">
-            <table id="caveTable">
-                <thead>
-                    <tr>
-                        <th>#</th>
-                        <th class="sortable" data-sort="name">Name</th>
-                        <th class="sortable" data-sort="country">Country</th>
-                        <th class="sortable" data-sort="state">State/Province</th>
-                        <th class="sortable" data-sort="county">County</th>
-                        <th class="sortable" data-sort="length">Length</th>
-                        <th class="sortable" data-sort="depth">Depth</th>
-                        <th class="sortable" data-sort="type">Type</th>
-                        <th>Source</th>
-                        <th>Date</th>
-                        <th>Comment</th>
-                    </tr>
-                </thead>
-                <tbody id="tableBody">
-                    </tbody>
-            </table>
-        </div>
+    <div id="results" class="table-container">
+      <table id="caveTable">
+        <thead id="thead"></thead>
+        <tbody id="tbody"><tr><td class="empty">Loading…</td></tr></tbody>
+      </table>
+    </div>
+    <div id="pager" class="pagination-controls"></div>
+  </main>
 
-        <div id="paginationControls" class="pagination-controls"></div>
-    </main>
-
-    <script src="script.js"></script>
+  <footer class="site-footer">
+    <p id="meta" class="muted"></p>
+    <p>Data: <a href="https://cave-exploring.com/index.php/long-and-deep-caves-of-the-world/" rel="noopener">Long and Deep Caves of the World</a>,
+      compiled by Bob Gulden for the Geology and Geography Section of the National Speleological Society and now maintained at cave-exploring.com.
+      This page is an unofficial, interactive view of those lists; corrections belong with the list maintainers. Cave locations are not published.</p>
+  </footer>
+  <script src="app.js"></script>
 </body>
 </html>
