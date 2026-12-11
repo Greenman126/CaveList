@@ -36,13 +36,13 @@
   ];
   const LISTS = {
     'usa-long': { label: 'USA Longest', set: 'caves', filter: r => isUSA(r.country) && num(r.length_meters) >= 1609.344, key: 'length_meters', cols: caveCols(false),
-      lines: [['title', 'USA LONGEST CAVES   Compiled by: Bob Gulden (data as updated by CaveList)'], ['title', 'Caves Mapped/Surveyed at 1 mile+ in length (5280 feet, 1609 meters)']] },
+      lines: [['title', 'USA LONGEST CAVES   Originally compiled by Bob Gulden'], ['title', 'Caves Mapped/Surveyed at 1 mile+ in length (5280 feet, 1609 meters)']] },
     'usa-deep': { label: 'USA Deepest', set: 'caves', filter: r => isUSA(r.country) && num(r.depth_meters), key: 'depth_meters', cols: caveCols(false),
-      lines: [['title', 'USA DEEPEST CAVES   Compiled by: Bob Gulden (data as updated by CaveList)']] },
+      lines: [['title', 'USA DEEPEST CAVES   Originally compiled by Bob Gulden']] },
     'world-long': { label: 'World Longest', set: 'caves', filter: r => num(r.length_meters), key: 'length_meters', cols: caveCols(true),
-      lines: [['title', 'WORLD LONGEST CAVES   Compiled by: Bob Gulden (data as updated by CaveList)']] },
+      lines: [['title', 'WORLD LONGEST CAVES   Originally compiled by Bob Gulden']] },
     'world-deep': { label: 'World Deepest', set: 'caves', filter: r => num(r.depth_meters), key: 'depth_meters', cols: caveCols(true),
-      lines: [['title', 'WORLD DEEPEST CAVES   Compiled by: Bob Gulden (data as updated by CaveList)']] },
+      lines: [['title', 'WORLD DEEPEST CAVES   Originally compiled by Bob Gulden']] },
     'pits': { label: 'Pits & Climbs', set: 'pits', filter: r => num(r.Meters), key: 'Meters',
       cols: [
         ['', '#', (r, i) => i + 1, 'c'], ['', 'CAVE', r => r.Cave, 'l', 'Cave'], ['', 'PIT / CLIMB', r => r.Name, 'l', 'Name'],
@@ -50,7 +50,7 @@
         ['DEPTH', 'FEET', r => int(num(r.Meters) * FT), 'c b', 'Meters'], ['DEPTH', 'METERS', r => f(num(r.Meters), 1), 'c', 'Meters'],
         ['FREEFALL', 'METERS', r => f(num(r.Freefall), 1), 'c', 'Freefall'],
         ['', 'SOURCE', r => r.Source, 'l', 'Source'], ['', 'DATE', r => fmtDate(r.Updated), 'c', 'Updated']],
-      lines: [['title', 'DEEPEST PITS AND DOME CLIMBS   Compiled by: Bob Gulden (data as updated by CaveList)']] },
+      lines: [['title', 'DEEPEST PITS AND DOME CLIMBS   Originally compiled by Bob Gulden']] },
     'chambers': { label: 'Chambers', set: 'chambers', filter: r => num(r.area_m2) || num(r.volume_million_m3), key: 'area_m2',
       cols: [
         ['', '#', (r, i) => i + 1, 'c'], ['', 'CAVE / CHAMBER', r => r.cave_name, 'l', 'cave_name'], ['', 'COUNTRY', r => r.country, 'l', 'country'],
@@ -58,7 +58,7 @@
         ['AREA', 'SQ METERS', r => int(num(r.area_m2)), 'c b', 'area_m2'], ['VOLUME', 'MILLION M3', r => f(num(r.volume_million_m3), 2), 'c', 'volume_million_m3'],
         ['L x W x H', 'METERS', r => r.dimensions_str, 'c', 'dimensions_str'],
         ['', 'SOURCE', r => r.source, 'l', 'source'], ['', 'DATE', r => fmtDate(r.date), 'c', 'date']],
-      lines: [['title', 'LARGEST CAVE CHAMBERS   Compiled by: Bob Gulden (data as updated by CaveList)']] }
+      lines: [['title', 'LARGEST CAVE CHAMBERS   Originally compiled by Bob Gulden']] }
   };
 
   const store = {};
@@ -82,7 +82,7 @@
       '<tr><td colspan="' + n + '" class="nocell">&nbsp;</td></tr>' +
       L.lines.map(([c, t]) => `<tr><td colspan="${n}" class="${c}">${esc(t)}</td></tr>`).join('') +
       `<tr><td colspan="${n}" class="small">${rows.length.toLocaleString()} entries · send updates and corrections to the list maintainers at cave-exploring.com</td></tr>` +
-      `<tr><td colspan="${n}" class="fine">The NSS Geo2 Long &amp; Deep Caves lists, originally at http://www.caverbob.com · Copyright Bob Gulden NSS#13188LF</td></tr>` +
+      `<tr><td colspan="${n}" class="fine">Originally at http://www.caverbob.com</td></tr>` +
       `<tr><td colspan="${n}" class="fine">Do not ask for cave locations. They are not published here.</td></tr>`;
     const head1 = '<tr>' + L.cols.map(c => `<th class="top2">${esc(c[0])}</th>`).join('') + '</tr>';
     const head2 = '<tr>' + L.cols.map(c => `<th${c[4] ? ` data-k="${c[4]}"` : ''}>${esc(c[1])}${sortKey && c[4] === sortKey ? (sortDir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('') + '</tr>';
